@@ -154,8 +154,9 @@ List<Widget> desktopDetailHeaderSlivers(
               offset: Offset(0, compact != null ? 4 : 8),
             )
           : BoxShadow(
-              color: Theme.of(context).colorScheme.shadow
-                  .withValues(alpha: 0.18),
+              color: Theme.of(
+                context,
+              ).colorScheme.shadow.withValues(alpha: 0.18),
               blurRadius: 18,
               offset: const Offset(0, 6),
             ),
@@ -319,8 +320,9 @@ List<Widget> desktopDetailHeaderSlivers(
           ? (mosix
                 ? HeaderCircleButton(
                     icon: CupertinoIcons.back,
-                    tooltip: MaterialLocalizations.of(context)
-                        .backButtonTooltip,
+                    tooltip: MaterialLocalizations.of(
+                      context,
+                    ).backButtonTooltip,
                     buttonSize: _mosixToolbarExtent,
                     iconSize: 18,
                     onPressed: () => Navigator.maybePop(context),
@@ -328,8 +330,9 @@ List<Widget> desktopDetailHeaderSlivers(
                 : refreshed
                 ? const BarBackButton()
                 : AppIconButton(
-                    tooltip: MaterialLocalizations.of(context)
-                        .backButtonTooltip,
+                    tooltip: MaterialLocalizations.of(
+                      context,
+                    ).backButtonTooltip,
                     icon: const AppIcon(Icons.arrow_back),
                     onPressed: () => Navigator.maybePop(context),
                   ))

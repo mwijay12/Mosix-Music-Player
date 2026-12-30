@@ -326,8 +326,11 @@ class DeskLink extends StatelessWidget {
       minimumSize: Size(0, height),
       padding: const EdgeInsetsDirectional.fromSTEB(12, 4, 8, 4),
       tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-      textStyle: Theme.of(context).textTheme.labelLarge!
-          .copyWith(fontSize: fontSize, height: 1.3, fontWeight: weight),
+      textStyle: Theme.of(context).textTheme.labelLarge!.copyWith(
+        fontSize: fontSize,
+        height: 1.3,
+        fontWeight: weight,
+      ),
     ),
     child: Row(
       mainAxisSize: MainAxisSize.min,

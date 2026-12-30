@@ -184,9 +184,9 @@ void main() {
 
   testWidgets('every page in the View menu shows its key', (tester) async {
     await pumpApp(tester);
-    final view = menuItems(tester)
-        .whereType<PlatformMenu>()
-        .singleWhere((menu) => menu.label == en.desktopMenuView);
+    final view = menuItems(tester).whereType<PlatformMenu>().singleWhere(
+      (menu) => menu.label == en.desktopMenuView,
+    );
     final pages = (view.menus.first as PlatformMenuItemGroup).members;
     expect(pages, hasLength(6));
     expect(pages.map((page) => page.shortcut), everyElement(isNotNull));
@@ -196,9 +196,9 @@ void main() {
     tester,
   ) async {
     await pumpApp(tester);
-    final controls = menuItems(tester)
-        .whereType<PlatformMenu>()
-        .singleWhere((menu) => menu.label == en.desktopMenuControls);
+    final controls = menuItems(tester).whereType<PlatformMenu>().singleWhere(
+      (menu) => menu.label == en.desktopMenuControls,
+    );
     final items = controls.menus.whereType<PlatformMenuItemGroup>().expand(
       (group) => group.members,
     );
@@ -402,9 +402,9 @@ void main() {
       expect(_labels(sent.last), isNot(contains(id.desktopWindowBorderless)));
 
       before = sent.length;
-      ProviderScope.containerOf(tester.element(find.byType(DesktopShortcuts)))
-          .read(_playerUi.notifier)
-          .set(false);
+      ProviderScope.containerOf(
+        tester.element(find.byType(DesktopShortcuts)),
+      ).read(_playerUi.notifier).set(false);
       await tester.pump();
       expect(sent, hasLength(before + 1));
       expect(_labels(sent.last), isNot(contains(id.desktopMenuControls)));

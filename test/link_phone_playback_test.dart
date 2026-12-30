@@ -346,8 +346,9 @@ void main() {
       await pumpEventQueue();
       final rows = await playback.queues.first;
       // The rows shown may be part of a longer queue: the phone clears it.
-      MusicPlayerController(remote: () => playback)
-          .clearUpcoming(rows.sublist(1));
+      MusicPlayerController(
+        remote: () => playback,
+      ).clearUpcoming(rows.sublist(1));
       await pumpEventQueue();
       expect(sent.single.action, LinkQueueControl.clearUpcoming);
       expect(sent.single.args, isEmpty);

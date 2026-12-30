@@ -867,8 +867,9 @@ class _LibraryTracksFolderScreenState
   Future<bool> _hasFile(Track track) async {
     try {
       final files = await ref.read(
-        collectionTrackFilesProvider(CollectionTrackFilesRequest([track]))
-            .future,
+        collectionTrackFilesProvider(
+          CollectionTrackFilesRequest([track]),
+        ).future,
       );
       return files.isNotEmpty;
     } catch (_) {
@@ -1081,16 +1082,16 @@ class _LibraryTracksFolderScreenState
         title: only?.name ?? l10n.queueTrackCount(count),
         subtitle:
             only?.artistName ??
-            {for (final track in request.tracks) track.artistName}
-                .take(3)
-                .join(', '),
+            {
+              for (final track in request.tracks) track.artistName,
+            }.take(3).join(', '),
         note: only?.albumName,
         art: only?.coverUrl,
         arts: only != null
             ? const []
-            : {for (final track in request.tracks) ?track.coverUrl}
-                  .take(3)
-                  .toList(),
+            : {
+                for (final track in request.tracks) ?track.coverUrl,
+              }.take(3).toList(),
         icon: only == null ? Icons.library_music_outlined : Icons.music_note,
       ),
       groups: [

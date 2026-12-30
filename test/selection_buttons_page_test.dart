@@ -49,8 +49,9 @@ Future<ProviderContainer> _open(
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(context)
-              .copyWith(disableAnimations: reduceMotion),
+          data: MediaQuery.of(
+            context,
+          ).copyWith(disableAnimations: reduceMotion),
           child: child!,
         ),
         home: SelectionButtonsPage(offered: offered),
@@ -284,8 +285,9 @@ void main() {
     await gesture.up();
     await tester.pumpAndSettle();
     expect(
-      selectionActionOrder(container.read(settingsProvider).selectionBarOrder)
-          .take(5),
+      selectionActionOrder(
+        container.read(settingsProvider).selectionBarOrder,
+      ).take(5),
       [_Id.playNext, _Id.addToQueue, _Id.addToPlaylist, _Id.download, _Id.play],
     );
     expect(tester.takeException(), isNull);
@@ -393,8 +395,9 @@ void main() {
     await gesture.up();
     await tester.pumpAndSettle();
     expect(
-      selectionActionOrder(container.read(settingsProvider).selectionBarOrder)
-          .first,
+      selectionActionOrder(
+        container.read(settingsProvider).selectionBarOrder,
+      ).first,
       _Id.download,
     );
     // The row stays where it was put, marked.
@@ -535,8 +538,9 @@ void main() {
       await gesture.up();
       await tester.pumpAndSettle();
       expect(
-        selectionActionOrder(container.read(settingsProvider).selectionBarOrder)
-            .take(5),
+        selectionActionOrder(
+          container.read(settingsProvider).selectionBarOrder,
+        ).take(5),
         [
           _Id.play,
           _Id.convert,

@@ -185,8 +185,9 @@ void main() {
         'family photos.zip',
       ]);
       expect(
-        File(p.join(folder.path, 'Mosix-auto-2026-12-09-0730.sflb'))
-            .readAsStringSync(),
+        File(
+          p.join(folder.path, 'Mosix-auto-2026-12-09-0730.sflb'),
+        ).readAsStringSync(),
         'zip',
       );
       expect(status.lastSuccess, now);

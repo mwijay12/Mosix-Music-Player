@@ -671,8 +671,9 @@ class _DeskPairingPageState extends ConsumerState<DeskPairingPage>
                         )
                       : _Stressed(
                           l10n.linkPairSongs(count),
-                          NumberFormat.decimalPattern(l10n.localeName)
-                              .format(count),
+                          NumberFormat.decimalPattern(
+                            l10n.localeName,
+                          ).format(count),
                           style.merge(layout.text),
                         ),
                 ),

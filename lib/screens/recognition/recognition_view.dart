@@ -194,8 +194,9 @@ class _RecognitionViewState extends RecognitionFlowState<RecognitionView> {
                     child: Row(
                       children: [
                         AppIconButton(
-                          tooltip: MaterialLocalizations.of(context)
-                              .backButtonTooltip,
+                          tooltip: MaterialLocalizations.of(
+                            context,
+                          ).backButtonTooltip,
                           color: ink(over.$1),
                           icon: const AppIcon.adaptive(Icons.arrow_back),
                           onPressed: () => Navigator.maybePop(context),

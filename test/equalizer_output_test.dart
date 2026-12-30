@@ -210,9 +210,13 @@ void main() {
   });
 
   test('damaged entries are skipped, the others stay', () {
-    final good = jsonDecode(
-      encodeEqualizerOutputs({_car.key: const EqualizerOutput(_car, _forCar)}),
-    ) as Map<String, dynamic>;
+    final good =
+        jsonDecode(
+              encodeEqualizerOutputs({
+                _car.key: const EqualizerOutput(_car, _forCar),
+              }),
+            )
+            as Map<String, dynamic>;
     final outputs = decodeEqualizerOutputs(
       jsonEncode({
         ...good,

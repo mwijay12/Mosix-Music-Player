@@ -74,8 +74,9 @@ void main() {
     final directory = await Directory.systemTemp.createTemp(
       'background-audio-',
     );
-    final file = await File('${directory.path}/silence.wav')
-        .writeAsBytes(_silentWav());
+    final file = await File(
+      '${directory.path}/silence.wav',
+    ).writeAsBytes(_silentWav());
     final next = await file.copy('${directory.path}/next.wav');
     final decks = <PlaybackDeck>[];
     const settings = AppSettings(

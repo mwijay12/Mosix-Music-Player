@@ -749,8 +749,10 @@ class _OfferedExtensionPageState extends ConsumerState<_OfferedExtensionPage>
             EdgeInsets.symmetric(horizontal: wideListInset(context)),
         child: Text(
           ext.description,
-          style: Theme.of(context).textTheme.bodyLarge
-              ?.copyWith(height: 1.5, color: colorScheme.onSurface),
+          style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+            height: 1.5,
+            color: colorScheme.onSurface,
+          ),
         ),
       ),
     );

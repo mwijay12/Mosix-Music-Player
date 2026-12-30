@@ -961,8 +961,9 @@ class _SliverTrackTableState extends State<SliverTrackTable>
             radius: tokens.radiusCard,
             inset: tokens.gapXs,
             // The M3 hover state layer.
-            pointed: Theme.of(context).colorScheme.onSurface
-                .withValues(alpha: 0.08),
+            pointed: Theme.of(
+              context,
+            ).colorScheme.onSurface.withValues(alpha: 0.08),
           ),
           delegate: SliverChildBuilderDelegate(
             builder,

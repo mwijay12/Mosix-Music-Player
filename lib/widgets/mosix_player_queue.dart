@@ -69,10 +69,13 @@ class _MosixPlayerQueueState extends ConsumerState<MosixPlayerQueue> {
   @override
   void initState() {
     super.initState();
-    final place = PageStorage.maybeOf(context)
-        ?.readState(context, identifier: _placeId);
-    if (place case (rows: final int rows, height: final double height)
-        when rows > 0 && height > 0) {
+    final place = PageStorage.maybeOf(
+      context,
+    )?.readState(context, identifier: _placeId);
+    if (place case (
+      rows: final int rows,
+      height: final double height,
+    ) when rows > 0 && height > 0) {
       _passedRows = rows;
       _passedRowHeight = height;
       WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -102,8 +105,9 @@ class _MosixPlayerQueueState extends ConsumerState<MosixPlayerQueue> {
         place = (rows: list.indexOf(first), height: first.size.height);
       }
     }
-    PageStorage.maybeOf(context)
-        ?.writeState(context, place, identifier: _placeId);
+    PageStorage.maybeOf(
+      context,
+    )?.writeState(context, place, identifier: _placeId);
   }
 
   /// The queue's own actions, in a menu at the button that opened it.
@@ -446,8 +450,9 @@ class _MosixPlayerQueueState extends ConsumerState<MosixPlayerQueue> {
                             onOpen: () => _showActions(button, actions),
                             builder: (context, onPressed) => IconButton(
                               key: const ValueKey('queue-more'),
-                              tooltip: MaterialLocalizations.of(context)
-                                  .moreButtonTooltip,
+                              tooltip: MaterialLocalizations.of(
+                                context,
+                              ).moreButtonTooltip,
                               style: IconButton.styleFrom(
                                 minimumSize: Size.square(panelLook ? 28 : 44),
                                 fixedSize: panelLook

@@ -85,8 +85,9 @@ Widget _app(
     supportedLocales: AppLocalizations.supportedLocales,
     builder: (context, child) {
       Widget text(BuildContext context) => MediaQuery(
-        data: MediaQuery.of(context)
-            .copyWith(textScaler: TextScaler.linear(textScale)),
+        data: MediaQuery.of(
+          context,
+        ).copyWith(textScaler: TextScaler.linear(textScale)),
         child: child!,
       );
       return interfaceSize == 1

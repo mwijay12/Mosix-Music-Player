@@ -3,16 +3,21 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mosix/services/download_connectivity_policy.dart';
 
 void main() {
-  test('WiFi-only downloads accept wired desktops and reject cellular-only connections', () {
-    for (final desktop in [false, true]) {
-      bool allows(ConnectivityResult result) =>
-          DownloadConnectivityPolicy.allowsWifiOnly([result], desktop: desktop);
-      expect(allows(ConnectivityResult.wifi), isTrue);
-      expect(allows(ConnectivityResult.ethernet), desktop);
-      expect(allows(ConnectivityResult.mobile), isFalse);
-      expect(allows(ConnectivityResult.none), isFalse);
-    }
-  });
+  test(
+    'WiFi-only downloads accept wired desktops and reject cellular-only connections',
+    () {
+      for (final desktop in [false, true]) {
+        bool allows(ConnectivityResult result) =>
+            DownloadConnectivityPolicy.allowsWifiOnly([
+              result,
+            ], desktop: desktop);
+        expect(allows(ConnectivityResult.wifi), isTrue);
+        expect(allows(ConnectivityResult.ethernet), desktop);
+        expect(allows(ConnectivityResult.mobile), isFalse);
+        expect(allows(ConnectivityResult.none), isFalse);
+      }
+    },
+  );
 
   test(
     'reconnect retry waits for connectivity/failures and debounces flapping',

@@ -378,8 +378,9 @@ void main() {
       ]),
       covers,
     );
-    final session = await AppStateDatabase.withDatabase(watched)
-        .getPlaybackSession();
+    final session = await AppStateDatabase.withDatabase(
+      watched,
+    ).getPlaybackSession();
     expect(session?['media'], jsonDecode(legacy));
     expect(session?['index'], 9999);
     expect(session?['positionMs'], 61000);

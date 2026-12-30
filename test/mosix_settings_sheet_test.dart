@@ -389,8 +389,9 @@ void main() {
       testWidgets('a ${width.round()} dp sheet at $scale names a paired '
           'computer\'s page whole', (tester) async {
         await _openSheet(tester, size: Size(width, 844), scale: scale);
-        final title = lookupAppLocalizations(const Locale('en'))
-            .linkComputerPermissionsTitle('MacBook Pro');
+        final title = lookupAppLocalizations(
+          const Locale('en'),
+        ).linkComputerPermissionsTitle('MacBook Pro');
         unawaited(
           Navigator.of(tester.element(find.text('Appearance'))).push(
             MaterialPageRoute<void>(

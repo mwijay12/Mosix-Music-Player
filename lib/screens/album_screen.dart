@@ -926,8 +926,9 @@ class _AlbumScreenState extends ConsumerState<AlbumScreen>
     );
     return SliverPadding(
       // A disc label brings its own space above the first run.
-      padding: EdgeInsets.symmetric(horizontal: collectionListInset(context))
-          .copyWith(top: hasMultipleDiscs ? 0 : collectionSongsTopGap(context)),
+      padding: EdgeInsets.symmetric(
+        horizontal: collectionListInset(context),
+      ).copyWith(top: hasMultipleDiscs ? 0 : collectionSongsTopGap(context)),
       sliver: SliverList(
         delegate: SliverChildBuilderDelegate((context, index) {
           final track = tracks[index];

@@ -258,8 +258,9 @@ class _DeskRowState extends State<DeskRow> with SingleTickerProviderStateMixin {
                             builder: (context, color) => Text(
                               day,
                               maxLines: 1,
-                              style: DeskRowPlaces.dayStyle(context)
-                                  .copyWith(color: color),
+                              style: DeskRowPlaces.dayStyle(
+                                context,
+                              ).copyWith(color: color),
                             ),
                           ),
                         ),

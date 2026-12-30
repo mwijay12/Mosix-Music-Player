@@ -136,8 +136,9 @@ class AppContentCard extends StatelessWidget {
       );
     }
     final content = DividerTheme(
-      data: DividerTheme.of(context)
-          .copyWith(color: MosixTheme.metadataDividerColor(context)),
+      data: DividerTheme.of(
+        context,
+      ).copyWith(color: MosixTheme.metadataDividerColor(context)),
       child: child,
     );
     final surface = Material(

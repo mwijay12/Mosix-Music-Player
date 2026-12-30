@@ -273,9 +273,9 @@ int _megabytesAt(int kbps) => math.max(1, (kbps * 240 / 8000).round());
 /// What a download ends up as: the quality asked for, then the conversion.
 _Download _downloadFormat(AppSettings settings) {
   final asked = settings.audioQuality.toLowerCase().replaceAll('_', '');
-  final kbps = RegExp(r'(?<!\d)(64|96|128|160|192|256|320)(?!\d)')
-      .firstMatch(asked)
-      ?.group(1);
+  final kbps = RegExp(
+    r'(?<!\d)(64|96|128|160|192|256|320)(?!\d)',
+  ).firstMatch(asked)?.group(1);
   final lossy =
       kbps != null ||
       asked == 'high' ||
@@ -475,10 +475,9 @@ final pictureFactsProvider = Provider.autoDispose<PictureFacts>((ref) {
     romanize: settings.lyricsRomanize,
     romanizedFirst: settings.lyricsRomanizedMainLine,
     translate: settings.lyricsAutoTranslate,
-    translateTo: lyricsTranslationTargetFor(settings).code
-        .split('-')
-        .first
-        .toLowerCase(),
+    translateTo: lyricsTranslationTargetFor(
+      settings,
+    ).code.split('-').first.toLowerCase(),
     lyricsSources: _lyricsSources(
       settings.lyricsProviders,
       extensions.extensions,

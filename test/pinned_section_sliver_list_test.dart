@@ -385,8 +385,9 @@ void main() {
                 delegate: SliverChildBuilderDelegate(
                   (_, index) => LayoutBuilder(
                     builder: (context, constraints) => SizedBox(
-                      height: MediaQuery.textScalerOf(context)
-                          .scale(constraints.maxWidth < 500 ? 60 : 50),
+                      height: MediaQuery.textScalerOf(
+                        context,
+                      ).scale(constraints.maxWidth < 500 ? 60 : 50),
                       child: Text('Row $index'),
                     ),
                   ),

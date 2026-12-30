@@ -185,8 +185,9 @@ class _AppSheetHandleState extends State<AppSheetHandle>
         SheetPageFrame.of(context) != SheetPageForm.sheet) {
       return SizedBox(height: tokens.gapMd);
     }
-    final color = Theme.of(context).colorScheme.onSurfaceVariant
-        .withValues(alpha: 0.4);
+    final color = Theme.of(
+      context,
+    ).colorScheme.onSurfaceVariant.withValues(alpha: 0.4);
     final margin =
         widget.margin ??
         EdgeInsets.only(top: tokens.gapMd, bottom: tokens.gapSm);
@@ -1925,8 +1926,9 @@ class AppSheetDialog extends StatelessWidget {
       // Desktop scrollbars normally fade out when idle. In a dialog the
       // body's bar stays visible, so a cut-off list reads as scrollable.
       content = ScrollbarTheme(
-        data: ScrollbarTheme.of(context)
-            .copyWith(thumbVisibility: const WidgetStatePropertyAll(true)),
+        data: ScrollbarTheme.of(
+          context,
+        ).copyWith(thumbVisibility: const WidgetStatePropertyAll(true)),
         child: DialogControlSurface(color: dialogColor, child: content),
       );
     }

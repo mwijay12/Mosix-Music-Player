@@ -369,8 +369,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
                 if (listenersText != null)
                   Text(
                     listenersText,
-                    style: Theme.of(context).textTheme.bodyMedium
-                        ?.copyWith(color: colorScheme.onSurfaceVariant),
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                    ),
                   ),
                 if (concerts) _concertsButton(),
               ],
@@ -666,8 +667,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
                   const SizedBox(height: 4),
                   Text(
                     listenersText,
-                    style: Theme.of(context).textTheme.bodyMedium
-                        ?.copyWith(color: headerScheme.onSurfaceVariant),
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: headerScheme.onSurfaceVariant,
+                    ),
                   ),
                 ],
                 // Download Discography is the page's one filled
@@ -800,8 +802,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
     const headingExtent = 44.0;
     final tracks = _topTracks ?? const <Track>[];
     final history = _historySnapshot.pagedHistoryFor(tracks);
-    final titleStyle = Theme.of(context).textTheme.titleMedium
-        ?.copyWith(fontWeight: FontWeight.bold);
+    final titleStyle = Theme.of(
+      context,
+    ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold);
     Widget column({required String? heading, required Widget child}) => Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -889,8 +892,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
     final released = DateTime.tryParse(album.releaseDate);
     final date = released == null
         ? album.releaseDate
-        : DateFormat.yMMMd(Localizations.localeOf(context).toLanguageTag())
-              .format(released);
+        : DateFormat.yMMMd(
+            Localizations.localeOf(context).toLanguageTag(),
+          ).format(released);
     return MouseRegion(
       cursor: SystemMouseCursors.click,
       child: TvTapTarget(
@@ -983,8 +987,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
         final dotCount = math.min(pageCount, ((width - 2) / 12).floor());
         final heading = Text(
           context.l10n.artistPopular,
-          style: Theme.of(context).textTheme.titleLarge
-              ?.copyWith(fontWeight: FontWeight.bold),
+          style: Theme.of(
+            context,
+          ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
         );
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1494,8 +1499,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
                 tile +
                 artistAlbumSectionHeight(context) -
                 artistAlbumTileSize(context),
-            headingStyle: Theme.of(context).textTheme.titleMedium
-                ?.copyWith(fontWeight: FontWeight.bold),
+            headingStyle: Theme.of(
+              context,
+            ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
             headingPadding: EdgeInsets.fromLTRB(
               _mosixSectionInset,
               28,
@@ -1542,8 +1548,9 @@ extension _ArtistScreenSections on _ArtistScreenState {
       showTypeBadge: showTypeBadge,
       tileSize: artistAlbumTileSize(context),
       sectionHeight: artistAlbumSectionHeight(context),
-      headingStyle: Theme.of(context).textTheme.titleLarge
-          ?.copyWith(fontWeight: FontWeight.bold),
+      headingStyle: Theme.of(
+        context,
+      ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
       headingPadding: const EdgeInsets.fromLTRB(16, 24, 16, 12),
       listPadding: 12,
     );

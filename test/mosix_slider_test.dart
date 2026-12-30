@@ -494,8 +494,9 @@ void main() {
         AppSlider(centered: true, min: -1, max: 1, value: 1, onChanged: (_) {}),
       ),
     );
-    final scheme = Theme.of(tester.element(find.byType(MosixSlider)))
-        .colorScheme;
+    final scheme = Theme.of(
+      tester.element(find.byType(MosixSlider)),
+    ).colorScheme;
     final track = find.descendant(
       of: find.byType(MosixSlider),
       matching: find.byType(CustomPaint),

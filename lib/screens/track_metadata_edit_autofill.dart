@@ -595,8 +595,9 @@ extension _EditMetadataSheetAutoFill on _EditMetadataSheetState {
     final phone = materialPhoneLayout(context);
     final description = Text(
       context.l10n.editMetadataAutoFillDesc,
-      style: Theme.of(context).textTheme.bodySmall
-          ?.copyWith(color: cs.onSurfaceVariant),
+      style: Theme.of(
+        context,
+      ).textTheme.bodySmall?.copyWith(color: cs.onSurfaceVariant),
     );
     final quickSelect = Wrap(
       spacing: 8,
@@ -982,8 +983,9 @@ extension _EditMetadataSheetAutoFill on _EditMetadataSheetState {
                     width: 104,
                     child: Text(
                       _fieldLabel(key),
-                      style: Theme.of(context).textTheme.labelMedium
-                          ?.copyWith(color: cs.onSurfaceVariant),
+                      style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                        color: cs.onSurfaceVariant,
+                      ),
                     ),
                   ),
                   Expanded(

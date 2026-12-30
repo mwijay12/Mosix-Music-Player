@@ -925,8 +925,9 @@ class MusicPlayerRuntime {
       _settleRestore();
       return Future.value();
     }
-    return _restoreFuture ??= restorePlaybackSession(this)
-        .then<void>((_) => _settleRestore());
+    return _restoreFuture ??= restorePlaybackSession(
+      this,
+    ).then<void>((_) => _settleRestore());
   }
 
   /// Done once [restoreSession] has run: the queue left open is in the player

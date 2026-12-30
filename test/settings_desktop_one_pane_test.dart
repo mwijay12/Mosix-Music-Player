@@ -116,10 +116,8 @@ void main() {
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
 
   setUp(() {
-    SchedulerBinding.instance.schedulingStrategy = ({
-      required priority,
-      required scheduler,
-    }) => true;
+    SchedulerBinding.instance.schedulingStrategy =
+        ({required priority, required scheduler}) => true;
     SharedPreferences.setMockInitialValues({});
     messenger.setMockMethodCallHandler(backend, (_) async => null);
     messenger.setMockMethodCallHandler(

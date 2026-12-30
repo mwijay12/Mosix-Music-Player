@@ -506,8 +506,11 @@ class _Faces extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final style = Theme.of(context).textTheme.labelLarge!
-        .copyWith(fontSize: 14.5, height: 1.2, fontWeight: FontWeight.w600);
+    final style = Theme.of(context).textTheme.labelLarge!.copyWith(
+      fontSize: 14.5,
+      height: 1.2,
+      fontWeight: FontWeight.w600,
+    );
     var widest = 0.0;
     for (final face in faces) {
       final line = TextPainter(

@@ -507,8 +507,9 @@ abstract class _StationTile extends ConsumerWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     textAlign: TextAlign.center,
-                    style: RadioLogoTile._nameStyle(context)
-                        ?.copyWith(color: titleColor),
+                    style: RadioLogoTile._nameStyle(
+                      context,
+                    )?.copyWith(color: titleColor),
                   ),
                 ],
               ],

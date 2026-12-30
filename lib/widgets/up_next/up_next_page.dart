@@ -739,8 +739,9 @@ class _UpNextPageState extends ConsumerState<UpNextPage> {
     final view = _scene.view;
     final played = _scene.holdsPlayed ? _scene.current : 0;
     return ScrollConfiguration(
-      behavior: ScrollConfiguration.of(context)
-          .copyWith(overscroll: false, scrollbars: false),
+      behavior: ScrollConfiguration.of(
+        context,
+      ).copyWith(overscroll: false, scrollbars: false),
       child: NotificationListener<ScrollStartNotification>(
         onNotification: (notification) {
           if (notification.dragDetails != null) _scene.tookList();

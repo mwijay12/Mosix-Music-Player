@@ -93,8 +93,9 @@ Future<void> _open(
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(
+              context,
+            ).copyWith(disableAnimations: reducedMotion),
             child: child!,
           ),
           home: Builder(

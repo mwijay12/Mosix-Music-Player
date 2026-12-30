@@ -13,11 +13,12 @@ import 'package:mosix/utils/path_match_keys.dart';
 
 final _log = AppLogger('DuplicateReview');
 
-typedef DuplicatePairCheck = Future<bool> Function(
-  String isrc,
-  IsrcDuplicateEntry survivor,
-  IsrcDuplicateEntry candidate,
-);
+typedef DuplicatePairCheck =
+    Future<bool> Function(
+      String isrc,
+      IsrcDuplicateEntry survivor,
+      IsrcDuplicateEntry candidate,
+    );
 
 typedef _Stamp = ({int size, DateTime? modified});
 
@@ -66,9 +67,9 @@ Future<bool> _distinct(String kept, String removed) async {
     // including through a symlinked directory. Require a comparable path.
     final document = isContentUri(kept) ? kept : removed;
     final other = document == kept ? removed : kept;
-    final local = buildPhysicalPathMatchKeys(document)
-        .where((key) => key.startsWith('/storage/emulated/0/'))
-        .firstOrNull;
+    final local = buildPhysicalPathMatchKeys(
+      document,
+    ).where((key) => key.startsWith('/storage/emulated/0/')).firstOrNull;
     return local != null &&
         isAbsoluteLocalPath(other) &&
         !await FileSystemEntity.identical(local, other);

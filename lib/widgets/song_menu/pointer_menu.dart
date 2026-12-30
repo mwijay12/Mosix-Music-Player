@@ -1495,8 +1495,9 @@ class _QuestionInPlaceState extends State<_QuestionInPlace> {
                 Expanded(
                   child: Text(
                     question.title,
-                    style: _PointerRow.labelStyle(theme)
-                        ?.copyWith(color: color, fontWeight: FontWeight.w600),
+                    style: _PointerRow.labelStyle(
+                      theme,
+                    )?.copyWith(color: color, fontWeight: FontWeight.w600),
                   ),
                 ),
               ],

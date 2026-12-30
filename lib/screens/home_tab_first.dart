@@ -486,9 +486,9 @@ class _HomeFirstReading extends ConsumerStatefulWidget {
   final double gap;
   final double under;
 
-  static TextStyle? _style(BuildContext context) =>
-      Theme.of(context).textTheme.labelLarge
-          ?.copyWith(fontWeight: FontWeight.w600);
+  static TextStyle? _style(BuildContext context) => Theme.of(
+    context,
+  ).textTheme.labelLarge?.copyWith(fontWeight: FontWeight.w600);
 
   /// The pill's width with a large Library.
   static double widthOf(BuildContext context) =>
@@ -571,8 +571,9 @@ class _HomeFirstReadingState extends ConsumerState<_HomeFirstReading> {
                   reading
                       ? context.l10n.homeFirstAdding(read)
                       : context.l10n.homeFirstAdded(stored),
-                  style: _HomeFirstReading._style(context)
-                      ?.copyWith(color: colorScheme.onPrimaryContainer),
+                  style: _HomeFirstReading._style(
+                    context,
+                  )?.copyWith(color: colorScheme.onPrimaryContainer),
                 ),
               ),
             ),

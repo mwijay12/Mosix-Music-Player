@@ -335,9 +335,9 @@ bool _afterPunctuation(List<int> runes, int index) {
 /// there it is whether Mosix is in the background, which includes it.
 Stream<bool> lockScreenShowing() {
   if (defaultTargetPlatform == TargetPlatform.android) {
-    return const EventChannel('com.zuancrisp.mosix/lock_screen')
-        .receiveBroadcastStream()
-        .map((showing) => showing == true);
+    return const EventChannel(
+      'com.zuancrisp.mosix/lock_screen',
+    ).receiveBroadcastStream().map((showing) => showing == true);
   }
   return _inBackground();
 }
@@ -346,9 +346,9 @@ Stream<bool> lockScreenShowing() {
 /// widget-only lyric updates pause while the screen is off in a pocket.
 Stream<bool> screenInteractive() {
   if (defaultTargetPlatform == TargetPlatform.android) {
-    return const EventChannel('com.zuancrisp.mosix/screen_interactive')
-        .receiveBroadcastStream()
-        .map((interactive) => interactive != false);
+    return const EventChannel(
+      'com.zuancrisp.mosix/screen_interactive',
+    ).receiveBroadcastStream().map((interactive) => interactive != false);
   }
   return Stream<bool>.value(true);
 }
@@ -397,10 +397,11 @@ final widgetLyricLine = ValueNotifier<PlacedLyricLine?>(null);
 
 /// Gives the lines of a song's saved lyrics the version a preference asks
 /// for, where they were saved without it.
-typedef LyricVersionFiller = Future<ParsedLyrics> Function(
-  ParsedLyrics lyrics,
-  LockScreenLyricsPreference preference,
-);
+typedef LyricVersionFiller =
+    Future<ParsedLyrics> Function(
+      ParsedLyrics lyrics,
+      LockScreenLyricsPreference preference,
+    );
 
 /// Shows the line being sung in place of the song's title on the lock
 /// screen, or of its artist with [keepTitle], while the listener has it on.

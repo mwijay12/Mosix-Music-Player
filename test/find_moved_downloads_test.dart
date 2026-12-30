@@ -165,9 +165,9 @@ void main() {
           });
         }
         if (call.method != 'inspectSafFiles') return null;
-        final requests = (jsonDecode(
-          arguments!['requests_json'] as String,
-        ) as List).cast<Map<String, dynamic>>();
+        final requests =
+            (jsonDecode(arguments!['requests_json'] as String) as List)
+                .cast<Map<String, dynamic>>();
         if (requests.first['tree_uri'] == newTree) {
           lookups?.add(requests.length);
         }

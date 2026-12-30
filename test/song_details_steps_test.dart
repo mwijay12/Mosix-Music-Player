@@ -75,9 +75,9 @@ void main() {
             ],
           });
         case 'reEnrichFile':
-          final request = jsonDecode(
-            (call.arguments as Map)['request_json'] as String,
-          ) as Map;
+          final request =
+              jsonDecode((call.arguments as Map)['request_json'] as String)
+                  as Map;
           if (request['preview_only'] != true) {
             await writing.future;
             return {'method': 'native'};

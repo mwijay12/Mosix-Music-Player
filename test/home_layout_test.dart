@@ -135,8 +135,9 @@ Future<void> _open(
 }
 
 AppSettings _settingsOf(WidgetTester tester, Type page) =>
-    ProviderScope.containerOf(tester.element(find.byType(page)))
-        .read(settingsProvider);
+    ProviderScope.containerOf(
+      tester.element(find.byType(page)),
+    ).read(settingsProvider);
 
 double _top(WidgetTester tester, String text) =>
     tester.getTopLeft(find.text(text)).dy;
@@ -260,8 +261,9 @@ void main() {
       expect(odd.hidden, isEmpty);
       expect(homeLayoutFromJson('nonsense'), const HomeLayout());
       expect(
-        AppSettings.fromJson(AppSettings(homeLayout: layout).toJson())
-            .homeLayout,
+        AppSettings.fromJson(
+          AppSettings(homeLayout: layout).toJson(),
+        ).homeLayout,
         layout,
       );
     });

@@ -592,8 +592,9 @@ void main() {
 
   group('Now Playing actions', () {
     test('uses the app bottom sheet instead of a platform popup menu', () {
-      final source = File('lib/screens/now_playing_screen.dart')
-          .readAsStringSync();
+      final source = File(
+        'lib/screens/now_playing_screen.dart',
+      ).readAsStringSync();
 
       expect(source, contains('showAppBottomSheet<String>'));
       expect(source, isNot(contains('PopupMenuButton')));
@@ -949,8 +950,9 @@ void main() {
 
       await tester.pumpWidget(
         MaterialApp(
-          theme: MosixTheme.build(Brightness.light)
-              .copyWith(platform: TargetPlatform.iOS),
+          theme: MosixTheme.build(
+            Brightness.light,
+          ).copyWith(platform: TargetPlatform.iOS),
           home: MediaQuery(
             data: const MediaQueryData(
               size: Size(430, 932),
@@ -1295,9 +1297,9 @@ void main() {
       expect(card.color?.a, 0);
       expect(
         card.color?.withValues(alpha: 1),
-        Theme.of(tester.element(find.text('Song')))
-            .colorScheme
-            .primaryContainer,
+        Theme.of(
+          tester.element(find.text('Song')),
+        ).colorScheme.primaryContainer,
       );
     });
 

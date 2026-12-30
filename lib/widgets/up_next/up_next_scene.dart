@@ -2468,8 +2468,9 @@ class UpNextScene extends ChangeNotifier {
       // A phone's slider keeps its touch radius free at both ends.
       final from = seek == null
           ? null
-          : const EdgeInsets.symmetric(horizontal: 24)
-                .deflateRect(_logical(seek.rect));
+          : const EdgeInsets.symmetric(
+              horizontal: 24,
+            ).deflateRect(_logical(seek.rect));
       final to = waveRect;
       final place = from == null ? to : Rect.lerp(from, to, open)!;
       final shown =

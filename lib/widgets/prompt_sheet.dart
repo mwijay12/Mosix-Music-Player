@@ -13,10 +13,8 @@ import 'package:mosix/widgets/sheet_pages.dart';
 // opened by the [StateBadge] that empty and error states use too.
 
 /// A prompt's title: short and bold, at the start edge.
-TextStyle? promptTitleStyle(BuildContext context) => Theme.of(context)
-    .textTheme
-    .titleLarge
-    ?.copyWith(
+TextStyle? promptTitleStyle(BuildContext context) =>
+    Theme.of(context).textTheme.titleLarge?.copyWith(
       fontWeight: FontWeight.w700,
       color: Theme.of(context).colorScheme.onSurface,
     );
@@ -39,10 +37,8 @@ Color promptDangerFill(ColorScheme scheme) {
 }
 
 /// A prompt's one plain sentence under the title.
-TextStyle? promptMessageStyle(BuildContext context) => Theme.of(context)
-    .textTheme
-    .bodyLarge
-    ?.copyWith(
+TextStyle? promptMessageStyle(BuildContext context) =>
+    Theme.of(context).textTheme.bodyLarge?.copyWith(
       height: 1.4,
       color: Theme.of(context).colorScheme.onSurfaceVariant,
     );

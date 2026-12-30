@@ -374,8 +374,9 @@ class _ListeningTouchPageState extends ConsumerState<ListeningTouchPage> {
     final details = selected != null
         ? words.mostly(chart.mostPlayed[selected])
         : words.details(chart);
-    final detailsStyle = Theme.of(context).textTheme.bodyLarge
-        ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant);
+    final detailsStyle = Theme.of(context).textTheme.bodyLarge?.copyWith(
+      color: Theme.of(context).colorScheme.onSurfaceVariant,
+    );
     final figures = [
       _header(context, chart, selected, words),
       Padding(

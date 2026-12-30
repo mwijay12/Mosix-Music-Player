@@ -132,8 +132,9 @@ class _LinkDevicesHeroState extends ConsumerState<LinkDevicesHero> {
     final item = ref.watch(currentMediaItemProvider).value;
     final playing = ref.watch(playbackPlayingProvider);
     final moving = ref.watch(
-      linkConnectDevicesProvider(server.serverId)
-          .select((devices) => devices.transferring),
+      linkConnectDevicesProvider(
+        server.serverId,
+      ).select((devices) => devices.transferring),
     );
     final place =
         _going ??

@@ -955,11 +955,12 @@ class _SoundShapeState extends State<SoundShape>
             _active,
             filter.copyWith(
               frequency:
-                  roundedFrequency(filter.frequency * math.pow(2, by / 12))
-                      .clamp(
-                        EqualizerFilter.minFrequency,
-                        EqualizerFilter.maxFrequency,
-                      ),
+                  roundedFrequency(
+                    filter.frequency * math.pow(2, by / 12),
+                  ).clamp(
+                    EqualizerFilter.minFrequency,
+                    EqualizerFilter.maxFrequency,
+                  ),
             ),
           );
           _aim();

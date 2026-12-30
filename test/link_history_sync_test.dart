@@ -263,8 +263,9 @@ void main() {
       expect((await store.apply(changed)).applied, 4);
       expect((await store.apply(changed)).applied, 0);
       expect(
-        (await _listening(db))
-            .map((row) => (row['track_key'], row['milliseconds'])),
+        (await _listening(
+          db,
+        )).map((row) => (row['track_key'], row['milliseconds'])),
         [('one', 160), ('two', 80), ('one', 7), ('two', 7)],
       );
     },
@@ -313,8 +314,9 @@ void main() {
     expect(expected['/phone/new.flac'], '/phone/new.flac');
 
     final counted = CountingSyncDatabase(db);
-    final result = await LinkHistorySyncStore(() async => counted)
-        .apply(events);
+    final result = await LinkHistorySyncStore(
+      () async => counted,
+    ).apply(events);
 
     expect(result.applied, events.length);
     final rows = await db.rawQuery(

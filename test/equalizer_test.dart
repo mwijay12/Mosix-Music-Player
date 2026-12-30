@@ -99,9 +99,9 @@ void main() {
     expect(serializations, 1);
     final prefs = await SharedPreferences.getInstance();
     Object? savedPreamp() {
-      final stored = jsonDecode(
-        prefs.getString(EqualizerController.storageKey)!,
-      ) as Map<String, dynamic>;
+      final stored =
+          jsonDecode(prefs.getString(EqualizerController.storageKey)!)
+              as Map<String, dynamic>;
       return (stored['settings'] as Map<String, dynamic>)['preamp'];
     }
 
@@ -674,8 +674,9 @@ void main() {
               localizationsDelegates: AppLocalizations.localizationsDelegates,
               supportedLocales: AppLocalizations.supportedLocales,
               builder: (context, child) => MediaQuery(
-                data: MediaQuery.of(context)
-                    .copyWith(textScaler: const TextScaler.linear(1.8)),
+                data: MediaQuery.of(
+                  context,
+                ).copyWith(textScaler: const TextScaler.linear(1.8)),
                 child: child!,
               ),
               home: const EqualizerScreen(),

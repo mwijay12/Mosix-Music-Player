@@ -218,8 +218,9 @@ void main() {
           child: MaterialApp(
             theme: mosix ? MosixTheme.build(Brightness.light) : ThemeData(),
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(context)
-                  .copyWith(textScaler: TextScaler.linear(mosix ? 2 : 1)),
+              data: MediaQuery.of(
+                context,
+              ).copyWith(textScaler: TextScaler.linear(mosix ? 2 : 1)),
               child: AppScaffoldMessenger(child: child!),
             ),
             localizationsDelegates: AppLocalizations.localizationsDelegates,
@@ -265,8 +266,9 @@ void main() {
           child: MaterialApp(
             theme: mosix ? MosixTheme.build(Brightness.dark) : AppTheme.dark(),
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(context)
-                  .copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(
+                context,
+              ).copyWith(disableAnimations: reducedMotion),
               child: AppScaffoldMessenger(child: child!),
             ),
             home: Builder(
@@ -280,9 +282,9 @@ void main() {
       );
       ScaffoldFeatureController<SnackBar, SnackBarClosedReason> show(
         String text,
-      ) =>
-          ScaffoldMessenger.of(messageContext)
-              .showSnackBar(SnackBar(content: Text(text)));
+      ) => ScaffoldMessenger.of(
+        messageContext,
+      ).showSnackBar(SnackBar(content: Text(text)));
 
       final first = show('First');
       await tester.pumpAndSettle();
@@ -459,9 +461,9 @@ void main() {
     );
     ScaffoldFeatureController<SnackBar, SnackBarClosedReason> show(
       String text,
-    ) =>
-        ScaffoldMessenger.of(messageContext)
-            .showSnackBar(SnackBar(content: Text(text)));
+    ) => ScaffoldMessenger.of(
+      messageContext,
+    ).showSnackBar(SnackBar(content: Text(text)));
 
     final first = show('First');
     await tester.pumpAndSettle();
@@ -509,8 +511,9 @@ void main() {
             builder: (context, setState) {
               update = setState;
               return MediaQuery(
-                data: MediaQuery.of(context)
-                    .copyWith(accessibleNavigation: accessible),
+                data: MediaQuery.of(
+                  context,
+                ).copyWith(accessibleNavigation: accessible),
                 child: AppScaffoldMessenger(child: child!),
               );
             },
@@ -588,8 +591,9 @@ void main() {
     showAppSnackBar(page, content: const Text('Saved'));
     await tester.pumpAndSettle();
     final place = tester.getRect(find.text('Saved'));
-    Navigator.of(page)
-        .push(MaterialPageRoute<void>(builder: (_) => screen('Two')));
+    Navigator.of(
+      page,
+    ).push(MaterialPageRoute<void>(builder: (_) => screen('Two')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 120));
     expect(find.text('Saved'), findsOneWidget);

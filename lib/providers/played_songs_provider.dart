@@ -84,8 +84,10 @@ Future<List<PlayedSong>> matchPlayedSongs(
       : await _presentFiles(outside.values.toSet());
   return [
     for (final total in totals)
-      if (matches[total.track.key] case (item: final item, hidden: false)
-          when item != null || present[outside[total.track.key]] == true)
+      if (matches[total.track.key] case (
+        item: final item,
+        hidden: false,
+      ) when item != null || present[outside[total.track.key]] == true)
         (track: total.track, item: item),
   ];
 }
@@ -102,8 +104,9 @@ Future<Map<String, bool?>> _presentFiles(Set<String> files) async {
   for (var i = 0; i < rest.length; i += limit) {
     await Future.wait(
       rest.skip(i).take(limit).map((path) async {
-        results[path] = await backingFileExists(path)
-            .catchError((Object _) => false);
+        results[path] = await backingFileExists(
+          path,
+        ).catchError((Object _) => false);
       }),
     );
   }

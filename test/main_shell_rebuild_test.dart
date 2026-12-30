@@ -70,7 +70,6 @@ import 'package:mosix/widgets/tool_button_group.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:mosix/widgets/app_snack_bar.dart';
-
 import 'support/tooltip_finder.dart';
 
 void main() {
@@ -83,10 +82,8 @@ void main() {
   setUp(() {
     schedulingStrategy = SchedulerBinding.instance.schedulingStrategy;
     // Idle tab preloads otherwise poll between frames under fake time.
-    SchedulerBinding.instance.schedulingStrategy = ({
-      required priority,
-      required scheduler,
-    }) => true;
+    SchedulerBinding.instance.schedulingStrategy =
+        ({required priority, required scheduler}) => true;
     SharedPreferences.setMockInitialValues({});
     messenger.setMockMethodCallHandler(backend, (_) async => null);
     desktopSidebarCollapsed.value = false;
@@ -1639,8 +1636,9 @@ void main() {
     );
     expect(bar, findsOneWidget);
     expect(filters, findsNothing);
-    final settings = ProviderScope.containerOf(tester.element(bar))
-        .read(settingsProvider.notifier);
+    final settings = ProviderScope.containerOf(
+      tester.element(bar),
+    ).read(settingsProvider.notifier);
     settings.setForceBackdropBlur(true);
     await settle(tester);
     expect(filters, findsWidgets);
@@ -2086,8 +2084,9 @@ void main() {
         await settle(tester);
         final window = size ?? const Size(430, 932);
         final rail = size == _landscapeTablet || size == _landscapePhone;
-        final app = Theme.of(tester.element(find.byType(MainShell)))
-            .colorScheme;
+        final app = Theme.of(
+          tester.element(find.byType(MainShell)),
+        ).colorScheme;
         final bar = find.byType(FloatingNavigationBar);
         final mini = find.byType(MiniPlayer);
         expect(bar, rail ? findsNothing : findsOneWidget);

@@ -629,8 +629,9 @@ void main() {
       tester,
     ) async {
       await boot(tester);
-      final source = File('rust_backend/crates/link/src/permissions.rs')
-          .readAsStringSync();
+      final source = File(
+        'rust_backend/crates/link/src/permissions.rs',
+      ).readAsStringSync();
       final table = RegExp(
         r'const OPS: &\[\(&str, Need\)\] = &\[(.*?)\n\];',
         dotAll: true,

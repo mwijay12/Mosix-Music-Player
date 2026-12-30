@@ -533,9 +533,9 @@ void main() {
 
     Future<void> approach(Finder part) async {
       final box = tester.renderObject(part);
-      final top = RenderAbstractViewport.of(box)
-          .getOffsetToReveal(box, 0)
-          .offset;
+      final top = RenderAbstractViewport.of(
+        box,
+      ).getOffsetToReveal(box, 0).offset;
       position.jumpTo(top - position.viewportDimension - 100);
       await tester.pump();
       await tester.pump();
@@ -577,9 +577,9 @@ void main() {
     final artists = find.byType(ProfileArtists, skipOffstage: false);
     final position = Scrollable.of(tester.element(artists)).position;
     final box = tester.renderObject<RenderBox>(artists);
-    final start = RenderAbstractViewport.of(box)
-        .getOffsetToReveal(box, 0)
-        .offset;
+    final start = RenderAbstractViewport.of(
+      box,
+    ).getOffsetToReveal(box, 0).offset;
     final end = start + box.size.height;
     expect(portraits, isEmpty);
     position.jumpTo(position.maxScrollExtent);
@@ -811,8 +811,9 @@ void main() {
           child: ValueListenableBuilder(
             valueListenable: state,
             builder: (context, value, child) => MediaQuery(
-              data: MediaQuery.of(context)
-                  .copyWith(disableAnimations: value.still),
+              data: MediaQuery.of(
+                context,
+              ).copyWith(disableAnimations: value.still),
               child: ProfileArrival(child: value.show ? child : null),
             ),
             child: TextButton(
@@ -1115,8 +1116,9 @@ void main() {
   ) async {
     await _open(tester);
     final motion = _stage(tester).motion;
-    final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-        .position;
+    final position = Scrollable.of(
+      tester.element(find.byType(ProfileGoals)),
+    ).position;
     final transform = find
         .descendant(
           of: find.byType(ProfileHead),
@@ -1165,8 +1167,9 @@ void main() {
     final slider = find.semantics.byPredicate(
       (node) => node.getSemanticsData().flagsCollection.isSlider,
     );
-    final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-        .position;
+    final position = Scrollable.of(
+      tester.element(find.byType(ProfileGoals)),
+    ).position;
     expect(slider, findsOne);
     expect(ring.face, ProfileFace.day);
     position.jumpTo(155);
@@ -1212,8 +1215,9 @@ void main() {
       tier: MaterialMotionTier.high,
     );
     final motion = _stage(tester).motion;
-    final position = Scrollable.of(tester.element(find.byType(ProfileStage)))
-        .position;
+    final position = Scrollable.of(
+      tester.element(find.byType(ProfileStage)),
+    ).position;
     motion.look((ring) => ring.show(ProfileFace.sound));
     await _run(tester, 2000);
     expect(motion.isMoving, isTrue);
@@ -1341,8 +1345,9 @@ void main() {
         await _run(tester, 500);
         await finger.up();
       } else if (interruption.startsWith('docking')) {
-        Scrollable.of(tester.element(find.byType(ProfileStage))).position
-            .jumpTo(155);
+        Scrollable.of(
+          tester.element(find.byType(ProfileStage)),
+        ).position.jumpTo(155);
         expect(motion.ring.visible, isFalse);
         if (interruption == 'docking') {
           await tester.pump();
@@ -1392,8 +1397,9 @@ void main() {
         tester.element(find.byType(ProfileStage)),
         listen: false,
       );
-      final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-          .position;
+      final position = Scrollable.of(
+        tester.element(find.byType(ProfileGoals)),
+      ).position;
       position.jumpTo(position.maxScrollExtent);
       await tester.pumpAndSettle();
       final bottom = position.pixels;
@@ -1417,8 +1423,9 @@ void main() {
     tester,
   ) async {
     await _open(tester, tier: MaterialMotionTier.low);
-    final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-        .position;
+    final position = Scrollable.of(
+      tester.element(find.byType(ProfileGoals)),
+    ).position;
     position.jumpTo(position.maxScrollExtent);
     await tester.pump();
     expect(position.pixels, greaterThan(0));
@@ -1752,8 +1759,9 @@ void main() {
     addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
     await _open(tester);
     final motion = _stage(tester).motion;
-    final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-        .position;
+    final position = Scrollable.of(
+      tester.element(find.byType(ProfileGoals)),
+    ).position;
     expect(motion.hasArrived(ProfilePart.ways), isFalse);
     position.jumpTo(position.maxScrollExtent);
     await tester.pumpAndSettle();
@@ -2114,8 +2122,9 @@ void main() {
     final route = ModalRoute.of(tester.element(find.byType(ProfileStage)))!;
     final card = find.text('Listening statistics').hitTestable();
     Future<void> showCard() async {
-      final position = Scrollable.of(tester.element(find.byType(ProfileGoals)))
-          .position;
+      final position = Scrollable.of(
+        tester.element(find.byType(ProfileGoals)),
+      ).position;
       position.jumpTo(position.maxScrollExtent);
       await tester.pumpAndSettle();
       expect(card, findsOneWidget);

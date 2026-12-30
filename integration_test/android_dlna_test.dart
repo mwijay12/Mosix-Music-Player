@@ -24,8 +24,9 @@ void main() {
     if (!Platform.isAndroid) return;
     final dir = await Directory.systemTemp.createTemp('dlna-test-');
     addTearDown(() => dir.delete(recursive: true));
-    final file = await File('${dir.path}/song.flac')
-        .writeAsString('fLaC123456789');
+    final file = await File(
+      '${dir.path}/song.flac',
+    ).writeAsString('fLaC123456789');
     final db = await openDatabase(
       '${dir.path}/history.db',
       version: HistoryDatabase.schemaVersion,

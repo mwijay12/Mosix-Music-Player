@@ -122,10 +122,12 @@ void main() {
         )
         .singleWhere((button) => button.selected != null)
         .selected;
-    final collections = ProviderScope.containerOf(
-      header,
-      listen: false,
-    ).read(libraryCollectionsProvider.notifier) as _Collections;
+    final collections =
+        ProviderScope.containerOf(
+              header,
+              listen: false,
+            ).read(libraryCollectionsProvider.notifier)
+            as _Collections;
     final loved = _Loved();
     collections.replace(loved);
     await tester.pump();

@@ -25,9 +25,9 @@ import 'support/tooltip_finder.dart';
 Finder _within(Finder of, Finder matching) =>
     find.descendant(of: of, matching: matching);
 
-ShelfMotion _motion(WidgetTester tester) =>
-    ProviderScope.containerOf(tester.element(find.byType(ShelfCanvas).last))
-        .read(shelfMotionProvider);
+ShelfMotion _motion(WidgetTester tester) => ProviderScope.containerOf(
+  tester.element(find.byType(ShelfCanvas).last),
+).read(shelfMotionProvider);
 
 double _top(WidgetTester tester, String text) =>
     tester.getTopLeft(find.text(text).last).dy;

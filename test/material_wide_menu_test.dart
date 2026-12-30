@@ -150,8 +150,9 @@ void main() {
       await _open(tester, const Offset(200, 120), []);
 
       final theme = _menuTheme(tester);
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       final colors = _colors(tester, theme);
       expect(colors.container, scheme.surfaceContainerHigh);
       expect(colors.selectedContainer, scheme.secondaryContainer);
@@ -391,8 +392,9 @@ void main() {
       _window(tester, const Size(1280, 800));
       await _open(tester, const Offset(300, 200), [], reduceMotion: true);
 
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       final checked = tester
           .widgetList<Material>(
             find.ancestor(

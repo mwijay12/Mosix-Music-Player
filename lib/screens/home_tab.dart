@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:io';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
-
 import 'package:audio_service/audio_service.dart' show MediaItem;
 import 'package:cupertino_ui/cupertino_ui.dart'
     show CupertinoButton, CupertinoIcons;
@@ -1482,8 +1481,9 @@ class _HomeTabState extends ConsumerState<HomeTab>
   List<Widget> _buildDesktopSearchToolbarSlivers(Extension? extension) {
     final online = extension?.displayName ?? context.l10n.librarySourceOnline;
     // Equal segments, each hugging the longer label.
-    final labelStyle = Theme.of(context).textTheme.bodyMedium
-        ?.copyWith(fontWeight: FontWeight.w600);
+    final labelStyle = Theme.of(
+      context,
+    ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600);
     double labelWidth(String label) {
       final painter = TextPainter(
         text: TextSpan(text: label, style: labelStyle),
@@ -2060,8 +2060,9 @@ class _HomeTabState extends ConsumerState<HomeTab>
         Text(
           context.l10n.homeEmptySubtitle,
           textAlign: TextAlign.center,
-          style: Theme.of(context).textTheme.bodyMedium
-              ?.copyWith(color: colorScheme.onSurfaceVariant),
+          style: Theme.of(
+            context,
+          ).textTheme.bodyMedium?.copyWith(color: colorScheme.onSurfaceVariant),
         ),
         const SizedBox(height: 20),
         ExpressiveButton(

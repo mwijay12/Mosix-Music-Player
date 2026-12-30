@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mosix/services/app_state_database.dart';
 import 'package:mosix/services/cover_store.dart';

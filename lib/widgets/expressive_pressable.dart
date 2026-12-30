@@ -13,10 +13,11 @@ import 'package:mosix/widgets/settings_group.dart' show materialRefreshedLayout;
 
 /// Builds a surface that keeps its own ink: pass [onHighlightChanged] to
 /// its `InkWell`.
-typedef ExpressivePressBuilder = Widget Function(
-  BuildContext context,
-  ValueChanged<bool> onHighlightChanged,
-);
+typedef ExpressivePressBuilder =
+    Widget Function(
+      BuildContext context,
+      ValueChanged<bool> onHighlightChanged,
+    );
 
 /// A Material surface that gives under a press and springs back, and with
 /// [pressedShape] tightens its corners as a pressed button. On a phone,

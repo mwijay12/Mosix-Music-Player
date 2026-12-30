@@ -7,9 +7,8 @@ import 'package:mosix/services/library_database.dart';
 
 /// Whether the Library's index has each requested song, in one batch. It
 /// checks no file.
-typedef LibrarySongLookup = Future<List<bool>> Function(
-  List<HistoryLookupRequest> songs,
-);
+typedef LibrarySongLookup =
+    Future<List<bool>> Function(List<HistoryLookupRequest> songs);
 
 final librarySongLookupProvider = Provider<LibrarySongLookup>(
   (ref) => (songs) async {

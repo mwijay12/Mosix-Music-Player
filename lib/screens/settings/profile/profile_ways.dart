@@ -409,8 +409,9 @@ class _StatisticsWay extends StatelessWidget {
       title: l10n.listeningStats,
       note: months.isEmpty ? null : l10n.profileLast12Months,
       color: page,
-      onTap: () => Navigator.of(context)
-          .push(slidePageRoute<void>(page: const ListeningStatisticsScreen())),
+      onTap: () => Navigator.of(
+        context,
+      ).push(slidePageRoute<void>(page: const ListeningStatisticsScreen())),
       picture: CustomPaint(
         painter: _MonthBars(
           motion: motion,

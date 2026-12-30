@@ -18,10 +18,11 @@ import 'package:mosix/utils/string_utils.dart';
 
 /// Finds the songs every incomplete Library album misses. Null when no
 /// extension can look albums up. [onProgress] hears each album done.
-typedef AlbumGapFinder = Future<AlbumGapFill?> Function({
-  required void Function(int done, int total) onProgress,
-  required bool Function() cancelled,
-});
+typedef AlbumGapFinder =
+    Future<AlbumGapFill?> Function({
+      required void Function(int done, int total) onProgress,
+      required bool Function() cancelled,
+    });
 
 final _log = AppLogger('AlbumGapFill');
 

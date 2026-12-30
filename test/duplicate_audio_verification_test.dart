@@ -138,8 +138,9 @@ void main() {
   test('a retained symlink cannot protect the file it points to', () async {
     final folder = await Directory.systemTemp.createTemp('duplicate-link-');
     addTearDown(() => folder.delete(recursive: true));
-    final song = await File('${folder.path}/original.flac')
-        .writeAsString('audio');
+    final song = await File(
+      '${folder.path}/original.flac',
+    ).writeAsString('audio');
     final link = await Link('${folder.path}/alias.flac').create(song.path);
     IsrcDuplicateEntry entry(String path) => IsrcDuplicateEntry(
       id: path,

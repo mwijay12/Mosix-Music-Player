@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
-
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path_provider/path_provider.dart';
@@ -726,8 +725,9 @@ class ExtensionNotifier extends Notifier<ExtensionState> {
       final repoState = ref.read(repoProvider);
       if (repoState.isInitialized) configuredUrls = repoState.registryUrls;
       final tmp = await getTemporaryDirectory();
-      destDir = await Directory('${tmp.path}/mosix_restore_ext')
-          .create(recursive: true);
+      destDir = await Directory(
+        '${tmp.path}/mosix_restore_ext',
+      ).create(recursive: true);
     } catch (e) {
       _log.w('Restore: failed to prepare extension store: $e');
     }

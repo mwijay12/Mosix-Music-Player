@@ -378,8 +378,9 @@ void main() {
     player.mediaItem.add(media);
     player.playbackState.add(
       PlaybackState(
-        controls: const PlaybackNotification(mosix: true)
-            .controls(playing: true, item: media),
+        controls: const PlaybackNotification(
+          mosix: true,
+        ).controls(playing: true, item: media),
       ),
     );
     await settle();

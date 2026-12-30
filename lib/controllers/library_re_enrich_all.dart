@@ -8,9 +8,8 @@ import 'package:mosix/providers/settings_provider.dart';
 import 'package:mosix/services/library_database.dart';
 import 'package:mosix/widgets/app_snack_bar.dart';
 
-typedef LibraryTrackPageReader = Future<QueueLibraryDbPage> Function(
-  QueueLibraryDbQuery query,
-);
+typedef LibraryTrackPageReader =
+    Future<QueueLibraryDbPage> Function(QueueLibraryDbQuery query);
 
 /// Every Library song whose file this device can write tags to, in Library
 /// order: downloads and the songs of enabled Library folders. Songs served

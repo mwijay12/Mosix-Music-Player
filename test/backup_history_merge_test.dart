@@ -46,9 +46,9 @@ void main() {
     await ndjson.writeAsString(backup.map(jsonEncode).join('\n'));
     String? sentMode;
     messenger.setMockMethodCallHandler(channel, (call) async {
-      final request = jsonDecode(
-        (call.arguments as Map)['request_json'] as String,
-      ) as Map<String, dynamic>;
+      final request =
+          jsonDecode((call.arguments as Map)['request_json'] as String)
+              as Map<String, dynamic>;
       expect(request['operation'], 'backup_history_import');
       sentMode = request['mode'] as String?;
       final staging = await SqliteProcessDatabase.open(

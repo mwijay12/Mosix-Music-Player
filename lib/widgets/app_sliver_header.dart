@@ -372,8 +372,9 @@ class AppSliverHeader extends StatelessWidget {
                   spacing: 4,
                   children: [
                     AppIconButton(
-                      tooltip: MaterialLocalizations.of(context)
-                          .backButtonTooltip,
+                      tooltip: MaterialLocalizations.of(
+                        context,
+                      ).backButtonTooltip,
                       onPressed: onBack ?? () => Navigator.maybePop(context),
                       icon: const AppIcon.adaptive(Icons.arrow_back),
                     ),
@@ -403,8 +404,9 @@ class AppSliverHeader extends StatelessWidget {
         leading: showLeading
             ? leading ??
                   MosixToolbarDisc(
-                    tooltip: MaterialLocalizations.of(context)
-                        .backButtonTooltip,
+                    tooltip: MaterialLocalizations.of(
+                      context,
+                    ).backButtonTooltip,
                     icon: Icons.arrow_back,
                     onPressed: onBack ?? () => Navigator.pop(context),
                   )
@@ -684,8 +686,9 @@ class AppSliverHeader extends StatelessWidget {
                 barGlass,
                 ownLeading == null
                     ? AppIconButton(
-                        tooltip: MaterialLocalizations.of(context)
-                            .backButtonTooltip,
+                        tooltip: MaterialLocalizations.of(
+                          context,
+                        ).backButtonTooltip,
                         icon: const AppIcon.adaptive(Icons.arrow_back),
                         onPressed: onBack ?? () => Navigator.pop(context),
                       )
@@ -706,8 +709,9 @@ class AppSliverHeader extends StatelessWidget {
       return _latchHeader(
         context,
         maxHeight: maxHeight,
-        titleStyle: Theme.of(context).textTheme.titleLarge!
-            .merge(wideTitleStyle),
+        titleStyle: Theme.of(
+          context,
+        ).textTheme.titleLarge!.merge(wideTitleStyle),
         contentMargin: contentMargin,
         edgeInset: edgeInset,
         trailingInset: trailingInset,
@@ -1331,8 +1335,9 @@ class _MosixDesktopToolbar extends StatelessWidget {
     // that never ends hides them and, unlike TooltipVisibility, keeps their
     // labels for screen readers.
     return TooltipTheme(
-      data: TooltipTheme.of(context)
-          .copyWith(waitDuration: const Duration(days: 1)),
+      data: TooltipTheme.of(
+        context,
+      ).copyWith(waitDuration: const Duration(days: 1)),
       child: DesktopTopRow(
         trailing: _trailing,
         child: _bar(context, colorScheme, active),

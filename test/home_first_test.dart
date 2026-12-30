@@ -280,10 +280,9 @@ void main() {
         ),
       ),
     );
-    bool visible() =>
-        TickerMode.getValuesNotifier(tester.element(find.byType(HomeFirstTile)))
-            .value
-            .enabled;
+    bool visible() => TickerMode.getValuesNotifier(
+      tester.element(find.byType(HomeFirstTile)),
+    ).value.enabled;
     expect(visible(), isFalse);
     final built = await builtWidgets(() async {
       for (var i = 0; i < 6; i++) {

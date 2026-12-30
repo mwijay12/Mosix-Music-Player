@@ -424,11 +424,13 @@ class RenderHeroSliver extends RenderSliver
     final m = _metrics;
     final width = _width = constraints.crossAxisExtent;
     final loose = BoxConstraints(maxWidth: width);
-    _part(HeroSlot.clock)
-        ?.layout(BoxConstraints.tight(Size(width, m.statusBar)));
+    _part(
+      HeroSlot.clock,
+    )?.layout(BoxConstraints.tight(Size(width, m.statusBar)));
     _part(HeroSlot.picture)?.layout(BoxConstraints.tight(Size.square(m.side)));
-    _part(HeroSlot.main)
-        ?.layout(BoxConstraints.tight(Size.square(m.buttonRadius(_kind) * 2)));
+    _part(
+      HeroSlot.main,
+    )?.layout(BoxConstraints.tight(Size.square(m.buttonRadius(_kind) * 2)));
     for (final slot in const [HeroSlot.leading, HeroSlot.trailing]) {
       _part(slot)?.layout(
         loose.copyWith(maxHeight: HeroMetrics.barHeight),

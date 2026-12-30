@@ -747,8 +747,9 @@ void main() {
 
     addTearDown(tester.view.reset);
     final phone = await note(const Size(400, 800));
-    final textTheme = Theme.of(tester.element(find.text('Opens first')))
-        .textTheme;
+    final textTheme = Theme.of(
+      tester.element(find.text('Opens first')),
+    ).textTheme;
     expect(phone?.fontSize, textTheme.bodySmall?.fontSize);
     final wide = await note(const Size(1000, 800));
     expect(wide?.fontSize, textTheme.bodyMedium?.fontSize);
@@ -862,9 +863,9 @@ void main() {
                     // The player passes its own tier, as here.
                     onPressed: () => showAppBottomSheet<void>(
                       context: context,
-                      backgroundColor: Theme.of(context)
-                          .colorScheme
-                          .surfaceContainerHigh,
+                      backgroundColor: Theme.of(
+                        context,
+                      ).colorScheme.surfaceContainerHigh,
                       builder: (_) => const SettingsGroup(
                         children: [
                           SettingsItem(title: 'First'),

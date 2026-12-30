@@ -1,6 +1,5 @@
 import 'dart:collection';
 import 'dart:math';
-
 import 'package:mosix/models/download_item.dart';
 import 'package:mosix/models/track.dart';
 import 'package:mosix/providers/download_queue_state.dart';

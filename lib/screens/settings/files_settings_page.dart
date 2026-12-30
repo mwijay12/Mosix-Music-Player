@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:io';
-
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:material_3_expressive/material_3_expressive.dart';
@@ -384,8 +383,9 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
             Expanded(
               child: Text(
                 context.l10n.allFilesAccessDescription,
-                style: Theme.of(context).textTheme.bodySmall
-                    ?.copyWith(color: colorScheme.onSurfaceVariant),
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                  color: colorScheme.onSurfaceVariant,
+                ),
               ),
             ),
           ],
@@ -879,9 +879,9 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
                                 context.friendlyError(e),
                               ),
                             ),
-                            backgroundColor: Theme.of(context)
-                                .colorScheme
-                                .error,
+                            backgroundColor: Theme.of(
+                              context,
+                            ).colorScheme.error,
                             duration: const Duration(seconds: 4),
                           ),
                         );
@@ -899,9 +899,9 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
                             content: Text(problem.message(context.l10n)),
-                            backgroundColor: Theme.of(context)
-                                .colorScheme
-                                .error,
+                            backgroundColor: Theme.of(
+                              context,
+                            ).colorScheme.error,
                             duration: const Duration(seconds: 4),
                           ),
                         );

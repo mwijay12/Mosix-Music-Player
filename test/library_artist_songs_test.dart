@@ -451,8 +451,9 @@ void main() {
     ];
     expect(pages, all.take(6));
     expect(
-      (await store.artistPage(const QueueLibraryDbQuery(searchQuery: 'FIN')))
-          .single['artist_key'],
+      (await store.artistPage(
+        const QueueLibraryDbQuery(searchQuery: 'FIN'),
+      )).single['artist_key'],
       'finn',
     );
     for (final read in [store.albumPage, store.counts, store.albumPage]) {

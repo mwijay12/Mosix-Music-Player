@@ -391,8 +391,9 @@ void main() {
       expect(filters, findsNothing);
       await gesture.up();
       await tester.pumpAndSettle();
-      final theme = ProviderScope.containerOf(tester.element(bar))
-          .read(themeProvider.notifier);
+      final theme = ProviderScope.containerOf(
+        tester.element(bar),
+      ).read(themeProvider.notifier);
       await theme.setMosixFullLiquidGlass(true);
       await tester.pumpAndSettle();
       expect(lenses, findsNWidgets(2));
@@ -418,8 +419,9 @@ void main() {
         of: bar,
         matching: find.byType(AdaptiveGlass),
       );
-      final theme = ProviderScope.containerOf(tester.element(bar))
-          .read(themeProvider.notifier);
+      final theme = ProviderScope.containerOf(
+        tester.element(bar),
+      ).read(themeProvider.notifier);
       expect(lenses, findsNothing);
       await theme.setMosixFullLiquidGlass(true);
       await tester.pumpAndSettle();
@@ -1031,7 +1033,8 @@ void main() {
       expect(
         playerBuilds,
         lessThanOrEqualTo(2),
-        reason: 'The player rebuilds for compact mode, not for every animation tick',
+        reason:
+            'The player rebuilds for compact mode, not for every animation tick',
       );
       expect(tester.takeException(), isNull);
     },

@@ -123,8 +123,9 @@ extension _HomeTabSearchResultsUI on _HomeTabState {
                     const SizedBox(height: 4),
                     Text(
                       l10n.errorUrlNotRecognizedMessage,
-                      style: Theme.of(context).textTheme.bodySmall
-                          ?.copyWith(color: colorScheme.onErrorContainer),
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: colorScheme.onErrorContainer,
+                      ),
                     ),
                   ],
                 ),
@@ -922,8 +923,9 @@ extension _HomeTabSearchResultsUI on _HomeTabState {
                         fontWeight: FontWeight.w700,
                         color: colorScheme.onSurface,
                       )
-                    : Theme.of(context).textTheme.titleSmall
-                          ?.copyWith(color: colorScheme.onSurfaceVariant),
+                    : Theme.of(context).textTheme.titleSmall?.copyWith(
+                        color: colorScheme.onSurfaceVariant,
+                      ),
               ),
             ),
             if (onShowAll != null) _buildShowAllButton(title, onShowAll),
@@ -1180,8 +1182,9 @@ extension _HomeTabSearchResultsUI on _HomeTabState {
                   ),
                   Text(
                     context.l10n.historyFilterAll,
-                    style: Theme.of(context).textTheme.bodyMedium
-                        ?.copyWith(color: colorScheme.primary),
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: colorScheme.primary,
+                    ),
                   ),
                 ],
               ),
