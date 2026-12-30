@@ -214,6 +214,13 @@ flutter:
     - COPYING
     - assets/images/
     - assets/brand/logo/png/mosix-lockup-horizontal-white@1x.png
+    - assets/brand/logo/svg/audenic-mark.svg
+    - assets/brand/logo/png/audenic-mark@1x.png
+    - assets/brand/logo/png/audenic-mark@2x.png
+    - assets/brand/logo/png/audenic-mark@4x.png
+    - assets/brand/logo/png/audenic-mark-white@1x.png
+    - assets/brand/logo/png/audenic-mark-white@2x.png
+    - assets/brand/logo/png/audenic-mark-white@4x.png
     - assets/fonts/Inter-LICENSE.txt
     - assets/fonts/GoogleSansFlex-LICENSE.txt
     - assets/licenses/usb.txt

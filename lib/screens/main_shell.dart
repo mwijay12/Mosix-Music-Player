@@ -38,7 +38,6 @@ import 'package:mosix/screens/library_directory_screen.dart';
 import 'package:mosix/screens/library_tracks_folder_screen.dart';
 import 'package:mosix/screens/listening_statistics_screen.dart';
 import 'package:mosix/screens/mosix_library_screen.dart';
-import 'package:mosix/screens/repo_tab.dart';
 import 'package:mosix/screens/queue_tab.dart';
 import 'package:mosix/screens/settings/places/place_parts.dart'
     show settingsPartPage;
@@ -78,6 +77,7 @@ import 'package:mosix/widgets/tv_shell.dart';
 import 'package:mosix/widgets/lazy_tab_view.dart';
 import 'package:mosix/models/outside_look.dart';
 import 'package:mosix/models/settings.dart';
+import 'package:mosix/screens/explore/explore_online_screen.dart';
 import 'package:mosix/screens/radio_tab.dart';
 import 'package:mosix/widgets/link/link_actions.dart';
 import 'package:mosix/widgets/expressive_navigation_bar.dart';
@@ -1181,10 +1181,10 @@ class _MainShellState extends ConsumerState<MainShell>
             tab: tab,
             icon: mosix
                 ? CupertinoIcons.square_grid_2x2
-                : Icons.extension_outlined,
+                : Icons.explore_outlined,
             selectedIcon: mosix
                 ? CupertinoIcons.square_grid_2x2_fill
-                : Icons.extension,
+                : Icons.explore,
             label: l10n.navStore,
             watchCount: _watchRepoUpdatesCount,
           ),
@@ -1476,7 +1476,7 @@ class _MainShellState extends ConsumerState<MainShell>
           navigatorKey: _repoTabNavigatorKey,
           observers: [_repoPreviewStopObserver],
           heroAnimationsEnabled: heroAnimationsEnabled,
-          child: const RepoTab(),
+          child: const ExploreOnlineScreen(),
         ),
       _TabNavigator(
         key: const ValueKey('tab-search'),
@@ -1759,12 +1759,12 @@ class _MainShellState extends ConsumerState<MainShell>
                   )
                 : const NavigationBadge(
                     watchCount: _watchRepoUpdatesCount,
-                    child: AppIcon(Icons.extension_outlined),
+                    child: AppIcon(Icons.explore_outlined),
                   ),
             selectedIcon: BouncingIcon(
               child: const NavigationBadge(
                 watchCount: _watchRepoUpdatesCount,
-                child: AppIcon(Icons.extension),
+                child: AppIcon(Icons.explore),
               ),
             ),
             label: l10n.navStore,
