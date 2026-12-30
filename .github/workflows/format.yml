@@ -42,16 +42,10 @@ jobs:
           dart scripts/gen_l10n.dart
 
       - name: Analyze (diagnostic)
-        # Capture analyzer issues into the step summary (retrievable via the
-        # API) so they can be read without the raw job log. Non-fatal here.
+        # Capture analyzer issues into a committed file so they can be read
+        # without the raw job log. Non-fatal here.
         continue-on-error: true
-        run: |
-          {
-            echo "### flutter analyze"
-            echo '```'
-            flutter analyze 2>&1 | tail -80 || true
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+        run: flutter analyze > analyze_diag.txt 2>&1 || true
 
       - name: Format Dart
         run: |
@@ -63,8 +57,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
-            echo "Already formatted; nothing to commit."
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to commit."
             exit 0
           fi
           git add -A
