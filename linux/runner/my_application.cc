@@ -992,7 +992,7 @@ static void register_url_scheme(const gchar* scheme) {
   g_autofree gchar* commandline = g_shell_quote(self_path);
   g_autoptr(GError) error = nullptr;
   g_autoptr(GAppInfo) handler = g_app_info_create_from_commandline(
-      commandline, "Mosix", G_APP_INFO_CREATE_SUPPORTS_URIS, &error);
+      commandline, "Audenic", G_APP_INFO_CREATE_SUPPORTS_URIS, &error);
   g_autofree gchar* mime_type =
       g_strdup_printf("x-scheme-handler/%s", scheme);
   if (handler == nullptr ||
@@ -1131,13 +1131,13 @@ static void my_application_activate(GApplication* application) {
   if (use_header_bar) {
     GtkHeaderBar* header_bar = GTK_HEADER_BAR(gtk_header_bar_new());
     gtk_widget_show(GTK_WIDGET(header_bar));
-    gtk_header_bar_set_title(header_bar, "Mosix");
+    gtk_header_bar_set_title(header_bar, "Audenic");
     gtk_header_bar_set_show_close_button(header_bar, TRUE);
     gtk_window_set_titlebar(window, GTK_WIDGET(header_bar));
     self->header_bar = GTK_WIDGET(header_bar);
   } else {
     if (self->own_title_bar) hide_title_bar(window);
-    gtk_window_set_title(window, "Mosix");
+    gtk_window_set_title(window, "Audenic");
   }
 
   gtk_window_set_default_size(window, 1280, 800);

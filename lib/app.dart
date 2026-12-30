@@ -54,6 +54,7 @@ import 'package:mosix/widgets/link/link_refusal_notices.dart';
 import 'package:mosix/widgets/lyrics_accessibility.dart';
 import 'package:mosix/widgets/mosix_glass_preparation.dart';
 import 'package:mosix/widgets/opening/app_opening.dart';
+import 'package:mosix/widgets/opening/audenic_intro.dart';
 import 'package:mosix/widgets/playback_feedback.dart';
 import 'package:mosix/widgets/theme_reveal.dart';
 import 'package:mosix/widgets/tv_navigation.dart';
@@ -309,7 +310,12 @@ Widget buildAppContent(
       ),
     );
   }
-  return _AppMaterialMotion(child: _AppMediaQuery(child: appContent));
+  // The Audenic brand moment plays over the app for a heartbeat on a cold
+  // start, continuing from the native splash, then removes itself. It is the
+  // outermost layer so it sits above the opening animation and every route.
+  return AudenicBrandIntro(
+    child: _AppMaterialMotion(child: _AppMediaQuery(child: appContent)),
+  );
 }
 
 // The Linux runner can answer after the first frame. Watch only the renderer

@@ -9,6 +9,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:mosix/controllers/clickable_metadata.dart';
 import 'package:mosix/l10n/l10n.dart';
 import 'package:mosix/providers/radio_provider.dart';
+import 'package:mosix/screens/explore/explore_online_screen.dart';
 import 'package:mosix/screens/radio/radio_browse_screen.dart';
 import 'package:mosix/screens/radio/radio_station_list_screen.dart';
 import 'package:mosix/services/radio/radio_genres.dart';
@@ -27,6 +28,7 @@ import 'package:mosix/widgets/app_sliver_header.dart';
 import 'package:mosix/widgets/browse_widgets.dart';
 import 'package:mosix/widgets/desktop/context_menu.dart';
 import 'package:mosix/widgets/expressive_button.dart';
+import 'package:mosix/widgets/expressive_pressable.dart';
 import 'package:mosix/widgets/header_toolbar_actions.dart';
 import 'package:mosix/widgets/loaded_sliver_fade_in.dart' show fadeLoadedState;
 import 'package:mosix/widgets/motion/fold_away.dart';
@@ -916,6 +918,8 @@ class _RadioViewState extends ConsumerState<RadioView> {
     final tokens = context.tokens;
     final colors = Theme.of(context).colorScheme;
     return [
+      // Audenic: a premium doorway to the full Explore Online discovery page.
+      SliverToBoxAdapter(child: _ExploreOnlineBanner(tokens: tokens)),
       SliverToBoxAdapter(child: MediaSectionHeading(title: l10n.radioBrowse)),
       if (withGenres) ...[
         BrowseTileGrid(
@@ -1004,5 +1008,111 @@ class _RadioViewState extends ConsumerState<RadioView> {
         },
       ),
     ];
+  }
+}
+
+/// Audenic: the premium banner that opens the full Explore Online discovery
+/// page — free, live radio from every country via the open station directory.
+class _ExploreOnlineBanner extends StatelessWidget {
+  const _ExploreOnlineBanner({required this.tokens});
+
+  final AppTokens tokens;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: EdgeInsets.fromLTRB(
+        radioPageInset(context),
+        tokens.gapMd,
+        radioPageInset(context),
+        tokens.gapSm,
+      ),
+      child: ExpressivePressable(
+        onTap: () =>
+            pushPage<void>(context, (_) => const ExploreOnlineScreen()),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(tokens.radiusCard),
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [
+                  scheme.primary,
+                  Color.alphaBlend(Colors.black26, scheme.tertiary),
+                ],
+              ),
+            ),
+            child: Stack(
+              children: [
+                Positioned(
+                  right: -20,
+                  top: -24,
+                  child: Icon(
+                    Icons.travel_explore_rounded,
+                    size: 120,
+                    color: scheme.onPrimary.withValues(alpha: 0.12),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.all(18),
+                  child: Row(
+                    children: [
+                      Container(
+                        width: 46,
+                        height: 46,
+                        decoration: BoxDecoration(
+                          color: scheme.onPrimary.withValues(alpha: 0.16),
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: Icon(
+                          Icons.explore_rounded,
+                          color: scheme.onPrimary,
+                          size: 26,
+                        ),
+                      ),
+                      const SizedBox(width: 14),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'Explore Online',
+                              style: Theme.of(context).textTheme.titleMedium
+                                  ?.copyWith(
+                                    color: scheme.onPrimary,
+                                    fontWeight: FontWeight.w800,
+                                  ),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              'Free radio from every country — tap to discover',
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: Theme.of(context).textTheme.bodySmall
+                                  ?.copyWith(
+                                    color: scheme.onPrimary.withValues(
+                                      alpha: 0.85,
+                                    ),
+                                  ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Icon(
+                        Icons.chevron_right_rounded,
+                        color: scheme.onPrimary,
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }

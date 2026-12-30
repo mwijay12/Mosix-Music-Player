@@ -15,7 +15,7 @@ class AppInfo {
   static String versionLabel({bool debug = kDebugMode}) =>
       debug ? 'Internal' : version;
 
-  static const String appName = 'Mosix';
+  static const String appName = 'Audenic';
   static const String license = 'LGPL-3.0-only';
   static const String copyright = '© 2026 ZuanCrisp';
 
