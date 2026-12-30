@@ -41,6 +41,18 @@ jobs:
           flutter pub get
           dart scripts/gen_l10n.dart
 
+      - name: Analyze (diagnostic)
+        # Capture analyzer issues into the step summary (retrievable via the
+        # API) so they can be read without the raw job log. Non-fatal here.
+        continue-on-error: true
+        run: |
+          {
+            echo "### flutter analyze"
+            echo '```'
+            flutter analyze 2>&1 | tail -80 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Format Dart
         run: |
           dart format lib test integration_test \
