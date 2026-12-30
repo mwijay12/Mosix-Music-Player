@@ -97,8 +97,9 @@ class DlnaDiscovery {
               _pending.length >= 32) {
             return;
           }
-          final replies = answers(ascii.decode(packet.data, allowInvalid: true))
-              .toList();
+          final replies = answers(
+            ascii.decode(packet.data, allowInvalid: true),
+          ).toList();
           if (replies.isEmpty) return;
           late final Timer timer;
           timer = Timer(Duration(milliseconds: _random.nextInt(300)), () {

@@ -451,8 +451,9 @@ class _ShapePageState extends ConsumerState<_ShapePage> {
       padding: EdgeInsets.fromLTRB(phone ? 24 : 8, 20, phone ? 24 : 8, 0),
       child: Text(
         l10n.equalizerBypass,
-        style: Theme.of(context).textTheme.bodySmall
-            ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
+        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+          color: Theme.of(context).colorScheme.onSurfaceVariant,
+        ),
       ),
     );
 
@@ -1530,8 +1531,9 @@ class _PresetTile extends StatelessWidget {
                     name,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    textScaler: MediaQuery.textScalerOf(context)
-                        .clamp(maxScaleFactor: 1.3),
+                    textScaler: MediaQuery.textScalerOf(
+                      context,
+                    ).clamp(maxScaleFactor: 1.3),
                     style: text.labelLarge?.copyWith(
                       color: ink,
                       fontSize: 13.5,
@@ -1897,8 +1899,9 @@ class _FilterPanel extends ConsumerWidget {
             padding: EdgeInsets.fromLTRB(edge + 8, 4, edge + 8, 8),
             child: Text(
               l10n.equalizerShapeEmpty,
-              style: Theme.of(context).textTheme.bodyMedium
-                  ?.copyWith(color: colors.onSurfaceVariant),
+              style: Theme.of(
+                context,
+              ).textTheme.bodyMedium?.copyWith(color: colors.onSurfaceVariant),
             ),
           )
         else

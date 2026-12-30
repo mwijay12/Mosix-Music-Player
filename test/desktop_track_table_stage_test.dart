@@ -133,8 +133,9 @@ class _Table {
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(disableAnimations: reduceMotion),
+            data: MediaQuery.of(
+              context,
+            ).copyWith(disableAnimations: reduceMotion),
             child: child!,
           ),
           home: Scaffold(body: list),
@@ -151,9 +152,9 @@ class _Table {
   }
 
   Future<void> play(int? index) async {
-    ProviderScope.containerOf(tester.element(find.byType(SliverTrackTable)))
-        .read(_now.notifier)
-        .play(index);
+    ProviderScope.containerOf(
+      tester.element(find.byType(SliverTrackTable)),
+    ).read(_now.notifier).play(index);
     await rest();
   }
 

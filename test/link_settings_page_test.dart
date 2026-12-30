@@ -1519,8 +1519,9 @@ void main() {
           );
           final height = tester.getSize(row).height;
 
-          final store = ProviderScope.containerOf(tester.element(row))
-              .read(linkTransfersProvider.notifier);
+          final store = ProviderScope.containerOf(
+            tester.element(row),
+          ).read(linkTransfersProvider.notifier);
           LinkTransfer transfer(String c, int total) => LinkTransfer(
             direction: LinkTransferDirection.outgoing,
             peerId: 'a',

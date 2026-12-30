@@ -1,6 +1,5 @@
 import 'dart:io';
 import 'dart:isolate';
-
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 import 'package:mosix/models/library_database_models.dart';

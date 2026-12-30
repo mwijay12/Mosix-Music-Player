@@ -632,8 +632,9 @@ void main() {
     test('asks for the song itself over a smaller copy', () async {
       final phone = sources();
       final name = '${_fileId(1)}.flac';
-      File('${received.path}/${_fileId(1)}.$linkUploadCopyExtension')
-          .writeAsBytesSync([1, 2]);
+      File(
+        '${received.path}/${_fileId(1)}.$linkUploadCopyExtension',
+      ).writeAsBytesSync([1, 2]);
       final whole = phone.receive(_phone, name);
       await until(() => sent.isNotEmpty);
       expect(sent.single.message, {

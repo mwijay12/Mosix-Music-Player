@@ -710,8 +710,9 @@ EqualizerPreset? _matchingPreset(
         same(current.bass, tone.bass) &&
         same(current.treble, tone.treble) &&
         current.gains.length == tone.gains.length &&
-        Iterable<int>.generate(current.gains.length)
-            .every((i) => same(current.gains[i], tone.gains[i]))) {
+        Iterable<int>.generate(
+          current.gains.length,
+        ).every((i) => same(current.gains[i], tone.gains[i]))) {
       return preset;
     }
   }

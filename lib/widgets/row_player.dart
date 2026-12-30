@@ -1093,8 +1093,9 @@ class RowPlayerRowState extends ConsumerState<RowPlayerRow> {
   MiniPlayerTitle? _title(RenderObject root) {
     final bounds = _boundsOf(_titleKey.currentContext, root);
     if (bounds == null) return null;
-    final fontSize = MediaQuery.textScalerOf(context)
-        .scale(rowPlayerTitleStyle(Theme.of(context).textTheme).fontSize!);
+    final fontSize = MediaQuery.textScalerOf(
+      context,
+    ).scale(rowPlayerTitleStyle(Theme.of(context).textTheme).fontSize!);
     RenderParagraph? line;
     void visit(RenderObject node) {
       if (line != null) return;

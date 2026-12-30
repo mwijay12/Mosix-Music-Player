@@ -721,8 +721,9 @@ class _NowPlayingScreenState extends ConsumerState<NowPlayingScreen> {
         (!materialPhone || ref.watch(linkPhoneClientProvider) != null);
     final playingOnColor = mosix ? Colors.white : colorScheme.primary;
     final playingOnStyle = mosix
-        ? Theme.of(context).textTheme.labelMedium
-              ?.copyWith(fontWeight: FontWeight.w600)
+        ? Theme.of(
+            context,
+          ).textTheme.labelMedium?.copyWith(fontWeight: FontWeight.w600)
         : Theme.of(context).textTheme.labelLarge;
     final bottomInset = MediaQuery.paddingOf(context).bottom;
     final homeIndicatorBelowRow =
@@ -964,8 +965,9 @@ class _NowPlayingScreenState extends ConsumerState<NowPlayingScreen> {
                   Builder(
                     builder: (button) => AppIconButton(
                       color: overCover ? Colors.white : null,
-                      tooltip: MaterialLocalizations.of(context)
-                          .moreButtonTooltip,
+                      tooltip: MaterialLocalizations.of(
+                        context,
+                      ).moreButtonTooltip,
                       icon: const AppIcon(Icons.more_vert),
                       onPressed: () => _showMoreActions(
                         context: context,

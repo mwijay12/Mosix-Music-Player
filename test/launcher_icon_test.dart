@@ -178,12 +178,12 @@ void main() {
 
   group('the artwork', () {
     test('Android draws each icon in the same two colours', () {
-      final xml = File('android/app/src/main/res/values/app_icon_colors.xml')
-          .readAsStringSync();
-      String color(String name) =>
-          RegExp('<color name="$name">#([0-9A-F]{6})</color>')
-              .firstMatch(xml)!
-              .group(1)!;
+      final xml = File(
+        'android/app/src/main/res/values/app_icon_colors.xml',
+      ).readAsStringSync();
+      String color(String name) => RegExp(
+        '<color name="$name">#([0-9A-F]{6})</color>',
+      ).firstMatch(xml)!.group(1)!;
       for (final icon in AppIconVariant.values) {
         if (icon == AppIconVariant.brand || icon == AppIconVariant.holiday) {
           continue;
@@ -199,8 +199,9 @@ void main() {
           reason: icon.id,
         );
       }
-      final brand = File('android/app/src/main/res/values/colors.xml')
-          .readAsStringSync();
+      final brand = File(
+        'android/app/src/main/res/values/colors.xml',
+      ).readAsStringSync();
       expect(
         brand,
         contains(
@@ -213,8 +214,9 @@ void main() {
     testWidgets('iOS has one icon set per colour, drawn in its colours', (
       tester,
     ) async {
-      final project = File('ios/Runner.xcodeproj/project.pbxproj')
-          .readAsStringSync();
+      final project = File(
+        'ios/Runner.xcodeproj/project.pbxproj',
+      ).readAsStringSync();
       final names = AppIconVariant.values
           .where((icon) => icon != AppIconVariant.brand)
           .map((icon) => 'AppIcon${_capitalized(icon.id)}')
@@ -253,8 +255,9 @@ void main() {
         expect(at(8, 8), icon.background, reason: name);
         expect(width, 1024, reason: name);
         // The mark sits in the middle; its centre line crosses it.
-        final marked = [for (var y = 0; y < width; y += 4) at(width ~/ 2, y)]
-            .where((color) => color == icon.mark);
+        final marked = [
+          for (var y = 0; y < width; y += 4) at(width ~/ 2, y),
+        ].where((color) => color == icon.mark);
         expect(marked, isNotEmpty, reason: name);
       }
     });

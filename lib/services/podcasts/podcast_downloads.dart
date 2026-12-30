@@ -497,8 +497,9 @@ class PodcastDownloads {
         _queue.addFirst(_Job(job.episode));
         _set(
           job.id,
-          _state(job.id)
-              .copy(phase: PodcastDownloadPhase.queued, waitingForWifi: true),
+          _state(
+            job.id,
+          ).copy(phase: PodcastDownloadPhase.queued, waitingForWifi: true),
         );
       }
       _completeIfIdle();

@@ -619,8 +619,9 @@ class MaterialPlayerLayout extends StatelessWidget {
               ?.fontSize ??
           24,
     );
-    final subtitleSize = MediaQuery.textScalerOf(context)
-        .scale(subtitleStyle?.fontSize ?? 16);
+    final subtitleSize = MediaQuery.textScalerOf(
+      context,
+    ).scale(subtitleStyle?.fontSize ?? 16);
     // A phone names the source in its Audio info sheet instead.
     final sourceLabel = showSourceLabel && !phone
         ? PlaybackSourceLabel(
@@ -657,12 +658,12 @@ class MaterialPlayerLayout extends StatelessWidget {
                                 metadata: metadata,
                                 style:
                                     (compact
-                                            ? Theme.of(context)
-                                                  .textTheme
-                                                  .titleLarge
-                                            : Theme.of(context)
-                                                  .textTheme
-                                                  .headlineSmall)
+                                            ? Theme.of(
+                                                context,
+                                              ).textTheme.titleLarge
+                                            : Theme.of(
+                                                context,
+                                              ).textTheme.headlineSmall)
                                         ?.copyWith(
                                           fontWeight: FontWeight.bold,
                                           color: colorScheme.onSurface,

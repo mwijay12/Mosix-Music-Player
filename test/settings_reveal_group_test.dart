@@ -294,8 +294,9 @@ void main() {
         ValueListenableBuilder(
           valueListenable: state,
           builder: (context, value, child) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(disableAnimations: value.still),
+            data: MediaQuery.of(
+              context,
+            ).copyWith(disableAnimations: value.still),
             child: KeyedSubtree(key: key, child: reveal(value.show, child!)),
           ),
           child: const SettingsItem(title: 'Option'),

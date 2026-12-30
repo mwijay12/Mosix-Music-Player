@@ -1471,8 +1471,9 @@ class _SongSleeveState extends ConsumerState<_SongSleeve> {
         style: style,
         maxLines: 2,
         overflow: TextOverflow.ellipsis,
-        colorScheme: Theme.of(context).colorScheme
-            .copyWith(onSurfaceVariant: style.color),
+        colorScheme: Theme.of(
+          context,
+        ).colorScheme.copyWith(onSurfaceVariant: style.color),
       ),
       openDetail: (context, style) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -1797,8 +1798,9 @@ class _HistoryActions extends ConsumerWidget {
                   Icon(icon, size: 20, color: scheme.primary),
                   Text(
                     label,
-                    style: Theme.of(context).textTheme.labelLarge
-                        ?.copyWith(color: scheme.onSurface),
+                    style: Theme.of(
+                      context,
+                    ).textTheme.labelLarge?.copyWith(color: scheme.onSurface),
                   ),
                 ],
               ),

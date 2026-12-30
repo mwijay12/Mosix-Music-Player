@@ -130,9 +130,9 @@ class LinkLookStep extends LinkPairingStep {
   }
 
   void _welcome(LinkPairingPlace place, {required bool at}) {
-    final spot = [for (var i = 0; i < _spots.length; i++) i]
-        .where((i) => !_guests.any((guest) => guest.spot == i))
-        .firstOrNull;
+    final spot = [
+      for (var i = 0; i < _spots.length; i++) i,
+    ].where((i) => !_guests.any((guest) => guest.spot == i)).firstOrNull;
     if (spot == null) return;
     var index = 0;
     LinkDeviceLook look() =>

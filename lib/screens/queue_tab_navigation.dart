@@ -454,8 +454,9 @@ extension _QueueTabNavigation on _QueueTabState {
                     playlistName,
                   )
           : context.l10n.collectionAlreadyInPlaylist(playlistName);
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(message)));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(message)));
       _exitSelectionMode();
       return;
     }
@@ -516,8 +517,9 @@ extension _QueueTabNavigation on _QueueTabState {
               existing,
             );
     } catch (error, stack) {
-      AppLogger('Library')
-          .e('Failed to add songs from the shelf', error, stack);
+      AppLogger(
+        'Library',
+      ).e('Failed to add songs from the shelf', error, stack);
       return l10n.errorMessage(error);
     }
   }

@@ -595,14 +595,16 @@ class _NoticeBody extends StatelessWidget {
       children: [
         RollingWords(
           notice.title,
-          style: SongTextStyles.heading(context)
-              .copyWith(fontSize: 19, height: 24 / 19),
+          style: SongTextStyles.heading(
+            context,
+          ).copyWith(fontSize: 19, height: 24 / 19),
         ),
         if (notice.hint case final hint?)
           RollingWords(
             hint,
-            style: SongTextStyles.label(context)
-                .copyWith(fontSize: 14, height: 19 / 14),
+            style: SongTextStyles.label(
+              context,
+            ).copyWith(fontSize: 14, height: 19 / 14),
           ),
       ],
     );
@@ -1160,16 +1162,18 @@ class SongWordsSheet extends StatelessWidget {
                           title,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: SongTextStyles.heading(context)
-                              .copyWith(fontSize: 18),
+                          style: SongTextStyles.heading(
+                            context,
+                          ).copyWith(fontSize: 18),
                         ),
                         if (source case final source?)
                           Text(
                             source,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: SongTextStyles.label(context)
-                                .copyWith(fontSize: 14),
+                            style: SongTextStyles.label(
+                              context,
+                            ).copyWith(fontSize: 14),
                           ),
                       ],
                     ),

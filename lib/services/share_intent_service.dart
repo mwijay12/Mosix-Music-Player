@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:io';
-
 import 'package:flutter/widgets.dart' show StringCharacters, visibleForTesting;
 import 'package:receive_sharing_intent/receive_sharing_intent.dart';
 import 'package:mosix/utils/logger.dart';

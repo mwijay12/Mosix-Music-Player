@@ -50,8 +50,9 @@ class DeviceFolder {
         environment: {'LC_ALL': 'C'},
       );
       if (result.exitCode != 0) return null;
-      final match = RegExp(r'\s+\d+\s+\d+\s+(\d+)\s+\d+%')
-          .firstMatch(result.stdout as String);
+      final match = RegExp(
+        r'\s+\d+\s+\d+\s+(\d+)\s+\d+%',
+      ).firstMatch(result.stdout as String);
       return match == null ? null : int.parse(match[1]!) * 1024;
     } on Object {
       // Some document providers and mounted shares report no capacity.

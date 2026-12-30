@@ -404,7 +404,9 @@ class PlaybackController extends Notifier<PlaybackState> {
       return;
     }
     throw Exception(
-      skippedCueVirtualTrack ? cueVirtualTrackRequiresSplitMessage : 'No local audio file is available to open. Download the track first.',
+      skippedCueVirtualTrack
+          ? cueVirtualTrackRequiresSplitMessage
+          : 'No local audio file is available to open. Download the track first.',
     );
   }
 

@@ -21,8 +21,9 @@ void main() {
         theme: theme ?? AppTheme.light(),
         home: Builder(
           builder: (context) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(
+              context,
+            ).copyWith(disableAnimations: reducedMotion),
             child: Center(
               child: LibraryPill(
                 label: 'Albums',

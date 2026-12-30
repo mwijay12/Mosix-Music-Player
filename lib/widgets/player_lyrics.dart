@@ -1807,8 +1807,9 @@ class _SyncedLyricsViewState extends ConsumerState<SyncedLyricsView>
                 textAlign,
                 lineDirection,
                 Padding(
-                  padding: _linePadding(index)
-                      .copyWith(bottom: _keptGap(index) > 0 ? 0 : null),
+                  padding: _linePadding(
+                    index,
+                  ).copyWith(bottom: _keptGap(index) > 0 ? 0 : null),
                   child: TvTapTarget(
                     onTap: () => ref
                         .read(musicPlayerControllerProvider)

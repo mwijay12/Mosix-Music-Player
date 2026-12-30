@@ -189,10 +189,11 @@ class _SoundPictureState extends State<SoundPicture>
             Duration(milliseconds: widget.watched ? 1500 : 620),
           )
           // From where the last drawing has got to on its way back.
-          ..forward(from: _sweep.value == 1 ? 0 : null)
-              .whenCompleteOrCancel(() {
-                if (mounted) _syncPhases();
-              });
+          ..forward(from: _sweep.value == 1 ? 0 : null).whenCompleteOrCancel(
+            () {
+              if (mounted) _syncPhases();
+            },
+          );
       }
     }
     if (widget.reachLabel != null) _said = _saidBy(widget);
@@ -264,8 +265,9 @@ class _SoundPictureState extends State<SoundPicture>
               end: widget.end,
               style: (theme.textTheme.labelMedium ?? const TextStyle())
                   .copyWith(height: 1),
-              scaler: MediaQuery.textScalerOf(context)
-                  .clamp(maxScaleFactor: 1.3),
+              scaler: MediaQuery.textScalerOf(
+                context,
+              ).clamp(maxScaleFactor: 1.3),
               direction: Directionality.of(context),
             ),
           ),

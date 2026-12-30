@@ -11,9 +11,9 @@ final lyricsAccessibilityServiceProvider = StreamProvider.autoDispose<bool>(
 
 Stream<bool> _accessibilityService() {
   if (!Platform.isAndroid || isAndroidTv) return const Stream.empty();
-  return const EventChannel('com.zuancrisp.mosix/lyrics_accessibility')
-      .receiveBroadcastStream()
-      .map((event) => event != false);
+  return const EventChannel(
+    'com.zuancrisp.mosix/lyrics_accessibility',
+  ).receiveBroadcastStream().map((event) => event != false);
 }
 
 /// A semantics query can leave Android reporting accessible navigation

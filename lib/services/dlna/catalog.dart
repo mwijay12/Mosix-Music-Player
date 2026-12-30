@@ -17,9 +17,9 @@ const dlnaFormats = {
   'aif': 'audio/aiff',
 };
 
-String xmlText(String value) =>
-    const HtmlEscape(HtmlEscapeMode.element)
-        .convert(value.replaceAll(RegExp(r'[\x00-\x08\x0b\x0c\x0e-\x1f]'), ''));
+String xmlText(String value) => const HtmlEscape(
+  HtmlEscapeMode.element,
+).convert(value.replaceAll(RegExp(r'[\x00-\x08\x0b\x0c\x0e-\x1f]'), ''));
 
 String _key(String value) => sha256.convert(utf8.encode(value)).toString();
 

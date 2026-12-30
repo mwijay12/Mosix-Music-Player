@@ -286,14 +286,15 @@ class DeskDevicesShell {
 
   /// This computer and [id] play the same song at once, or stop doing so.
   Future<void> playTogether(String? id) async {
-    final host = ProviderScope.containerOf(navigator.currentContext!)
-        .read(linkDesktopHostProvider.notifier);
+    final host = ProviderScope.containerOf(
+      navigator.currentContext!,
+    ).read(linkDesktopHostProvider.notifier);
     // ignore: invalid_use_of_protected_member, invalid_use_of_visible_for_testing_member
     host.state = host.state.copyWith(togetherPhone: id);
     await tester.pump();
   }
 
-  LinkDesktopHostState get state =>
-      ProviderScope.containerOf(navigator.currentContext!)
-          .read(linkDesktopHostProvider);
+  LinkDesktopHostState get state => ProviderScope.containerOf(
+    navigator.currentContext!,
+  ).read(linkDesktopHostProvider);
 }

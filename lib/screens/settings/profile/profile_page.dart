@@ -334,9 +334,9 @@ class _ProfilePageState extends ConsumerState<ProfilePage>
           body: LayoutBuilder(
             builder: (context, constraints) {
               final padding = MediaQuery.paddingOf(context);
-              final textScale = MediaQuery.textScalerOf(context)
-                  .scale(1)
-                  .clamp(.8, 1.3);
+              final textScale = MediaQuery.textScalerOf(
+                context,
+              ).scale(1).clamp(.8, 1.3);
               ProfilePlan planned(int noteLines) => ProfilePlan(
                 constraints.biggest,
                 padding: padding,

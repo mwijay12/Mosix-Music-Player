@@ -45,10 +45,11 @@ enum DownloadControl {
 
 /// Plays what an assistant asks for in words and names the song; null when it
 /// finds no music.
-typedef AssistantPlay = Future<({String title, String artist})?> Function(
-  String query,
-  Map<String, dynamic> extras,
-);
+typedef AssistantPlay =
+    Future<({String title, String artist})?> Function(
+      String query,
+      Map<String, dynamic> extras,
+    );
 
 /// Carries [AppAction]s from the system to the app through
 /// `com.zuancrisp.mosix/app_actions`. The native side keeps what it is asked

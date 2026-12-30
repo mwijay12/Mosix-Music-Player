@@ -547,9 +547,9 @@ void main() {
       }
     }
 
-    void hideNotice(WidgetTester tester) =>
-        ScaffoldMessenger.of(tester.element(find.byType(Scaffold)))
-            .hideCurrentSnackBar();
+    void hideNotice(WidgetTester tester) => ScaffoldMessenger.of(
+      tester.element(find.byType(Scaffold)),
+    ).hideCurrentSnackBar();
 
     testWidgets('names it does not know share one quiet time, and its own '
         'refusal names this device', (tester) async {
@@ -633,8 +633,9 @@ void main() {
       expect(find.text(words), findsOneWidget);
 
       // The repeat waits behind it in no queue.
-      ScaffoldMessenger.of(tester.element(find.byType(Scaffold)))
-          .hideCurrentSnackBar();
+      ScaffoldMessenger.of(
+        tester.element(find.byType(Scaffold)),
+      ).hideCurrentSnackBar();
       await tester.pump(const Duration(seconds: 1));
       expect(find.text(words), findsNothing);
       await tester.pumpWidget(const SizedBox());

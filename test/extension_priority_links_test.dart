@@ -398,9 +398,9 @@ void main() {
       expect(width('Primary Provider'), width('Default Search Tab'));
       if (!mosix) {
         // A Material phone titles both like the rows around them.
-        final body = Theme.of(tester.element(find.byType(DownloadSettingsPage)))
-            .textTheme
-            .bodyLarge!;
+        final body = Theme.of(
+          tester.element(find.byType(DownloadSettingsPage)),
+        ).textTheme.bodyLarge!;
         for (final title in ['Primary Provider', 'Default Search Tab']) {
           final text = tester.widget<Text>(find.text(title));
           expect(text.style?.fontSize, body.fontSize);

@@ -397,8 +397,9 @@ void main() {
           supportedLocales: AppLocalizations.supportedLocales,
           builder: (context, child) {
             Widget motion(BuildContext context) => MediaQuery(
-              data: MediaQuery.of(context)
-                  .copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(
+                context,
+              ).copyWith(disableAnimations: reducedMotion),
               child: Directionality(
                 textDirection: direction ?? Directionality.of(context),
                 child: AppScaffoldMessenger(child: child!),
@@ -1641,8 +1642,9 @@ void main() {
           find.byKey(const ValueKey('desktop-inspector-upNext')),
         );
         final look = sheet.decoration! as BoxDecoration;
-        final scheme = Theme.of(tester.element(find.byType(DesktopInspector)))
-            .colorScheme;
+        final scheme = Theme.of(
+          tester.element(find.byType(DesktopInspector)),
+        ).colorScheme;
         final surface = tester
             .widgetList<Material>(
               find.descendant(
@@ -2111,10 +2113,9 @@ void main() {
     ) async {
       await pumpShell(tester, mosix: false, width: 1280);
       final rest = tester.getSize(island);
-      void keepOpen(bool value) =>
-          ProviderScope.containerOf(tester.element(island))
-              .read(settingsProvider.notifier)
-              .setDesktopPlayerExpanded(value);
+      void keepOpen(bool value) => ProviderScope.containerOf(
+        tester.element(island),
+      ).read(settingsProvider.notifier).setDesktopPlayerExpanded(value);
 
       // Turned on while the page has it tucked in.
       desktopPlayerTucked.value = true;

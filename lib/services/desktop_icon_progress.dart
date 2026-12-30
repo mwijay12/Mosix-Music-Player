@@ -88,11 +88,12 @@ class _IconProgress {
 
   static Future<void> _send(DesktopIconProgress progress) async {
     try {
-      await const MethodChannel('com.zuancrisp.mosix/window')
-          .invokeMethod<void>('setDownloadProgress', {
-            'state': progress.state.name,
-            'percent': progress.percent,
-          });
+      await const MethodChannel(
+        'com.zuancrisp.mosix/window',
+      ).invokeMethod<void>('setDownloadProgress', {
+        'state': progress.state.name,
+        'percent': progress.percent,
+      });
     } on MissingPluginException {
       // A runner without the bar.
     } on PlatformException {

@@ -30,8 +30,9 @@ mixin LinkPairRequestAnswer<T extends StatefulWidget> on State<T> {
     });
     final expiresMs = request.expiresMs;
     if (expiresMs > 0) {
-      final left = DateTime.fromMillisecondsSinceEpoch(expiresMs)
-          .difference(DateTime.now());
+      final left = DateTime.fromMillisecondsSinceEpoch(
+        expiresMs,
+      ).difference(DateTime.now());
       _expiry = Timer(left.isNegative ? Duration.zero : left, _end);
     }
   }

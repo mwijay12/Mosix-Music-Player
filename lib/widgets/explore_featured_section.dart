@@ -8,11 +8,12 @@ import 'package:mosix/widgets/audio_quality_badges.dart';
 import 'package:mosix/widgets/tv_navigation.dart';
 import 'package:mosix/widgets/settings_group.dart' show materialRefreshedLayout;
 
-typedef ExploreItemTap = void Function(
-  ExploreItem item,
-  BuildContext context, {
-  int? previewCacheWidth,
-});
+typedef ExploreItemTap =
+    void Function(
+      ExploreItem item,
+      BuildContext context, {
+      int? previewCacheWidth,
+    });
 
 /// Large editorial cards requested by a home-feed provider.
 class ExploreFeaturedSection extends StatelessWidget {

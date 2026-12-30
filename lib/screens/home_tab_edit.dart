@@ -839,8 +839,9 @@ class _HomeFoldKeptRow extends ConsumerWidget {
             Expanded(
               child: Text(
                 homeSectionName(context.l10n, section, stage: true),
-                style: _homeHeadingStyle(context)
-                    ?.copyWith(fontSize: FoldForm.nameSize, height: 1.25),
+                style: _homeHeadingStyle(
+                  context,
+                )?.copyWith(fontSize: FoldForm.nameSize, height: 1.25),
               ),
             ),
             AppSwitch(value: shown, onChanged: show),

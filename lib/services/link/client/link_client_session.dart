@@ -74,11 +74,12 @@ abstract interface class LinkSocket {
   Future<void> close([int? code, String? reason]);
 }
 
-typedef LinkSocketConnector = Future<LinkSocket> Function(
-  Uri uri,
-  Map<String, dynamic> headers,
-  HttpClient client,
-);
+typedef LinkSocketConnector =
+    Future<LinkSocket> Function(
+      Uri uri,
+      Map<String, dynamic> headers,
+      HttpClient client,
+    );
 
 typedef LinkTimerFactory = Timer Function(Duration delay, void Function() run);
 
@@ -94,11 +95,12 @@ class LinkProbedInfo {
 }
 
 /// Reads a host's unauthenticated `info` at [origin] within [timeout].
-typedef LinkInfoProbe = Future<LinkProbedInfo> Function(
-  Uri origin,
-  HttpClient client,
-  Duration timeout,
-);
+typedef LinkInfoProbe =
+    Future<LinkProbedInfo> Function(
+      Uri origin,
+      HttpClient client,
+      Duration timeout,
+    );
 
 /// GETs `info` at [origin]; throws when the host does not answer with it.
 Future<LinkProbedInfo> linkProbeInfo(

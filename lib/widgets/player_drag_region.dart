@@ -73,8 +73,9 @@ class _PlayerDragRegionState extends State<PlayerDragRegion> {
   void _configure(DragGestureRecognizer drag) {
     drag
       ..gestureSettings = MediaQuery.maybeGestureSettingsOf(context)
-      ..multitouchDragStrategy = ScrollConfiguration.of(context)
-          .getMultitouchDragStrategy(context)
+      ..multitouchDragStrategy = ScrollConfiguration.of(
+        context,
+      ).getMultitouchDragStrategy(context)
       // Count the first movement even with a competing button. A sole
       // recognizer must also wait for movement before starting the drag.
       ..dragStartBehavior = DragStartBehavior.down

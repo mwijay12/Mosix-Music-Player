@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
-
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mosix/theme/app_motion.dart';
@@ -713,8 +712,9 @@ class _SetupScreenState extends ConsumerState<SetupScreen>
               padding: const EdgeInsets.fromLTRB(24, 0, 24, 16),
               child: Text(
                 context.l10n.setupDownloadLocationIosMessage,
-                style: Theme.of(context).textTheme.bodyMedium
-                    ?.copyWith(color: colorScheme.onSurfaceVariant),
+                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                  color: colorScheme.onSurfaceVariant,
+                ),
               ),
             ),
             AppSheetOptions(
@@ -760,9 +760,9 @@ class _SetupScreenState extends ConsumerState<SetupScreen>
                                 context.friendlyError(e),
                               ),
                             ),
-                            backgroundColor: Theme.of(context)
-                                .colorScheme
-                                .error,
+                            backgroundColor: Theme.of(
+                              context,
+                            ).colorScheme.error,
                             duration: const Duration(seconds: 4),
                           ),
                         );
@@ -789,9 +789,9 @@ class _SetupScreenState extends ConsumerState<SetupScreen>
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
                             content: Text(problem.message(context.l10n)),
-                            backgroundColor: Theme.of(context)
-                                .colorScheme
-                                .error,
+                            backgroundColor: Theme.of(
+                              context,
+                            ).colorScheme.error,
                             duration: const Duration(seconds: 4),
                           ),
                         );

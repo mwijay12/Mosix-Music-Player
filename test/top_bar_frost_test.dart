@@ -30,8 +30,9 @@ Widget _app(
       supportedLocales: AppLocalizations.supportedLocales,
       home: Builder(
         builder: (context) => MediaQuery(
-          data: MediaQuery.of(context)
-              .copyWith(padding: const EdgeInsets.only(top: 32)),
+          data: MediaQuery.of(
+            context,
+          ).copyWith(padding: const EdgeInsets.only(top: 32)),
           child: Scaffold(
             body: CustomScrollView(
               controller: controller,

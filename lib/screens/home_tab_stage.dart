@@ -345,8 +345,10 @@ class _HomeStageSectionState extends ConsumerState<_HomeStageSection>
     final at = choices.indexWhere((choice) => choice.id == playing);
     if (at >= 0) {
       _onAir = (at, choices[at]);
-    } else if (_onAir case (final place, final choice)
-        when choice.id == playing) {
+    } else if (_onAir case (
+      final place,
+      final choice,
+    ) when choice.id == playing) {
       choices.insert(math.min(place, choices.length), choice);
     }
   }

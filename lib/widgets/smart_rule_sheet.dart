@@ -174,8 +174,9 @@ class _SmartRuleFormState extends State<_SmartRuleForm> {
     if (context.isMosix && isDesktopPlatform) return _buildDesktop(context);
     final l10n = context.l10n;
     final edge = context.tokens.gapXl;
-    final heading = Theme.of(context).textTheme.titleSmall
-        ?.copyWith(fontWeight: FontWeight.w600);
+    final heading = Theme.of(
+      context,
+    ).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w600);
     // A phone: quiet labels over boxed chips, which need the box's fill to
     // show on the sheet, with the sheet groups' side margin.
     final phone = materialPhoneLayout(context);
@@ -282,8 +283,9 @@ class _SmartRuleFormState extends State<_SmartRuleForm> {
               padding: const EdgeInsets.only(top: 8),
               child: Text(
                 l10n.smartPlaylistIssueRangeReversed,
-                style: Theme.of(context).textTheme.bodySmall
-                    ?.copyWith(color: Theme.of(context).colorScheme.error),
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                  color: Theme.of(context).colorScheme.error,
+                ),
               ),
             ),
           if (_quickValues(l10n) case final quick when quick.isNotEmpty) ...[

@@ -151,8 +151,9 @@ Future<void> _rasterize(
     image.dispose();
   } finally {
     if (root != null) {
-      RenderObjectToWidgetAdapter<RenderBox>(container: boundary)
-          .attachToRenderTree(owner, root);
+      RenderObjectToWidgetAdapter<RenderBox>(
+        container: boundary,
+      ).attachToRenderTree(owner, root);
       owner.buildScope(root);
       owner.finalizeTree();
     }

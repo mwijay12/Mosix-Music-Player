@@ -143,8 +143,9 @@ class MaterialTabTransition extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final background = Theme.of(context).scaffoldBackgroundColor;
-    final zoom = MaterialMotionScope.of(context)
-        .atLeast(MaterialMotionTier.mid);
+    final zoom = MaterialMotionScope.of(
+      context,
+    ).atLeast(MaterialMotionTier.mid);
     final veiled = background.a == 1;
     final direct = veiled && PageScalePolicy._lowEndOf(context);
     return FadeTransition(

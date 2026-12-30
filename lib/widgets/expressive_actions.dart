@@ -52,8 +52,9 @@ class ExpressiveLeadButton extends StatelessWidget {
       textStyle: tonal
           ? null
           : WidgetStatePropertyAll(
-              Theme.of(context).textTheme.titleMedium
-                  ?.copyWith(fontWeight: FontWeight.w600),
+              Theme.of(
+                context,
+              ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600),
             ),
     ),
     icon: Icon(action.icon, size: tonal ? 20 : 24),

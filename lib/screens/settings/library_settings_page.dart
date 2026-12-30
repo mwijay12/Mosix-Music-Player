@@ -1182,8 +1182,9 @@ class _LibrarySettingsPageState extends ConsumerState<LibrarySettingsPage> {
           Expanded(
             child: Text(
               context.l10n.libraryAboutDescription,
-              style: Theme.of(context).textTheme.bodySmall
-                  ?.copyWith(color: colorScheme.onSurfaceVariant),
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                color: colorScheme.onSurfaceVariant,
+              ),
             ),
           ),
         ],

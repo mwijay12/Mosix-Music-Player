@@ -184,9 +184,9 @@ void main() {
     ]);
     await CoverCacheManager.flush();
     final keys = [
-      for (final row in jsonDecode(
-        await File('${support.path}/null.json').readAsString(),
-      ) as List<dynamic>)
+      for (final row
+          in jsonDecode(await File('${support.path}/null.json').readAsString())
+              as List<dynamic>)
         (row as Map<String, dynamic>)['key'],
     ];
     expect(keys, containsAll([first, second]));

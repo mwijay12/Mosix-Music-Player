@@ -7,10 +7,11 @@ import 'package:mosix/utils/string_utils.dart';
 /// names one.
 typedef ArtistPictureSource = ({String id, String? filter});
 
-typedef ArtistPictureSearch = Future<List<Map<String, dynamic>>> Function(
-  ArtistPictureSource source,
-  String query,
-);
+typedef ArtistPictureSearch =
+    Future<List<Map<String, dynamic>>> Function(
+      ArtistPictureSource source,
+      String query,
+    );
 
 /// The hash of no data. An address that carries it names no picture of the
 /// artist, only what a service draws for someone without one.

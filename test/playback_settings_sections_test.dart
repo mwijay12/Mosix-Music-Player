@@ -460,9 +460,9 @@ void main() {
     });
 
     testWidgets('search lists none of them', (tester) async {
-      final titles = SettingsSearchCatalog(l10n).playback
-          .map((entry) => entry.title)
-          .toSet();
+      final titles = SettingsSearchCatalog(
+        l10n,
+      ).playback.map((entry) => entry.title).toSet();
       for (final title in [l10n.playerCoverStyle, ...phonePlayerRows()]) {
         expect(titles, isNot(contains(title)), reason: title);
       }

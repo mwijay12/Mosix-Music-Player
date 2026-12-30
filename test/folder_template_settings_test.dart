@@ -98,9 +98,13 @@ void main() {
       notifier.setFolderPathTemplate('../{album}');
       expect(container.read(settingsProvider), same(settings));
       await pumpEventQueue();
-      final saved = jsonDecode(
-        (await SharedPreferences.getInstance()).getString('app_settings')!,
-      ) as Map<String, dynamic>;
+      final saved =
+          jsonDecode(
+                (await SharedPreferences.getInstance()).getString(
+                  'app_settings',
+                )!,
+              )
+              as Map<String, dynamic>;
       expect(
         AppSettings.fromJson(saved).folderPathTemplate,
         settings.folderPathTemplate,
@@ -258,8 +262,9 @@ void main() {
       tester.element(find.byType(FilesSettingsPage)),
     );
     expect(
-      SettingsSearchCatalog(l10n).files
-          .any((entry) => entry.title == l10n.removeEmptyFoldersTitle),
+      SettingsSearchCatalog(
+        l10n,
+      ).files.any((entry) => entry.title == l10n.removeEmptyFoldersTitle),
       isTrue,
     );
     await tester.pumpWidget(const SizedBox());

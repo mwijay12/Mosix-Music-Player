@@ -73,8 +73,9 @@ double _homeShelfRadiusOf(BuildContext context) => context.isMosix
 /// of text, above and below.
 double _homePhoneHeadingSlack(BuildContext context) {
   final style = Theme.of(context).textTheme.titleLarge;
-  final line = MediaQuery.textScalerOf(context)
-      .scale((style?.fontSize ?? 20) * (style?.height ?? 1.3));
+  final line = MediaQuery.textScalerOf(
+    context,
+  ).scale((style?.fontSize ?? 20) * (style?.height ?? 1.3));
   return math.max(0, (context.tokens.minTouchTarget - line) / 2);
 }
 
@@ -1665,9 +1666,9 @@ class _HomeEditButton extends StatelessWidget {
             // The refreshed Home ends quietly, in the supporting text's tone.
             style: _homeRefreshed(context)
                 ? TextButton.styleFrom(
-                    foregroundColor: Theme.of(context)
-                        .colorScheme
-                        .onSurfaceVariant,
+                    foregroundColor: Theme.of(
+                      context,
+                    ).colorScheme.onSurfaceVariant,
                   )
                 : null,
             onPressed: () => _editHome(context),
@@ -4132,8 +4133,9 @@ class _HomeShortcutTile extends StatelessWidget {
       label,
       maxLines: 2,
       overflow: TextOverflow.ellipsis,
-      style: Theme.of(context).textTheme.titleSmall
-          ?.copyWith(color: onContainer),
+      style: Theme.of(
+        context,
+      ).textTheme.titleSmall?.copyWith(color: onContainer),
     );
     return DesktopContextMenuRegion(
       onContextMenu: onMenu,

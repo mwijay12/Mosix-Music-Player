@@ -181,10 +181,14 @@ class _SongLine extends StatelessWidget {
                   '${song.title} · ${song.artist}',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  textScaler: MediaQuery.textScalerOf(context)
-                      .clamp(maxScaleFactor: 1.2),
-                  style: Theme.of(context).textTheme.bodySmall
-                      ?.copyWith(fontSize: 12, height: 1.2, color: ink),
+                  textScaler: MediaQuery.textScalerOf(
+                    context,
+                  ).clamp(maxScaleFactor: 1.2),
+                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                    fontSize: 12,
+                    height: 1.2,
+                    color: ink,
+                  ),
                 ),
               ),
             ],

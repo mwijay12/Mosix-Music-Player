@@ -43,8 +43,9 @@ class _PlayerItemLovedState extends ConsumerState<PlayerItemLoved> {
   Widget build(BuildContext context) {
     final loved = watchPlayerItemLoved(ref, widget.item);
     final looking = ref.watch(
-      playerCollectionTrackProvider(widget.item)
-          .select((track) => track.isLoading && !track.hasValue),
+      playerCollectionTrackProvider(
+        widget.item,
+      ).select((track) => track.isLoading && !track.hasValue),
     );
     if (!looking) _loved = loved;
     return widget.builder(context, _loved);

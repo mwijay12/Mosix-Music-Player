@@ -481,9 +481,9 @@ class AppMessageRow extends StatelessWidget {
     final label = theme.textTheme.labelLarge?.copyWith(
       fontWeight: FontWeight.w700,
     );
-    void close() =>
-        ScaffoldMessenger.of(context)
-            .hideCurrentSnackBar(reason: SnackBarClosedReason.dismiss);
+    void close() => ScaffoldMessenger.of(
+      context,
+    ).hideCurrentSnackBar(reason: SnackBarClosedReason.dismiss);
 
     final action = switch (message.action) {
       null => null,
@@ -761,8 +761,9 @@ ScaffoldFeatureController<SnackBar, SnackBarClosedReason> showAppSnackBar(
                     Expanded(child: content),
                     if (!actionBelow) ?action,
                     AppIconButton(
-                      tooltip: MaterialLocalizations.of(context)
-                          .closeButtonTooltip,
+                      tooltip: MaterialLocalizations.of(
+                        context,
+                      ).closeButtonTooltip,
                       color: theme.colorScheme.onSurface,
                       onPressed: messenger.hideCurrentSnackBar,
                       icon: const AppIcon.adaptive(Icons.close, size: 20),

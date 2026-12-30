@@ -94,10 +94,8 @@ class _SourcesState extends State<_Sources>
     return width;
   }
 
-  TextStyle? _nameStyle(BuildContext context) => Theme.of(context)
-      .textTheme
-      .labelMedium
-      ?.copyWith(
+  TextStyle? _nameStyle(BuildContext context) =>
+      Theme.of(context).textTheme.labelMedium?.copyWith(
         fontSize: _nameSize,
         height: _nameHeight,
         fontWeight: FontWeight.w600,

@@ -537,8 +537,10 @@ class AlbumDetailHeader extends StatelessWidget {
             Text(
               title,
               textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.headlineMedium
-                  ?.copyWith(fontSize: 22, fontWeight: FontWeight.w700),
+              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                fontSize: 22,
+                fontWeight: FontWeight.w700,
+              ),
             ),
         if (subtitle != null) ...[
           SizedBox(height: immersive ? 5 : 1),
@@ -556,8 +558,9 @@ class AlbumDetailHeader extends StatelessWidget {
           const SizedBox(height: 23),
           Divider(
             height: 1,
-            color: Theme.of(context).colorScheme.onSurface
-                .withValues(alpha: 0.16),
+            color: Theme.of(
+              context,
+            ).colorScheme.onSurface.withValues(alpha: 0.16),
           ),
         ],
       ],
@@ -647,8 +650,9 @@ class AlbumDetailHeader extends StatelessWidget {
         child: Text(
           appBarTitle ?? title,
           style: material
-              ? Theme.of(context).textTheme.titleLarge
-                    ?.copyWith(color: onHeader)
+              ? Theme.of(
+                  context,
+                ).textTheme.titleLarge?.copyWith(color: onHeader)
               : TextStyle(
                   color: onHeader,
                   fontWeight: FontWeight.w600,
@@ -862,13 +866,15 @@ class AlbumDetailHeader extends StatelessWidget {
                               // The same round fill as Share and More.
                               ? HeaderCircleButton(
                                   icon: Icons.arrow_back,
-                                  tooltip: MaterialLocalizations.of(context)
-                                      .backButtonTooltip,
+                                  tooltip: MaterialLocalizations.of(
+                                    context,
+                                  ).backButtonTooltip,
                                   onPressed: () => Navigator.pop(context),
                                 )
                               : AppIconButton.filledTonal(
-                                  tooltip: MaterialLocalizations.of(context)
-                                      .backButtonTooltip,
+                                  tooltip: MaterialLocalizations.of(
+                                    context,
+                                  ).backButtonTooltip,
                                   icon: const AppIcon(Icons.chevron_left),
                                   style: IconButton.styleFrom(
                                     minimumSize: Size.square(
@@ -947,8 +953,9 @@ class _CoverEntranceHoldState extends State<_CoverEntranceHold> {
     route.holdStart(
       Future.wait<void>([
         if ((widget.child is! CollectionHero ||
-                MaterialMotionScope.of(context)
-                    .atLeast(MaterialMotionTier.high)) &&
+                MaterialMotionScope.of(
+                  context,
+                ).atLeast(MaterialMotionTier.high)) &&
             CoverPalette.peek(source, brightness, neutralGrayscale: true) ==
                 null)
           CoverPalette.resolve(source, brightness, neutralGrayscale: true),
@@ -2102,8 +2109,9 @@ class HeaderMetaRow extends StatelessWidget {
         child: Text(
           dot ? '·' : '•',
           style: material
-              ? Theme.of(context).textTheme.bodyMedium
-                    ?.copyWith(color: scheme.onSurfaceVariant)
+              ? Theme.of(
+                  context,
+                ).textTheme.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)
               : TextStyle(
                   color: scheme.onSurfaceVariant,
                   fontSize: dot ? 13 : 12,
@@ -2231,8 +2239,9 @@ class HeaderMetaItem extends StatelessWidget {
       // A count that changes, as songs leave a playlist, rolls.
       return RollingCountText(
         label,
-        style: Theme.of(context).textTheme.bodyMedium
-            ?.copyWith(color: scheme.onSurfaceVariant),
+        style: Theme.of(
+          context,
+        ).textTheme.bodyMedium?.copyWith(color: scheme.onSurfaceVariant),
       );
     }
     // A Mosix computer sets the details in 12pt, as the reference.

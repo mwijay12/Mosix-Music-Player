@@ -168,8 +168,9 @@ class ProfileWords {
       case false:
         return _trait(ProfileTrait.workday, share: 1 - weekend);
       case null:
-        final most = [for (var day = 0; day < 7; day++) day]
-            .reduce((a, b) => days[b] > days[a] ? b : a);
+        final most = [
+          for (var day = 0; day < 7; day++) day,
+        ].reduce((a, b) => days[b] > days[a] ? b : a);
         return ProfileLine(
           Icons.calendar_view_week_outlined,
           _l10n.listeningRewindFavoriteDayTitle(_weekday(most)),

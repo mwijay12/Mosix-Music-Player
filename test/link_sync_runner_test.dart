@@ -416,15 +416,16 @@ void main() {
   test('an interrupted pull resumes from the last applied page', () async {
     final desk = await _side('desk', desktop: true);
     final phone = await _side('phone');
-    await LibraryCollectionsDatabase.withDatabase(desk.db)
-        .upsertLovedTracksBatch([
-          for (var i = 0; i < 1200; i++)
-            {
-              'track_key': 'example:$i',
-              'track_json': linkTestTrackJson('$i'),
-              'added_at': DateTime.now().toIso8601String(),
-            },
-        ]);
+    await LibraryCollectionsDatabase.withDatabase(
+      desk.db,
+    ).upsertLovedTracksBatch([
+      for (var i = 0; i < 1200; i++)
+        {
+          'track_key': 'example:$i',
+          'track_json': linkTestTrackJson('$i'),
+          'added_at': DateTime.now().toIso8601String(),
+        },
+    ]);
     final client = phone.connect(desk, state: LinkConnectionState.disconnected)
       ..failGet = 1;
 

@@ -223,10 +223,12 @@ final _scrim = find.byWidgetPredicate(
 void main() {
   tearDown(() => debugDesktopPlatformOverride = null);
 
-  _Queue queueOf(WidgetTester tester) => ProviderScope.containerOf(
-    tester.element(find.byType(QueueTab)),
-    listen: false,
-  ).read(downloadQueueProvider.notifier) as _Queue;
+  _Queue queueOf(WidgetTester tester) =>
+      ProviderScope.containerOf(
+            tester.element(find.byType(QueueTab)),
+            listen: false,
+          ).read(downloadQueueProvider.notifier)
+          as _Queue;
 
   for (final mosix in [false, true]) {
     testWidgets(
@@ -399,8 +401,9 @@ void main() {
   test(
     'a moved completion checks both files without probing a format alias',
     () {
-      final item = _download(DownloadStatus.completed)
-          .copyWith(filePath: ' /music/Song.flac ');
+      final item = _download(
+        DownloadStatus.completed,
+      ).copyWith(filePath: ' /music/Song.flac ');
       final moved = _CompletedSong(item.id, '/music/new.flac');
       final edition = _CompletedSong('other', '/music/Song.mp3');
       final history = DownloadHistoryState(items: [edition, moved]);
@@ -441,10 +444,12 @@ void main() {
               (card as TrackCard).title,
         ];
         expect(titles(), ['Later', 'Earlier']);
-        final queue = ProviderScope.containerOf(
-          tester.element(cards.first),
-          listen: false,
-        ).read(downloadQueueProvider.notifier) as _Queue;
+        final queue =
+            ProviderScope.containerOf(
+                  tester.element(cards.first),
+                  listen: false,
+                ).read(downloadQueueProvider.notifier)
+                as _Queue;
         queue.become(DownloadStatus.completed, index: 1);
         await tester.pump();
         await tester.pump(const Duration(milliseconds: 600));
@@ -473,10 +478,12 @@ void main() {
       );
       await tester.pump(const Duration(milliseconds: 600));
       final row = find.byType(type);
-      final queue = ProviderScope.containerOf(
-        tester.element(row),
-        listen: false,
-      ).read(downloadQueueProvider.notifier) as _Queue;
+      final queue =
+          ProviderScope.containerOf(
+                tester.element(row),
+                listen: false,
+              ).read(downloadQueueProvider.notifier)
+              as _Queue;
       var replaced = 0;
       for (var i = 1; i <= 5; i++) {
         final before = tester.widget(row);
@@ -548,10 +555,12 @@ void main() {
         settle: false,
       );
       await tester.pump(const Duration(milliseconds: 600));
-      final queue = ProviderScope.containerOf(
-        tester.element(find.byType(QueueTab)),
-        listen: false,
-      ).read(downloadQueueProvider.notifier) as _Queue;
+      final queue =
+          ProviderScope.containerOf(
+                tester.element(find.byType(QueueTab)),
+                listen: false,
+              ).read(downloadQueueProvider.notifier)
+              as _Queue;
       final ring = find.byType(AppProgressIndicator).first;
       if (!grid) {
         expect(_scrim, findsNothing);
@@ -620,10 +629,12 @@ void main() {
         mosix: mosix,
         settle: false,
       );
-      final queue = ProviderScope.containerOf(
-        tester.element(find.byType(QueueTab)),
-        listen: false,
-      ).read(downloadQueueProvider.notifier) as _Queue;
+      final queue =
+          ProviderScope.containerOf(
+                tester.element(find.byType(QueueTab)),
+                listen: false,
+              ).read(downloadQueueProvider.notifier)
+              as _Queue;
       queue.advance(0.51);
       await tester.pump();
       await tester.pump();

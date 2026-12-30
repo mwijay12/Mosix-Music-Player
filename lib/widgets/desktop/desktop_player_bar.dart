@@ -545,8 +545,9 @@ class _SleepPausedLine extends StatelessWidget {
                 Flexible(
                   child: Text(
                     context.l10n.nowPlayingSleepTimerPaused,
-                    style: Theme.of(context).textTheme.bodySmall
-                        ?.copyWith(color: color),
+                    style: Theme.of(
+                      context,
+                    ).textTheme.bodySmall?.copyWith(color: color),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                   ),
@@ -1419,8 +1420,9 @@ class _MosixLcdFavorite extends ConsumerWidget {
                 child: Icon(
                   loved ? CupertinoIcons.star_fill : CupertinoIcons.star,
                   size: 11,
-                  color: Theme.of(context).colorScheme.onSurface
-                      .withValues(alpha: 0.25),
+                  color: Theme.of(
+                    context,
+                  ).colorScheme.onSurface.withValues(alpha: 0.25),
                 ),
               ),
             ),

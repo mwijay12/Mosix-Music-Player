@@ -37,8 +37,9 @@ Widget buildLibraryAlbumTrackList<T>(
   final grouped = order.discGroups.length > 1;
   int? discAt(int index) => grouped ? discNumber(tracks[index]) ?? 1 : null;
   return SliverPadding(
-    padding: EdgeInsets.symmetric(horizontal: collectionListInset(context))
-        .copyWith(top: grouped ? 0 : collectionSongsTopGap(context)),
+    padding: EdgeInsets.symmetric(
+      horizontal: collectionListInset(context),
+    ).copyWith(top: grouped ? 0 : collectionSongsTopGap(context)),
     sliver: SliverList.builder(
       itemCount: tracks.length,
       itemBuilder: (context, index) {

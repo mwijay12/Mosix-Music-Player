@@ -443,8 +443,9 @@ class _HomeQuickPlay extends ConsumerWidget {
   /// A compact tile's height and cover side: two lines of a title.
   double _tileExtent(BuildContext context) {
     final style = Theme.of(context).textTheme.bodyMedium;
-    final line = MediaQuery.textScalerOf(context)
-        .scale((style?.fontSize ?? 14) * (style?.height ?? 1.43));
+    final line = MediaQuery.textScalerOf(
+      context,
+    ).scale((style?.fontSize ?? 14) * (style?.height ?? 1.43));
     return math.max(_homePhoneQuickCoverSize, 2 * line + context.tokens.gapMd);
   }
 }
@@ -493,8 +494,9 @@ class _HomeQuickRowTile extends ConsumerWidget {
         _homeTextWidth(
               context,
               song.trackName,
-              Theme.of(context).textTheme.bodyMedium
-                  ?.copyWith(fontWeight: FontWeight.w600),
+              Theme.of(
+                context,
+              ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600),
             ) >
             restRoom;
     // The cover stays one widget while the tile around it moves.
@@ -701,8 +703,10 @@ class _HomeQuickRowTile extends ConsumerWidget {
 int _homeCurrentSong(WidgetRef ref, List<UnifiedLibraryItem> songs) =>
     songs.indexWhere(
       (song) => ref.watch(
-        mediaItemPlaybackUiProvider((id: song.id, path: song.filePath))
-            .select((s) => s.isCurrent),
+        mediaItemPlaybackUiProvider((
+          id: song.id,
+          path: song.filePath,
+        )).select((s) => s.isCurrent),
       ),
     );
 

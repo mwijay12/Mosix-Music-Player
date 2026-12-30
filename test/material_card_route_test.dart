@@ -41,8 +41,9 @@ Future<void> _pump(
         userScale: interfaceSize,
         child: Builder(
           builder: (context) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(
+              context,
+            ).copyWith(disableAnimations: reducedMotion),
             child: MaterialMotionScope(tier: tier, child: child!),
           ),
         ),

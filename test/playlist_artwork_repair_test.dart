@@ -203,34 +203,37 @@ void main() {
     },
   );
 
-  test('repair uses embedded art only for missing covers and respects concurrent edits', () async {
-    await HistoryDatabase.instance.upsertBatch([
-      _download(1).toJson(),
-      _download(2).toJson(),
-      _download(3, cover: _cover(3)).toJson(),
-    ]);
-    final result = await repairDownloadArtwork(
-      HistoryDatabase.instance,
-      extract: (path) async {
-        if (path == '/music/2.flac') {
-          await history.update(
-            'history',
-            {'cover_url': _cover(2)},
-            where: 'id = ?',
-            whereArgs: ['download-2'],
-          );
-        }
-        expect(path, isNot('/music/3.flac'));
-        return '/covers/embedded.jpg';
-      },
-    );
-    expect(result.downloads, 1);
-    expect(result.artwork.lookup(_id(2), null, 'Album 2'), isNull);
-    final rows = await history.query('history', orderBy: 'id');
-    expect(rows.map((row) => row['cover_url']), [
-      '/covers/embedded.jpg',
-      _cover(2),
-      _cover(3),
-    ]);
-  });
+  test(
+    'repair uses embedded art only for missing covers and respects concurrent edits',
+    () async {
+      await HistoryDatabase.instance.upsertBatch([
+        _download(1).toJson(),
+        _download(2).toJson(),
+        _download(3, cover: _cover(3)).toJson(),
+      ]);
+      final result = await repairDownloadArtwork(
+        HistoryDatabase.instance,
+        extract: (path) async {
+          if (path == '/music/2.flac') {
+            await history.update(
+              'history',
+              {'cover_url': _cover(2)},
+              where: 'id = ?',
+              whereArgs: ['download-2'],
+            );
+          }
+          expect(path, isNot('/music/3.flac'));
+          return '/covers/embedded.jpg';
+        },
+      );
+      expect(result.downloads, 1);
+      expect(result.artwork.lookup(_id(2), null, 'Album 2'), isNull);
+      final rows = await history.query('history', orderBy: 'id');
+      expect(rows.map((row) => row['cover_url']), [
+        '/covers/embedded.jpg',
+        _cover(2),
+        _cover(3),
+      ]);
+    },
+  );
 }

@@ -295,8 +295,9 @@ extension _EditMetadataSheetCover on _EditMetadataSheetState {
       padding: EdgeInsets.fromLTRB(noteInset, 0, noteInset, bottom),
       child: Text(
         text,
-        style: Theme.of(context).textTheme.bodySmall
-            ?.copyWith(color: cs.onSurfaceVariant),
+        style: Theme.of(
+          context,
+        ).textTheme.bodySmall?.copyWith(color: cs.onSurfaceVariant),
       ),
     );
     return MetadataEditorSectionCard(
@@ -446,8 +447,9 @@ extension _EditMetadataSheetCover on _EditMetadataSheetState {
         const SizedBox(height: 8),
         Text(
           label,
-          style: Theme.of(context).textTheme.labelMedium
-              ?.copyWith(color: cs.onSurfaceVariant),
+          style: Theme.of(
+            context,
+          ).textTheme.labelMedium?.copyWith(color: cs.onSurfaceVariant),
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
         ),
@@ -456,8 +458,10 @@ extension _EditMetadataSheetCover on _EditMetadataSheetState {
           Text(
             '${details.width} × ${details.height} px · '
             '${_formatCoverBytes(details.bytes)}',
-            style: Theme.of(context).textTheme.labelSmall
-                ?.copyWith(color: cs.primary, fontWeight: FontWeight.w600),
+            style: Theme.of(context).textTheme.labelSmall?.copyWith(
+              color: cs.primary,
+              fontWeight: FontWeight.w600,
+            ),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           )

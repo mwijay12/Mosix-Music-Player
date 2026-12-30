@@ -220,8 +220,9 @@ class _FactTileState extends State<FactTile> {
     final menu = widget.onMenu;
     final onTap = widget.onTap ?? (widget.onCopy == null ? null : _copy);
     final valueStyle = SongTextStyles.value(context).copyWith(color: ink);
-    final labelStyle = SongTextStyles.label(context)
-        .copyWith(color: ink?.withValues(alpha: 0.85));
+    final labelStyle = SongTextStyles.label(
+      context,
+    ).copyWith(color: ink?.withValues(alpha: 0.85));
     final copies = widget.onCopy != null && widget.onTap == null;
     Widget body = Row(
       children: [
@@ -591,9 +592,9 @@ class RunButtons extends StatelessWidget {
     return needs;
   }
 
-  static TextStyle _style(BuildContext context) =>
-      SongTextStyles.value(context)
-          .copyWith(fontSize: isDesktopPlatform ? 13 : 14, height: 1.2);
+  static TextStyle _style(BuildContext context) => SongTextStyles.value(
+    context,
+  ).copyWith(fontSize: isDesktopPlatform ? 13 : 14, height: 1.2);
 
   @override
   Widget build(BuildContext context) {

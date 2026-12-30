@@ -391,8 +391,9 @@ void main() {
   );
 
   test('audio inspection fills gaps without reverting a newer edit', () async {
-    final original = _track('edited')
-        .copyWith(replayGainMetadataScanVersion: 2);
+    final original = _track(
+      'edited',
+    ).copyWith(replayGainMetadataScanVersion: 2);
     final db = _MutationDatabase(original);
     final container = _history(db, original);
     final notifier = container.read(downloadHistoryProvider.notifier);
@@ -475,8 +476,9 @@ void main() {
   );
 
   test('a tag taken out of the file leaves the stored history', () async {
-    final item = _track('kept')
-        .copyWith(genre: 'Rock', trackNumber: 3, label: 'Label');
+    final item = _track(
+      'kept',
+    ).copyWith(genre: 'Rock', trackNumber: 3, label: 'Label');
     final db = _MutationDatabase(item);
     db.releaseWrite.complete();
     final container = _history(db, item);
@@ -600,8 +602,9 @@ void main() {
       // The folder must be readable. An unavailable drive proves no absence.
       final root = await Directory.systemTemp.createTemp('history-snapshot-');
       addTearDown(() => root.delete(recursive: true));
-      final original = _track('replaced')
-          .copyWith(filePath: '${root.path}/old.flac');
+      final original = _track(
+        'replaced',
+      ).copyWith(filePath: '${root.path}/old.flac');
       final db = _InspectionDatabase(original);
       db.releaseWrite.complete();
       final container = _history(db, original);

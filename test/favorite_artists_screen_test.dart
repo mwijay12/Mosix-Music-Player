@@ -92,9 +92,11 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      final collections = ProviderScope.containerOf(
-        tester.element(find.byType(FavoriteArtistsScreen)),
-      ).read(libraryCollectionsProvider.notifier) as _LastArtist;
+      final collections =
+          ProviderScope.containerOf(
+                tester.element(find.byType(FavoriteArtistsScreen)),
+              ).read(libraryCollectionsProvider.notifier)
+              as _LastArtist;
       collections.takeOut();
       await tester.pump();
       final fades = find.ancestor(

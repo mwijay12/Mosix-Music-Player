@@ -364,9 +364,10 @@ class _DeskLead extends StatelessWidget {
   /// Whether the key shows, null where only the label has room.
   final bool? cap;
 
-  static TextStyle _style(BuildContext context) =>
-      Theme.of(context).textTheme.titleMedium!
-          .copyWith(fontSize: 16.5, fontWeight: FontWeight.w700);
+  static TextStyle _style(BuildContext context) => Theme.of(context)
+      .textTheme
+      .titleMedium!
+      .copyWith(fontSize: 16.5, fontWeight: FontWeight.w700);
 
   /// Whether [action] has room for the key in a button [width] wide.
   static bool _fits(
@@ -496,9 +497,9 @@ class _DeskPair extends StatelessWidget {
   double get height =>
       stacked ? line * actions.length + _gap * (actions.length - 1) : line;
 
-  static TextStyle _style(BuildContext context) =>
-      Theme.of(context).textTheme.labelLarge!
-          .copyWith(fontSize: 14.5, fontWeight: FontWeight.w600);
+  static TextStyle _style(BuildContext context) => Theme.of(
+    context,
+  ).textTheme.labelLarge!.copyWith(fontSize: 14.5, fontWeight: FontWeight.w600);
 
   @override
   Widget build(BuildContext context) {

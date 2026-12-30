@@ -149,8 +149,9 @@ void main() {
         (w) => w is PlayerArtwork || w is ListView,
       );
       expect(layers.evaluate(), orderedEquals([cover, list]));
-      final scroll = Scrollable.of(tester.element(find.text('Line 0')))
-          .position;
+      final scroll = Scrollable.of(
+        tester.element(find.text('Line 0')),
+      ).position;
       scroll.jumpTo(150);
       await tester.pump();
       for (var i = 0; i < 4; i++) {
@@ -199,8 +200,9 @@ void main() {
   ) async {
     final folder = await tester.runAsync(() async {
       final folder = await Directory.systemTemp.createTemp('player-fade-');
-      await File('${folder.path}/art.gif')
-          .writeAsBytes(base64Decode(animatedCoverGif));
+      await File(
+        '${folder.path}/art.gif',
+      ).writeAsBytes(base64Decode(animatedCoverGif));
       return folder;
     });
     final path = '${folder!.path}/art.gif';

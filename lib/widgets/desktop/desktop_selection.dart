@@ -27,11 +27,12 @@ enum DesktopArrow { up, down, left, right, home, end }
 /// Moves a list's selection for [arrow], growing it with [extend]; [from]
 /// is the control in the list the key was pressed on, if any. Returns
 /// whether it moved.
-typedef DesktopArrowHandler = bool Function(
-  DesktopArrow arrow, {
-  required bool extend,
-  BuildContext? from,
-});
+typedef DesktopArrowHandler =
+    bool Function(
+      DesktopArrow arrow, {
+      required bool extend,
+      BuildContext? from,
+    });
 
 /// Applies a desktop click of [kind] on [target] to [selected] and returns
 /// the new range anchor. [orderedIds] lists the visible items in display

@@ -422,8 +422,9 @@ class _PlaylistPickerSheetContentState
                 width: double.infinity,
                 child: Text(
                   notice,
-                  style: Theme.of(context).textTheme.bodyMedium
-                      ?.copyWith(color: Theme.of(context).colorScheme.error),
+                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                    color: Theme.of(context).colorScheme.error,
+                  ),
                 ),
               ),
             ),

@@ -38,8 +38,9 @@ Future<ValueNotifier<int>> _pump(
           : AppTheme.dark(),
       home: Builder(
         builder: (context) => MediaQuery(
-          data: MediaQuery.of(context)
-              .copyWith(disableAnimations: look == _Look.reducedMotion),
+          data: MediaQuery.of(
+            context,
+          ).copyWith(disableAnimations: look == _Look.reducedMotion),
           child: Directionality(
             textDirection: direction,
             child: TickerMode(

@@ -485,10 +485,9 @@ class _AudiobookScreenState extends ConsumerState<AudiobookScreen>
                     : materialRefreshedLayout(context)
                     ? materialHeaderSubtitleStyle(header)
                     : TextStyle(
-                        fontFamily: Theme.of(header)
-                            .textTheme
-                            .titleMedium
-                            ?.fontFamily,
+                        fontFamily: Theme.of(
+                          header,
+                        ).textTheme.titleMedium?.fontFamily,
                         color: context.isMosix
                             ? colorScheme.primary
                             : HeaderPalette.of(header).onSurfaceVariant,

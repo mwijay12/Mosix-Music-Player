@@ -116,9 +116,9 @@ class _WeeklyReleasesScreenState extends ConsumerState<WeeklyReleasesScreen> {
                                 context.l10n.weeklyReleasesDescription,
                                 style: Theme.of(context).textTheme.bodyMedium
                                     ?.copyWith(
-                                      color: Theme.of(context)
-                                          .colorScheme
-                                          .onSurfaceVariant,
+                                      color: Theme.of(
+                                        context,
+                                      ).colorScheme.onSurfaceVariant,
                                     ),
                               ),
                             )
@@ -379,8 +379,9 @@ class _WeeklyReleasesScreenState extends ConsumerState<WeeklyReleasesScreen> {
     final labels = [
       for (final days in _periods) context.l10n.listeningStatsDays(days),
     ];
-    final style = Theme.of(context).textTheme.bodyMedium
-        ?.copyWith(fontWeight: FontWeight.w600);
+    final style = Theme.of(
+      context,
+    ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600);
     var widest = 0.0;
     for (final label in labels) {
       final painter = TextPainter(

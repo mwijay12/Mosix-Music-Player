@@ -101,10 +101,8 @@ abstract interface class LinkSyncItem {
   Map<String, dynamic> toJson();
 }
 
-typedef LinkSyncDecoder<T> = T? Function(
-  Object? json, {
-  String? fallbackOrigin,
-});
+typedef LinkSyncDecoder<T> =
+    T? Function(Object? json, {String? fallbackOrigin});
 
 /// One author's change to one collection key.
 class LinkSyncChange implements LinkSyncItem {

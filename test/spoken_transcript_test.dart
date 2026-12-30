@@ -135,8 +135,9 @@ void main() {
   });
 
   test('cancelled and interrupted downloads leave no model files', () async {
-    await File('${root.path}/${LocalSpeechModel.name}.part')
-        .writeAsString('old');
+    await File(
+      '${root.path}/${LocalSpeechModel.name}.part',
+    ).writeAsString('old');
     expect(await model.installed, isFalse);
     expect(await root.list().toList(), isEmpty);
     final client = MockClient((_) async => http.Response('partial', 200));
@@ -151,12 +152,15 @@ void main() {
     expect(await root.list().toList(), isEmpty);
   });
 
-  test('a truncated speech model is never installed and leaves no partial download', () async {
-    final client = MockClient((request) async => http.Response('short', 200));
-    await expectLater(model.download(client, (_) {}), throwsFormatException);
-    expect(await model.installed, isFalse);
-    expect(await root.list().toList(), isEmpty);
-  });
+  test(
+    'a truncated speech model is never installed and leaves no partial download',
+    () async {
+      final client = MockClient((request) async => http.Response('short', 200));
+      await expectLater(model.download(client, (_) {}), throwsFormatException);
+      expect(await model.installed, isFalse);
+      expect(await root.list().toList(), isEmpty);
+    },
+  );
 
   test(
     'a long book resumes at the next chunk, with part-relative timestamps',
@@ -215,60 +219,64 @@ void main() {
     },
   );
 
-  test('bilingual translation keeps original timings and caches the chosen language', () async {
-    final cache = LyricsTranslationCache(directory: () async => root);
-    final container = ProviderContainer(
-      overrides: [
-        lyricsTranslationCacheProvider.overrideWithValue(cache),
-        lyricsAiHttpClientProvider.overrideWithValue(
-          () => MockClient((request) async {
-            expect(request.url.host, 'localhost');
-            expect(request.body, contains('Welcome home'));
-            return http.Response(
-              jsonEncode({
-                'choices': [
-                  {
-                    'message': {
-                      'content': '{"lines":[{"id":0,"text":"Selamat datang"}]}',
+  test(
+    'bilingual translation keeps original timings and caches the chosen language',
+    () async {
+      final cache = LyricsTranslationCache(directory: () async => root);
+      final container = ProviderContainer(
+        overrides: [
+          lyricsTranslationCacheProvider.overrideWithValue(cache),
+          lyricsAiHttpClientProvider.overrideWithValue(
+            () => MockClient((request) async {
+              expect(request.url.host, 'localhost');
+              expect(request.body, contains('Welcome home'));
+              return http.Response(
+                jsonEncode({
+                  'choices': [
+                    {
+                      'message': {
+                        'content':
+                            '{"lines":[{"id":0,"text":"Selamat datang"}]}',
+                      },
                     },
-                  },
-                ],
-              }),
-              200,
-              headers: {'content-type': 'application/json'},
-            );
-          }),
-        ),
-      ],
-    );
-    addTearDown(container.dispose);
-    const config = LyricsAiConfig(
-      provider: LyricsAiProvider.custom,
-      model: 'example',
-      baseUrl: 'http://localhost/v1',
-    );
-    final data = parseTranscript(_srt);
-    final query = transcriptTranslation(
-      data,
-      lyricsTranslationLanguageFor('id')!,
-      config,
-    );
-    await container
-        .read(transcriptJobsProvider.notifier)
-        .translate(query, 'Book', config);
-    final saved = await cache.read(query.key);
-    final bilingual = applyLyricsTranslation(
-      data,
-      query.source,
-      saved!.translations,
-    );
-    expect(bilingual.lines.single.text, 'Welcome home');
-    expect(bilingual.lines.single.translation, 'Selamat datang');
-    expect(bilingual.lines.single.time, data.lines.single.time);
-    final language = await container.read(
-      transcriptLanguageProvider(query.source.hash).future,
-    );
-    expect(language?.code, 'id');
-    expect(container.read(transcriptJobsProvider), isNull);
-  });
+                  ],
+                }),
+                200,
+                headers: {'content-type': 'application/json'},
+              );
+            }),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+      const config = LyricsAiConfig(
+        provider: LyricsAiProvider.custom,
+        model: 'example',
+        baseUrl: 'http://localhost/v1',
+      );
+      final data = parseTranscript(_srt);
+      final query = transcriptTranslation(
+        data,
+        lyricsTranslationLanguageFor('id')!,
+        config,
+      );
+      await container
+          .read(transcriptJobsProvider.notifier)
+          .translate(query, 'Book', config);
+      final saved = await cache.read(query.key);
+      final bilingual = applyLyricsTranslation(
+        data,
+        query.source,
+        saved!.translations,
+      );
+      expect(bilingual.lines.single.text, 'Welcome home');
+      expect(bilingual.lines.single.translation, 'Selamat datang');
+      expect(bilingual.lines.single.time, data.lines.single.time);
+      final language = await container.read(
+        transcriptLanguageProvider(query.source.hash).future,
+      );
+      expect(language?.code, 'id');
+      expect(container.read(transcriptJobsProvider), isNull);
+    },
+  );
 }

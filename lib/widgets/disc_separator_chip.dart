@@ -34,8 +34,9 @@ class DiscSeparatorChip extends StatelessWidget {
           padding: const EdgeInsetsDirectional.fromSTEB(28, 20, 16, 4),
           child: Text(
             context.l10n.downloadedAlbumDiscHeader(discNumber),
-            style: Theme.of(context).textTheme.titleSmall
-                ?.copyWith(color: colorScheme.onSurfaceVariant),
+            style: Theme.of(context).textTheme.titleSmall?.copyWith(
+              color: colorScheme.onSurfaceVariant,
+            ),
           ),
         ),
       );

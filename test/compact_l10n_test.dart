@@ -69,9 +69,9 @@ void main() {
             (l10n.albumFooterLength(count, 121), [count, 121]),
             (l10n.libraryArtistAlbumsAndSongs(count, 121), [count, 121]),
           ]) {
-            final numbers = RegExp(r'\d+')
-                .allMatches(text)
-                .map((m) => int.parse(m[0]!));
+            final numbers = RegExp(
+              r'\d+',
+            ).allMatches(text).map((m) => int.parse(m[0]!));
             expect(numbers, expected, reason: '$locale: $text');
           }
         }

@@ -35,10 +35,8 @@ class PodcastResponse {
   final bool movedPermanently;
 }
 
-typedef PodcastFetch = Future<PodcastResponse> Function(
-  Uri url, {
-  Map<String, String> headers,
-});
+typedef PodcastFetch =
+    Future<PodcastResponse> Function(Uri url, {Map<String, String> headers});
 
 const podcastMaxResponseBytes = 16 << 20;
 

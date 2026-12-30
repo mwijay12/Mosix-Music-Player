@@ -8,9 +8,9 @@ import 'package:mosix/services/link/client/link_client_session.dart';
 /// Android 16 and later report the networks shared by this phone separately
 /// from its internet connection. Older releases close the stream immediately.
 Stream<bool> linkTetheringChanges() => Platform.isAndroid
-    ? const EventChannel('com.zuancrisp.mosix/link_tethering')
-          .receiveBroadcastStream()
-          .cast<bool>()
+    ? const EventChannel(
+        'com.zuancrisp.mosix/link_tethering',
+      ).receiveBroadcastStream().cast<bool>()
     : const Stream.empty();
 
 // A mobile data connection or VPN can have a private IP too. Only consider

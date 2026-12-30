@@ -31,6 +31,16 @@ jobs:
           flutter-version-file: .fvmrc
           cache: true
 
+      # Mirror the CI analyze job exactly (patch the pinned SDK, resolve deps,
+      # generate l10n) so this dart format matches CI's formatter byte for byte.
+      - name: Prepare Flutter framework patch
+        run: dart scripts/prepare_flutter_sdk.dart
+
+      - name: Get Flutter dependencies
+        run: |
+          flutter pub get
+          dart scripts/gen_l10n.dart
+
       - name: Format Dart
         run: |
           dart format lib test integration_test \

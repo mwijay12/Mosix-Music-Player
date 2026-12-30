@@ -372,8 +372,9 @@ void main() {
   test('new texts keep their place holders', () {
     for (final locale in AppLocalizations.supportedLocales) {
       expect(
-        lookupAppLocalizations(locale)
-            .linkDesktopPairCompareShapes('192.0.2.7'),
+        lookupAppLocalizations(
+          locale,
+        ).linkDesktopPairCompareShapes('192.0.2.7'),
         contains('192.0.2.7'),
         reason: '$locale',
       );

@@ -312,9 +312,9 @@ class FloatingNavigationBar extends StatefulWidget {
   /// Whether a new bar opens out of its pill, as after a tablet turned.
   final bool opens;
 
-  static TextStyle _labelStyle(BuildContext context) =>
-      Theme.of(context).textTheme.labelLarge!
-          .copyWith(fontWeight: FontWeight.w600);
+  static TextStyle _labelStyle(BuildContext context) => Theme.of(
+    context,
+  ).textTheme.labelLarge!.copyWith(fontWeight: FontWeight.w600);
 
   /// The width of a bar whose icons stand [slot] apart, with room for its
   /// longest label.

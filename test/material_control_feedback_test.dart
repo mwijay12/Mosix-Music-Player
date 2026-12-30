@@ -164,8 +164,9 @@ void main() {
           _host(chip(), reduceMotion: reduced),
           duration: Duration.zero,
         );
-        final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-            .colorScheme;
+        final scheme = Theme.of(
+          tester.element(find.byType(Scaffold)),
+        ).colorScheme;
         final quiet = reduced ? null : scheme.surfaceContainerLow;
         if (!reduced) expect(fill(tester), quiet);
         await tester.pumpWidget(
@@ -218,9 +219,9 @@ void main() {
           ),
         ),
       );
-      final chosen = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme
-          .secondaryContainer;
+      final chosen = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme.secondaryContainer;
       for (var i = 1; i <= 30; i++) {
         frame.value = i;
         await tester.pump(const Duration(milliseconds: 16));
@@ -257,8 +258,9 @@ void main() {
           reason: name,
         );
         if (refreshed) {
-          final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-              .colorScheme;
+          final scheme = Theme.of(
+            tester.element(find.byType(Scaffold)),
+          ).colorScheme;
           expect(fill(tester), scheme.surfaceContainerLow, reason: name);
           final gesture = await _hold(tester, find.byType(M3EChip));
           expect(
@@ -295,8 +297,9 @@ void main() {
           ),
         ),
       );
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       final quiet = scheme.surfaceContainerLow;
       final chosen = scheme.secondaryContainer;
       // How far the fill is toward chosen, by its largest channel change.
@@ -425,8 +428,9 @@ void main() {
       ) async {
         _view(tester, _phone);
         final pick = await pumpGroup(tester);
-        final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-            .colorScheme;
+        final scheme = Theme.of(
+          tester.element(find.byType(Scaffold)),
+        ).colorScheme;
         final chosen = scheme.secondaryContainer.toARGB32();
         final quiet = scheme.surfaceContainerLow.toARGB32();
         // At rest each chip draws its own fill and nothing ticks.
@@ -512,8 +516,9 @@ void main() {
         _view(tester, _phone);
         // Narrow enough that each chip takes a line of its own.
         var pick = await pumpGroup(tester, width: 120);
-        final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-            .colorScheme;
+        final scheme = Theme.of(
+          tester.element(find.byType(Scaffold)),
+        ).colorScheme;
         final chosen = scheme.secondaryContainer.toARGB32();
         expect(rectOf(tester, 1).top, greaterThan(rectOf(tester, 0).bottom));
         pick(2);
@@ -1080,8 +1085,9 @@ void main() {
           ),
         ),
       );
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       final chosen = scheme.secondaryContainer.toARGB32();
       final quiet = scheme.surfaceContainerLow.toARGB32();
       expect(fillsOf(tester, pill('Albums')).own, [chosen]);
@@ -1237,10 +1243,9 @@ void main() {
         ),
       );
       await pumpAt(0);
-      final chosen = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme
-          .secondaryContainer
-          .toARGB32();
+      final chosen = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme.secondaryContainer.toARGB32();
       // The swipe passes the middle and settles; nothing travels.
       for (var step = 1; step <= 10; step++) {
         await pumpAt(step / 10);
@@ -1327,8 +1332,9 @@ void main() {
         'comes, and a press gives', (tester) async {
       _view(tester, _phone);
       await tester.pumpWidget(_host(grid(0)));
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       expect(fill(tester, 0), scheme.primaryContainer);
       expect(fill(tester, 1), scheme.surfaceContainerHigh);
       await tester.pumpWidget(_host(grid(1)));
@@ -1938,8 +1944,9 @@ void main() {
           child: MaterialApp(
             theme: AppTheme.dark(),
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(context)
-                  .copyWith(disableAnimations: reduceMotion),
+              data: MediaQuery.of(
+                context,
+              ).copyWith(disableAnimations: reduceMotion),
               child: child!,
             ),
             home: Scaffold(

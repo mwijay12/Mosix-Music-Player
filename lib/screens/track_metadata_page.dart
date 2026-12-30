@@ -297,8 +297,9 @@ class _SongPageState extends ConsumerState<_SongPage>
         pull: _pull,
         child: _HeaderLink(
           song.artistName,
-          style: SongTextStyles.value(context)
-              .copyWith(fontSize: 17, height: 25 / 17),
+          style: SongTextStyles.value(
+            context,
+          ).copyWith(fontSize: 17, height: 25 / 17),
           onTap: () => navigateToArtistCredits(
             this.context,
             artistNames: song.artistName,
@@ -989,8 +990,9 @@ class _SongPageState extends ConsumerState<_SongPage>
                   Expanded(
                     child: Text(
                       l10n.editMetadataFieldUpc,
-                      style: SongTextStyles.label(context)
-                          .copyWith(color: plateInk.withValues(alpha: 0.75)),
+                      style: SongTextStyles.label(
+                        context,
+                      ).copyWith(color: plateInk.withValues(alpha: 0.75)),
                     ),
                   ),
                   Text(

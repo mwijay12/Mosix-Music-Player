@@ -102,8 +102,9 @@ class PocketBodyFadeState extends State<PocketBodyFade>
     final ui.Image picture;
     try {
       picture = box.toImageSync(
-        pixelRatio: MaterialMotionScope.of(context)
-            .snapshotRatio(box.size, MediaQuery.devicePixelRatioOf(context)),
+        pixelRatio: MaterialMotionScope.of(
+          context,
+        ).snapshotRatio(box.size, MediaQuery.devicePixelRatioOf(context)),
       );
     } catch (_) {
       // Nothing was drawn yet, so there is nothing to fade.

@@ -27,8 +27,9 @@ Widget _host(Widget child, {ThemeData? theme, bool reduceMotion = false}) =>
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(context)
-              .copyWith(disableAnimations: reduceMotion),
+          data: MediaQuery.of(
+            context,
+          ).copyWith(disableAnimations: reduceMotion),
           child: child!,
         ),
         home: Scaffold(
@@ -270,8 +271,9 @@ void main() {
     expect(theme.thumbVisibility?.resolve({}), isTrue);
     // Inside the card: past the shadow room the popup pads its list by,
     // and between the card's corners.
-    final metrics = M3ETheme.of(tester.element(popup)).menuTheme
-        .metricsFor(M3EMenuVariant.vertical);
+    final metrics = M3ETheme.of(
+      tester.element(popup),
+    ).menuTheme.metricsFor(M3EMenuVariant.vertical);
     final shadow = metrics.elevation * 2;
     expect(theme.crossAxisMargin, greaterThan(shadow));
     expect(theme.mainAxisMargin, shadow + metrics.containerRadius);
@@ -807,8 +809,9 @@ void main() {
       );
       await tester.tap(find.text('Open'));
       await tester.pumpAndSettle();
-      final scheme = Theme.of(tester.element(find.byType(Scaffold)))
-          .colorScheme;
+      final scheme = Theme.of(
+        tester.element(find.byType(Scaffold)),
+      ).colorScheme;
       Color? fill(String key) {
         if (reduced) {
           final chip = tester.widget<FilterChip>(

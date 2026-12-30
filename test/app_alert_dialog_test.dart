@@ -18,8 +18,9 @@ void main() {
               child: MaterialApp(
                 theme: MosixTheme.build(brightness),
                 builder: (context, child) => MediaQuery(
-                  data: MediaQuery.of(context)
-                      .copyWith(disableAnimations: reduceMotion),
+                  data: MediaQuery.of(
+                    context,
+                  ).copyWith(disableAnimations: reduceMotion),
                   child: child!,
                 ),
                 home: Builder(
@@ -149,9 +150,9 @@ void main() {
           );
           expect(tester.getRect(remove).width, tester.getRect(cancel).width);
           expect(
-            DefaultTextStyle.of(tester.element(find.text('Remove')))
-                .style
-                .color,
+            DefaultTextStyle.of(
+              tester.element(find.text('Remove')),
+            ).style.color,
             CupertinoColors.systemRed.darkColor,
           );
           expect(find.byType(CupertinoAlertDialog), findsNothing);

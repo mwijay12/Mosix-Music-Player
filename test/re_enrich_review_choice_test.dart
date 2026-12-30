@@ -329,9 +329,9 @@ void main() {
         call,
       ) async {
         if (call.method != 'reEnrichFile') return null;
-        final request = jsonDecode(
-          (call.arguments as Map)['request_json'] as String,
-        ) as Map<String, dynamic>;
+        final request =
+            jsonDecode((call.arguments as Map)['request_json'] as String)
+                as Map<String, dynamic>;
         requests.add(request);
         if (request['selected_candidate'] != null) {
           return {
@@ -425,9 +425,9 @@ void main() {
         call,
       ) async {
         if (call.method != 'reEnrichFile') return null;
-        final request = jsonDecode(
-          (call.arguments as Map)['request_json'] as String,
-        ) as Map<String, dynamic>;
+        final request =
+            jsonDecode((call.arguments as Map)['request_json'] as String)
+                as Map<String, dynamic>;
         if (request['preview_only'] == true) {
           return {
             'method': 'preview',
