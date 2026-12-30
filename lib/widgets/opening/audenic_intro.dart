@@ -27,8 +27,6 @@ class AudenicBrandIntro extends ConsumerStatefulWidget {
 
 class _AudenicBrandIntroState extends ConsumerState<AudenicBrandIntro>
     with SingleTickerProviderStateMixin {
-  static const _word = 'AUDENIC';
-
   late final AnimationController _controller = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 1500),
