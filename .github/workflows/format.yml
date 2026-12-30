@@ -1,0 +1,50 @@
+name: Format
+
+# Runs dart format over the tree and pushes the result back, so the Audenic
+# changes are formatter-clean without needing a local Dart SDK. Trigger it
+# manually once after a change; it is a no-op when everything is already
+# formatted.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: format-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          channel: "stable"
+          flutter-version-file: .fvmrc
+          cache: true
+
+      - name: Format Dart
+        run: |
+          dart format lib test integration_test \
+            scripts/prepare_flutter_sdk.dart scripts/gen_l10n.dart \
+            scripts/filter_native_assets.dart
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "Already formatted; nothing to commit."
+            exit 0
+          fi
+          git add -A
+          git commit -m "style: dart format (Audenic)"
+          git push origin "HEAD:${{ github.ref_name }}"
