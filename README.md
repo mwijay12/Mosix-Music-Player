@@ -1,4 +1,11 @@
 <div align="center">
+
+# Audenic
+
+**A premium music player — free online radio, your local library, synced lyrics and hi-res output, in one open player.**
+
+<p><em>Audenic is a rebranded build of the open-source Mosix Music Player, adding a premium <strong>Explore Online</strong> radio discovery experience powered by the free <a href="https://www.radio-browser.info/">Radio Browser</a> directory.</em></p>
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo/png/mosix-lockup-horizontal-light@2x.png">
     <img src="assets/brand/logo/png/mosix-lockup-horizontal-dark@2x.png" alt="Mosix" height="72">
