@@ -27,7 +27,7 @@ String deviceDescription(String uuid, String base) {
       '<specVersion><major>1</major><minor>0</minor></specVersion>'
       '<device><deviceType>$mediaServerType</deviceType>'
       '<friendlyName>Mosix</friendlyName><manufacturer>Mosix</manufacturer>'
-      '<modelName>Mosix Music Server</modelName><UDN>$uuid</UDN>'
+      '<modelName>Audenic Music Server</modelName><UDN>$uuid</UDN>'
       '<serviceList>$services</serviceList></device></root>';
 }
 

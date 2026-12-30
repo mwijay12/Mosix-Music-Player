@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Audenic">
+  <!-- Audenic brand mark: a silver "A" monogram whose crossbar is an audio
+       waveform. Transparent background so it sits on any surface (cards,
+       today's lists, notifications). A dark rim keeps it legible on light
+       surfaces while the silver reads bright on dark ones. -->
+  <defs>
+    <linearGradient id="audSilver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfdff"/>
+      <stop offset="0.28" stop-color="#dcdde6"/>
+      <stop offset="0.5" stop-color="#a7a8b5"/>
+      <stop offset="0.68" stop-color="#eff1f7"/>
+      <stop offset="1" stop-color="#8a8b97"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- dark definition rim -->
+    <g stroke="#0b0b12">
+      <path d="M256 84 L150 446" stroke-width="64"/>
+      <path d="M256 84 L362 446" stroke-width="64"/>
+      <path d="M184 308 q12 -24 24 0 t24 0 t24 0 t24 0 t24 0 t24 0" stroke-width="36"/>
+    </g>
+    <circle cx="256" cy="84" r="33" fill="#0b0b12" stroke="none"/>
+    <!-- silver mark -->
+    <g stroke="url(#audSilver)">
+      <path d="M256 84 L150 446" stroke-width="50"/>
+      <path d="M256 84 L362 446" stroke-width="50"/>
+      <path d="M184 308 q12 -24 24 0 t24 0 t24 0 t24 0 t24 0 t24 0" stroke-width="22"/>
+    </g>
+    <circle cx="256" cy="84" r="25" fill="url(#audSilver)" stroke="none"/>
+    <!-- metallic sheen -->
+    <path d="M250 116 L172 420" stroke="#ffffff" stroke-opacity="0.45" stroke-width="10"/>
+  </g>
+</svg>

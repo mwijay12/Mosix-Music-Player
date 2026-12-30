@@ -694,7 +694,7 @@
   "@navSettings": {
     "description": "Bottom navigation - Settings tab"
   },
-  "navStore": "Repo",
+  "navStore": "Explore",
   "@navStore": {
     "description": "Bottom navigation - Extension repo tab"
   },

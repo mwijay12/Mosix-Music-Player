@@ -28,7 +28,7 @@ class DlnaSection extends ConsumerWidget {
               subtitle: switch (sharing.phase) {
                 DlnaPhase.starting => l10n.queueDownloadStarting,
                 DlnaPhase.sharing =>
-                  'Mosix · ${l10n.tracksCount(sharing.count)}',
+                  'Audenic · ${l10n.tracksCount(sharing.count)}',
                 DlnaPhase.off => l10n.dlnaPrivacy,
                 DlnaPhase.stopping => l10n.libraryFindArtworkStopping,
               },

@@ -179,7 +179,7 @@ class AppearanceSettingsPage extends ConsumerWidget {
                   // Settings row.
                   SettingsItem(
                     title: style == AppThemeStyle.mosix
-                        ? 'Mosix Theme'
+                        ? 'Audenic Theme'
                         : 'Material',
                     icon: style == AppThemeStyle.mosix
                         ? Icons.music_note_outlined
@@ -481,7 +481,7 @@ class _AppearancePhonePageState extends ConsumerState<_AppearancePhonePage> {
             for (final style in AppThemeStyle.values)
               SettingsItem(
                 title: style == AppThemeStyle.mosix
-                    ? 'Mosix Theme'
+                    ? 'Audenic Theme'
                     : 'Material',
                 icon: style == AppThemeStyle.mosix
                     ? Icons.music_note_outlined

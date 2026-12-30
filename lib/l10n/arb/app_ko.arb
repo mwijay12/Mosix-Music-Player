@@ -507,7 +507,7 @@
   "@navSettings": {
     "description": "Bottom navigation - Settings tab"
   },
-  "navStore": "레포",
+  "navStore": "Explore",
   "@navStore": {
     "description": "Bottom navigation - Extension repo tab"
   },

@@ -383,7 +383,7 @@
   "@navSettings": {
     "description": "Bottom navigation - Settings tab"
   },
-  "navStore": "المستودع",
+  "navStore": "Explore",
   "@navStore": {
     "description": "Bottom navigation - Extension repo tab"
   },
