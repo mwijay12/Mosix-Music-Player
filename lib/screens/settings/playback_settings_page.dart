@@ -1109,13 +1109,16 @@ class _PlaybackSettingsPageState extends ConsumerState<PlaybackSettingsPage>
   Widget _autoMixRow() => SettingsSwitchItem(
     icon: Icons.compare_arrows,
     title: 'AutoMix',
-    subtitle:
-        _notes(context.l10n.autoMixHint, context.l10n.autoMixDescription, [
-          if (_unchanged)
-            context.l10n.playbackOffWhileBitPerfect
-          else if (isDesktopPlatform && settings.exclusiveOutput)
-            context.l10n.playbackOffWhileExclusiveOutput,
-        ]),
+    subtitle: _notes(
+      context.l10n.autoMixHint,
+      context.l10n.autoMixDescription,
+      [
+        if (_unchanged)
+          context.l10n.playbackOffWhileBitPerfect
+        else if (isDesktopPlatform && settings.exclusiveOutput)
+          context.l10n.playbackOffWhileExclusiveOutput,
+      ],
+    ),
     value: autoMixActive,
     enabled: !_unchanged && !(isDesktopPlatform && settings.exclusiveOutput),
     onChanged: (value) => ref.read(settingsProvider.notifier).setAutoMix(value),
@@ -1821,9 +1824,9 @@ class _PlaybackSettingsPageState extends ConsumerState<PlaybackSettingsPage>
     showDivider: false,
   );
 
-  void _openListeningStats() => Navigator.of(
-    context,
-  ).push(slidePageRoute<void>(page: const ListeningStatisticsScreen()));
+  void _openListeningStats() =>
+      Navigator.of(context)
+          .push(slidePageRoute<void>(page: const ListeningStatisticsScreen()));
 
   Widget _listeningStatsRow() => SettingsItem(
     icon: Icons.insights_outlined,

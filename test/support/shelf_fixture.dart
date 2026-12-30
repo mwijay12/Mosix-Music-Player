@@ -336,9 +336,8 @@ Future<(ShelfRepo, ShelfInstalled)> pumpShelf(
         localizationsDelegates: appLocalizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(
-            context,
-          ).copyWith(padding: padding, viewPadding: padding),
+          data: MediaQuery.of(context)
+              .copyWith(padding: padding, viewPadding: padding),
           child: child!,
         ),
         home: page,

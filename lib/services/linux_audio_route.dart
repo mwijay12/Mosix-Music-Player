@@ -11,18 +11,18 @@ String? linuxPlaybackSink(
 ) {
   final active = {
     for (final input in inputs)
-      if (input case {
-        'sink': final int sink,
-        'properties': {'application.process.id': final String id},
-      } when id == processId.toString() && input['corked'] != true)
+      if (input
+          case {
+            'sink': final int sink,
+            'properties': {'application.process.id': final String id},
+          }
+          when id == processId.toString() && input['corked'] != true)
         sink,
   };
   if (active.length != 1) return null;
   for (final entry in sinks) {
-    if (entry case {
-      'index': final int index,
-      'description': final String name,
-    } when index == active.single && name.trim().isNotEmpty) {
+    if (entry case {'index': final int index, 'description': final String name}
+        when index == active.single && name.trim().isNotEmpty) {
       return name;
     }
   }

@@ -657,9 +657,9 @@ const double placeTileMaxTextScale = 1.35;
 double placeLabelRoom(BuildContext context) {
   final phone = materialPhoneLayout(context);
   final scale =
-      MediaQuery.textScalerOf(
-        context,
-      ).clamp(maxScaleFactor: placeTileMaxTextScale).scale(20) /
+      MediaQuery.textScalerOf(context)
+          .clamp(maxScaleFactor: placeTileMaxTextScale)
+          .scale(20) /
       20;
   return phone ? 18 + 42 * scale : 24 + 54 * scale;
 }

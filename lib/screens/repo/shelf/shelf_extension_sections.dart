@@ -325,11 +325,8 @@ class _About extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(4, 0, 4, 14),
       child: ExtensionDescription(
         text: text,
-        style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-          fontSize: 17,
-          height: 1.45,
-          letterSpacing: 0,
-        ),
+        style: Theme.of(context).textTheme.bodyLarge
+            ?.copyWith(fontSize: 17, height: 1.45, letterSpacing: 0),
       ),
     );
   }

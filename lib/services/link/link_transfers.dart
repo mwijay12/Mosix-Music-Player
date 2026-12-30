@@ -22,8 +22,9 @@ enum LinkRetryRefusal {
 
 /// Starts the songs at [indexes] of a stopped transfer again, as a new
 /// transfer of the same direction; completes with null once it started.
-typedef LinkTransferRetry =
-    Future<LinkRetryRefusal?> Function(List<int> indexes);
+typedef LinkTransferRetry = Future<LinkRetryRefusal?> Function(
+  List<int> indexes,
+);
 
 bool isLinkNoSpaceError(Object error) {
   if (error is! FileSystemException) return false;

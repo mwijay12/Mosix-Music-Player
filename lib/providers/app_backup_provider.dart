@@ -75,9 +75,8 @@ Future<bool> restoreListeningBackup(
     restored = true;
   }
   if (bundle.audiobooks.isNotEmpty) {
-    await read(
-      audiobooksProvider.notifier,
-    ).restoreFromBackup(bundle.audiobooks);
+    await read(audiobooksProvider.notifier)
+        .restoreFromBackup(bundle.audiobooks);
     restored = true;
   }
   return restored;
@@ -193,9 +192,9 @@ Future<void> restoreChoicesBackup(
         read(equalizerProvider.notifier).restoreOutputsFromBackup(saved),
     EqualizerController.headphonesStorageKey: (saved) =>
         read(equalizerProvider.notifier).restoreHeadphonesFromBackup(saved),
-    kSongLyricsOffsetsKey: (saved) => read(
-      songLyricsOffsetsProvider.notifier,
-    ).applySynced(decodeSongLyricsOffsets(saved)),
+    kSongLyricsOffsetsKey: (saved) =>
+        read(songLyricsOffsetsProvider.notifier)
+            .applySynced(decodeSongLyricsOffsets(saved)),
     kLyricsOutputOffsetsKey: (saved) =>
         read(lyricsOutputOffsetsProvider.notifier).restoreFromBackup(saved),
     SongTempoStore.backupKey: SongTempoStore.instance.restoreFromBackup,
@@ -262,9 +261,8 @@ Future<File> writeAppBackup(
     covers = await notifier.exportPlaylistCoverFiles();
   }
   final extensions = selection.extensions
-      ? await read(
-          extensionProvider.notifier,
-        ).exportBackup(includeSecrets: selection.secrets)
+      ? await read(extensionProvider.notifier)
+            .exportBackup(includeSecrets: selection.secrets)
       : <String, dynamic>{};
   final listening = selection.listening
       ? await exportListeningBackup(read)

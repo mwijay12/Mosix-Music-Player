@@ -254,9 +254,8 @@ void main() {
             localizationsDelegates: AppLocalizations.localizationsDelegates,
             supportedLocales: AppLocalizations.supportedLocales,
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(disableAnimations: reduceMotion),
+              data: MediaQuery.of(context)
+                  .copyWith(disableAnimations: reduceMotion),
               child: child!,
             ),
             // Mosix opens Songs as a section page from its Library root.
@@ -1131,9 +1130,9 @@ void main() {
     await tester.tap(toolButton(l10n.appearanceHistoryViewGrid));
     await frames();
     expect(
-      ProviderScope.containerOf(
-        tester.element(find.byType(QueueTab)),
-      ).read(settingsProvider).historyViewMode,
+      ProviderScope.containerOf(tester.element(find.byType(QueueTab)))
+          .read(settingsProvider)
+          .historyViewMode,
       'grid',
     );
     // The tab's navigator may give focus back to the page on rebuild.
@@ -1713,9 +1712,9 @@ void main() {
           settings: albumsPage,
           size: size,
         );
-        ProviderScope.containerOf(
-          tester.element(find.byType(QueueTab)),
-        ).read(settingsProvider.notifier).setHistorySortMode('year-desc');
+        ProviderScope.containerOf(tester.element(find.byType(QueueTab)))
+            .read(settingsProvider.notifier)
+            .setHistorySortMode('year-desc');
         for (var i = 0; i < 20; i++) {
           await tester.pump(const Duration(milliseconds: 50));
         }
@@ -1897,9 +1896,8 @@ void main() {
       });
       if (section == 'artists') {
         expect(artistOffsets, [0]);
-        final scroll = Scrollable.of(
-          tester.element(find.text('Entry 4')),
-        ).position;
+        final scroll = Scrollable.of(tester.element(find.text('Entry 4')))
+            .position;
         scroll.jumpTo(scroll.maxScrollExtent);
         await tester.pumpAndSettle();
         expect(artistOffsets, [0, 80]);

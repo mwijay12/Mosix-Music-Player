@@ -33,8 +33,10 @@ import 'package:mosix/widgets/spoken/spoken_parts.dart';
 
 /// Plays file [partIndex] of the book at [position], or from where its
 /// listening stopped.
-typedef PlayBookPart =
-    Future<void> Function({int? partIndex, Duration? position});
+typedef PlayBookPart = Future<void> Function({
+  int? partIndex,
+  Duration? position,
+});
 
 /// One audiobook in the Material style: the time it still takes beside its
 /// cover, the whole book on one line, then its chapters or its bookmarks.

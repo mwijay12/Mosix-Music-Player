@@ -1,4 +1,5 @@
 import 'dart:io';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:mosix/widgets/app_snack_bar.dart';
 import 'package:mosix/widgets/app_switch.dart';
@@ -277,9 +278,8 @@ class _ExtensionsPageState extends ConsumerState<ExtensionsPage> {
                     child: Text(
                       context.l10n.extensionsInfoTip,
                       textAlign: TextAlign.center,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colorScheme.onSurfaceVariant),
                     ),
                   ),
                 )

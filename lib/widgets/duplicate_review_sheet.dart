@@ -367,9 +367,8 @@ class _DuplicateReviewSheetState extends ConsumerState<DuplicateReviewSheet> {
               children: [
                 Text(
                   context.friendlyError(snapshot.error!),
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: colorScheme.onSurface,
-                  ),
+                  style: Theme.of(context).textTheme.bodyMedium
+                      ?.copyWith(color: colorScheme.onSurface),
                 ),
                 const SizedBox(height: 16),
                 ExpressiveButton(
@@ -391,9 +390,8 @@ class _DuplicateReviewSheetState extends ConsumerState<DuplicateReviewSheet> {
                 ?_buildNotice(context, colorScheme),
                 Text(
                   context.l10n.duplicatesEmpty,
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: colorScheme.onSurfaceVariant,
-                  ),
+                  style: Theme.of(context).textTheme.bodyMedium
+                      ?.copyWith(color: colorScheme.onSurfaceVariant),
                 ),
               ],
             ),
@@ -710,9 +708,8 @@ class _DuplicateReviewSheetState extends ConsumerState<DuplicateReviewSheet> {
                       first.trackName,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
+                      style: Theme.of(context).textTheme.titleSmall
+                          ?.copyWith(fontWeight: FontWeight.w600),
                     ),
                     const SizedBox(height: 2),
                     Text(
@@ -722,9 +719,8 @@ class _DuplicateReviewSheetState extends ConsumerState<DuplicateReviewSheet> {
                       ].join(' • '),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colorScheme.onSurfaceVariant),
                     ),
                   ],
                 ),

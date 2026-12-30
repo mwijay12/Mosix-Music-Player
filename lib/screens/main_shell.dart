@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:io';
+
 import 'package:mosix/controllers/clickable_metadata.dart' show pushPage;
 import 'package:mosix/controllers/open_audio_controller.dart';
 import 'package:mosix/services/audio_file_open_service.dart';
@@ -1894,9 +1895,9 @@ class _MainShellState extends ConsumerState<MainShell>
                           // Beside a page tinted by its cover the rail takes
                           // that page's tone.
                           final rail = PageGroundBuilder(
-                            surface: Theme.of(
-                              context,
-                            ).colorScheme.surfaceContainer,
+                            surface: Theme.of(context)
+                                .colorScheme
+                                .surfaceContainer,
                             container: true,
                             builder: (_, color, _) => ExpressiveNavigationRail(
                               selectedIndex: index.clamp(0, maxIndex),

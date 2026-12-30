@@ -438,8 +438,8 @@ class EqualizerController extends Notifier<EqualizerState> {
     );
   }
 
-  String exportPreset(String name) =>
-      const JsonEncoder.withIndent('  ').convert({
+  String exportPreset(String name) => const JsonEncoder.withIndent('  ')
+      .convert({
         'format': 'mosix-equalizer',
         'version': 1,
         ...EqualizerPreset(name, state.settings).toJson(),

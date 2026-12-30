@@ -243,9 +243,8 @@ class MediaSectionHeading extends StatelessWidget {
     final tokens = context.tokens;
     final style = theme.textTheme.titleLarge?.copyWith(color: colors.onSurface);
     // How far the 48dp press area reaches past the line of text.
-    final line = MediaQuery.textScalerOf(
-      context,
-    ).scale((style?.fontSize ?? 20) * (style?.height ?? 1.3));
+    final line = MediaQuery.textScalerOf(context)
+        .scale((style?.fontSize ?? 20) * (style?.height ?? 1.3));
     final slack = math.max(0.0, (tokens.minTouchTarget - line) / 2);
     final edge = tokens.gapLg + radioPageInset(context);
     final pad = _phoneHeadingTextInset - tokens.gapLg;
@@ -751,9 +750,8 @@ class RadioStationSkeleton extends StatelessWidget {
                 end: 20,
               ),
               child: Divider(
-                color: Theme.of(
-                  context,
-                ).colorScheme.onSurface.withValues(alpha: 0.16),
+                color: Theme.of(context).colorScheme.onSurface
+                    .withValues(alpha: 0.16),
               ),
             ),
           ],

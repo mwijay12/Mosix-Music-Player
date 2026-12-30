@@ -1462,9 +1462,8 @@ class _InspectorScrim extends StatelessWidget {
                 : motion.duration,
             curve: motion.curve,
             child: ColoredBox(
-              color: Theme.of(
-                context,
-              ).colorScheme.scrim.withValues(alpha: 0.12),
+              color: Theme.of(context).colorScheme.scrim
+                  .withValues(alpha: 0.12),
             ),
           ),
         ),
@@ -1693,9 +1692,8 @@ class DesktopSidebar extends ConsumerWidget {
             color: color,
             border: BorderDirectional(
               end: BorderSide(
-                color: Theme.of(
-                  context,
-                ).colorScheme.onSurface.withValues(alpha: 0.1),
+                color: Theme.of(context).colorScheme.onSurface
+                    .withValues(alpha: 0.1),
                 width: 0.5,
               ),
             ),

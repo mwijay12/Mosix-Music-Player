@@ -204,9 +204,9 @@ void main() {
             false,
           ),
         );
-        final error = Theme.of(
-          tester.element(find.byType(CacheManagementPage)),
-        ).colorScheme.error;
+        final error = Theme.of(tester.element(find.byType(CacheManagementPage)))
+            .colorScheme
+            .error;
         expect((clearAll.titleColor, clearAll.iconColor), (error, error));
       }
       expect(

@@ -277,9 +277,8 @@ Widget _restoreContents(
     Builder(
       builder: (dialogContext) => Text(
         l10n.backupContentsTitle,
-        style: Theme.of(
-          dialogContext,
-        ).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700),
+        style: Theme.of(dialogContext).textTheme.titleSmall
+            ?.copyWith(fontWeight: FontWeight.w700),
       ),
     ),
     const SizedBox(height: 6),

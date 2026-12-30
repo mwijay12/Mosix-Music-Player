@@ -336,9 +336,8 @@ class _AddRepositoryDialogState extends ConsumerState<_AddRepositoryDialog> {
               const SizedBox(height: 8),
               Text(
                 _error!,
-                style: Theme.of(
-                  context,
-                ).textTheme.bodySmall?.copyWith(color: colorScheme.error),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: colorScheme.error),
               ),
             ],
           ] else

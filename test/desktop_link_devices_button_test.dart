@@ -283,9 +283,8 @@ void main() {
       await pumpButton(tester, mosix: mosix);
       await connectPhone(tester);
       final size = tester.getSize(button());
-      final store = ProviderScope.containerOf(
-        tester.element(button()),
-      ).read(linkTransfersProvider.notifier);
+      final store = ProviderScope.containerOf(tester.element(button()))
+          .read(linkTransfersProvider.notifier);
       store.add(
         LinkTransfer(
           direction: LinkTransferDirection.incoming,

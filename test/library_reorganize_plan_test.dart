@@ -268,9 +268,8 @@ void main() {
           folderOrganization: organized ? 'artist_album' : 'none',
           filenameFormat: '{track:02} {title}',
         );
-        final downloads = containerWith(
-          settings,
-        ).read(linkTransferDownloadsProvider);
+        final downloads = containerWith(settings)
+            .read(linkTransferDownloadsProvider);
         final saved = await downloads.store(item);
         final dir = organized
             ? p.join(root.path, 'Artist', 'Album')
@@ -501,14 +500,13 @@ void main() {
         plan,
         reorganizer: LibraryReorganizer(
           onSourceRelocated: (_, _) async {},
-          updateHistoryPath:
-              (
-                id,
-                newFilePath, {
-                newSafFileName,
-                newSafRelativeDir,
-                required expectedFilePath,
-              }) async => true,
+          updateHistoryPath: (
+            id,
+            newFilePath, {
+            newSafFileName,
+            newSafRelativeDir,
+            required expectedFilePath,
+          }) async => true,
           relinkLibraryPath: (oldPath, newPath) async {
             relinked[oldPath] = newPath;
             return true;
@@ -517,9 +515,8 @@ void main() {
       );
       expect(result.moved, 2);
       expect(
-        await File(
-          p.join(root.path, 'Band', 'LP', 'Band - Other Song.mp3'),
-        ).exists(),
+        await File(p.join(root.path, 'Band', 'LP', 'Band - Other Song.mp3'))
+            .exists(),
         isTrue,
       );
       expect(await untagged.exists(), isTrue);

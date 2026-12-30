@@ -217,9 +217,8 @@ extension _HomeTabRecentUI on _HomeTabState {
                       context.l10n.homeRecent,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        color: colorScheme.onSurface,
-                      ),
+                      style: Theme.of(context).textTheme.titleLarge
+                          ?.copyWith(color: colorScheme.onSurface),
                     ),
                   ),
                 )
@@ -228,9 +227,8 @@ extension _HomeTabRecentUI on _HomeTabState {
                   header: true,
                   child: Text(
                     context.l10n.homeRecent,
-                    style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                    style: Theme.of(context).textTheme.titleSmall
+                        ?.copyWith(color: colorScheme.onSurfaceVariant),
                   ),
                 ),
               if (uniqueItems.isNotEmpty)
@@ -288,9 +286,8 @@ extension _HomeTabRecentUI on _HomeTabState {
                     Text(
                       context.l10n.recentEmpty,
                       textAlign: TextAlign.center,
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+                      style: Theme.of(context).textTheme.bodyMedium
+                          ?.copyWith(color: colorScheme.onSurfaceVariant),
                     ),
                     if (hasHiddenDownloads) ...[
                       const SizedBox(height: 16),

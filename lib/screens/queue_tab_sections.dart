@@ -143,9 +143,8 @@ extension _QueueTabSections on _QueueTabState {
     if (date.length >= 7 && date[4] == '-') {
       final month = int.tryParse(date.substring(5, 7));
       if (month != null && month >= 1 && month <= 12) {
-        return _monthYearFormat(
-          context,
-        ).format(DateTime(int.parse(year), month));
+        return _monthYearFormat(context)
+            .format(DateTime(int.parse(year), month));
       }
     }
     return year;
@@ -710,9 +709,8 @@ extension _QueueTabSections on _QueueTabState {
           child: Text(
             message,
             textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-              color: colorScheme.onSurfaceVariant,
-            ),
+            style: Theme.of(context).textTheme.bodyLarge
+                ?.copyWith(color: colorScheme.onSurfaceVariant),
           ),
         ),
       );
@@ -1101,15 +1099,13 @@ class _BrowseRow extends StatelessWidget {
                         entry.name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                          fontWeight: FontWeight.w600,
-                        ),
+                        style: Theme.of(context).textTheme.bodyLarge
+                            ?.copyWith(fontWeight: FontWeight.w600),
                       ),
                       Text(
                         context.l10n.tracksCount(entry.trackCount),
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: colors.onSurfaceVariant,
-                        ),
+                        style: Theme.of(context).textTheme.bodySmall
+                            ?.copyWith(color: colors.onSurfaceVariant),
                       ),
                     ],
                   ),

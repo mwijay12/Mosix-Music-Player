@@ -75,33 +75,33 @@ Future<HttpServer> _desktop({
       );
     } else if (request.uri.path == '/mosix/v1/pair/start' &&
         request.method == 'POST') {
-      final body =
-          jsonDecode(await utf8.decoder.bind(request).join())
-              as Map<String, dynamic>;
+      final body = jsonDecode(
+        await utf8.decoder.bind(request).join(),
+      ) as Map<String, dynamic>;
       await (onPairStart ?? _answerStart)(request, body);
     } else if (request.uri.path == '/mosix/v1/pair/finish' &&
         request.method == 'POST') {
-      final body =
-          jsonDecode(await utf8.decoder.bind(request).join())
-              as Map<String, dynamic>;
+      final body = jsonDecode(
+        await utf8.decoder.bind(request).join(),
+      ) as Map<String, dynamic>;
       await onPairFinish?.call(request, body);
     } else if (request.uri.path == '/mosix/v1/pair/request' &&
         request.method == 'POST') {
-      final body =
-          jsonDecode(await utf8.decoder.bind(request).join())
-              as Map<String, dynamic>;
+      final body = jsonDecode(
+        await utf8.decoder.bind(request).join(),
+      ) as Map<String, dynamic>;
       await (onPairRequest ?? _answerRequest)(request, body);
     } else if (request.uri.path == '/mosix/v1/pair/reveal' &&
         request.method == 'POST') {
-      final body =
-          jsonDecode(await utf8.decoder.bind(request).join())
-              as Map<String, dynamic>;
+      final body = jsonDecode(
+        await utf8.decoder.bind(request).join(),
+      ) as Map<String, dynamic>;
       await onPairReveal?.call(request, body);
     } else if (request.uri.path == '/mosix/v1/pair/wait' &&
         request.method == 'POST') {
-      final body =
-          jsonDecode(await utf8.decoder.bind(request).join())
-              as Map<String, dynamic>;
+      final body = jsonDecode(
+        await utf8.decoder.bind(request).join(),
+      ) as Map<String, dynamic>;
       await onPairWait?.call(request, body);
     } else {
       response.statusCode = 404;
@@ -535,9 +535,8 @@ void main() {
         ),
       );
       await expectLater(
-        LinkPairingClient(
-          exchange: FakeLinkPairingExchange(),
-        ).pair(target, secret: '123456', device: _device),
+        LinkPairingClient(exchange: FakeLinkPairingExchange())
+            .pair(target, secret: '123456', device: _device),
         throwsA(
           isA<LinkPairingException>().having(
             (e) => e.error,
@@ -626,14 +625,13 @@ void main() {
       );
       addTearDown(() => server.close(force: true));
       final paired =
-          await LinkPairingClient(
-            exchange: FakeLinkPairingExchange(),
-          ).pairWithoutPin(
-            target(server),
-            device: _device,
-            cancellation: LinkPairingCancellation(),
-            onCode: codes.add,
-          );
+          await LinkPairingClient(exchange: FakeLinkPairingExchange())
+              .pairWithoutPin(
+                target(server),
+                device: _device,
+                cancellation: LinkPairingCancellation(),
+                onCode: codes.add,
+              );
 
       expect(sent, {
         'requestId': 'request-1',
@@ -692,14 +690,13 @@ void main() {
       addTearDown(() => server.close(force: true));
 
       final paired =
-          await LinkPairingClient(
-            exchange: FakeLinkPairingExchange(),
-          ).pairWithoutPin(
-            target(server),
-            device: _device,
-            cancellation: LinkPairingCancellation(),
-            onCode: codes.add,
-          );
+          await LinkPairingClient(exchange: FakeLinkPairingExchange())
+              .pairWithoutPin(
+                target(server),
+                device: _device,
+                cancellation: LinkPairingCancellation(),
+                onCode: codes.add,
+              );
 
       expect(paths, [
         '/mosix/v1/pair/request',
@@ -838,13 +835,12 @@ void main() {
           );
           addTearDown(() => server.close(force: true));
           await expectLater(
-            LinkPairingClient(
-              exchange: FakeLinkPairingExchange(),
-            ).pairWithoutPin(
-              target(server),
-              device: _device,
-              cancellation: LinkPairingCancellation(),
-            ),
+            LinkPairingClient(exchange: FakeLinkPairingExchange())
+                .pairWithoutPin(
+                  target(server),
+                  device: _device,
+                  cancellation: LinkPairingCancellation(),
+                ),
             throwsA(
               isA<LinkPairingException>().having(
                 (exception) => exception.error,

@@ -329,9 +329,8 @@ void main() {
           'paired computer\'s page whole', (tester) async {
         debugDesktopPlatformOverride = false;
         addTearDown(tester.view.reset);
-        final title = lookupAppLocalizations(
-          const Locale('en'),
-        ).linkComputerPermissionsTitle('MacBook Pro');
+        final title = lookupAppLocalizations(const Locale('en'))
+            .linkComputerPermissionsTitle('MacBook Pro');
         await _pump(
           tester,
           AppSliverHeader.page(title: title),

@@ -24,8 +24,7 @@ void main() {
       expect(
         isStorageWriteFailure(
           errorType: 'permission',
-          errorMessage:
-              'file access denied: absolute paths are not allowed. Use relative paths within extension sandbox',
+          errorMessage: 'file access denied: absolute paths are not allowed. Use relative paths within extension sandbox',
         ),
         isFalse,
       );

@@ -152,9 +152,9 @@ void main() {
     final container = await _open(tester);
     addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
     final label = _l10n.appearanceSoftLightBackground;
-    ColorScheme scheme() => Theme.of(
-      tester.element(find.byType(AppearanceSettingsPage)),
-    ).colorScheme;
+    ColorScheme scheme() =>
+        Theme.of(tester.element(find.byType(AppearanceSettingsPage)))
+            .colorScheme;
     final normal = scheme();
     expect(container.read(themeProvider).softLightBackground, isFalse);
     await _tap(tester, find.text(label));

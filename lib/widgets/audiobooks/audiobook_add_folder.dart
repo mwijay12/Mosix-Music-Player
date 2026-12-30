@@ -31,8 +31,9 @@ typedef AudiobookPickedFolder = ({
 });
 
 /// Opens the system folder picker of this platform; null when cancelled.
-typedef AudiobookDevicePicker =
-    Future<AudiobookPickedFolder?> Function(BuildContext context);
+typedef AudiobookDevicePicker = Future<AudiobookPickedFolder?> Function(
+  BuildContext context,
+);
 
 final audiobookDevicePickerProvider = Provider<AudiobookDevicePicker>(
   (ref) => pickAudiobookDeviceFolder,

@@ -44,9 +44,9 @@ class _RewindShareCardState extends State<RewindShareCard> {
   late final _look = RewindLook.of(widget.period);
   late final _number = RewindNumber(
     RewindLook.digitsOf(widget.period, widget.rewind.range.lastDay),
-    {
-      for (final total in widget.rewind.summary.tracks) ?total.track.artwork,
-    }.take(16).toList(),
+    {for (final total in widget.rewind.summary.tracks) ?total.track.artwork}
+        .take(16)
+        .toList(),
   );
 
   /// Everything starts on this line, in the panels and outside them.
@@ -505,9 +505,8 @@ class _RewindShareSheetState extends State<RewindShareSheet> {
                 child: Text(
                   notice,
                   textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Theme.of(context).colorScheme.error,
-                  ),
+                  style: Theme.of(context).textTheme.bodyMedium
+                      ?.copyWith(color: Theme.of(context).colorScheme.error),
                 ),
               ),
               const SizedBox(height: 8),

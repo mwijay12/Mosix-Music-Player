@@ -134,9 +134,8 @@ final homePinTargetExistsProvider = Provider<Future<bool> Function(HomePin)>(
               collections.playlists.any((playlist) => playlist.id == pin.id);
         case HomePinKind.album:
           if (pin.source == 'mixed') {
-            return (await ref.read(
-              libraryAlbumSongsProvider(pin.id).future,
-            )).isNotEmpty;
+            return (await ref.read(libraryAlbumSongsProvider(pin.id).future))
+                .isNotEmpty;
           }
           final rows = pin.source == 'local'
               ? await LibraryDatabase.instance.getQueueLocalAlbumTracksByKey(

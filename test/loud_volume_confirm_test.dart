@@ -353,9 +353,8 @@ void main() {
       ),
     );
     final l10n = AppLocalizations.of(tester.element(find.byType(Scaffold)));
-    final entry = SettingsSearchCatalog(
-      l10n,
-    ).playback.singleWhere((entry) => entry.title == l10n.confirmLoudVolume);
+    final entry = SettingsSearchCatalog(l10n).playback
+        .singleWhere((entry) => entry.title == l10n.confirmLoudVolume);
     expect(entry.title, 'Konfirmasi volume keras');
     expect(entry.matches(SettingsSearchQuery('limiter')), isTrue);
     expect(entry.matches(SettingsSearchQuery('volume keras')), isTrue);

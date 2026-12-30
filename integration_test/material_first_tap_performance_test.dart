@@ -60,9 +60,8 @@ Future<File> _artwork(Directory directory) async {
   image.dispose();
   picture.dispose();
   shader.dispose();
-  return File(
-    '${directory.path}/cover.png',
-  ).writeAsBytes(bytes!.buffer.asUint8List());
+  return File('${directory.path}/cover.png')
+      .writeAsBytes(bytes!.buffer.asUint8List());
 }
 
 class _Push extends NavigatorObserver {

@@ -131,9 +131,8 @@ void main() {
     expect(writtenCover, embeddedCover);
     expect(await subject.canUndo(songPath), isFalse);
     expect(
-      Directory(
-        p.join(root.path, 'support', 'reenrich_undo', 'covers'),
-      ).listSync(),
+      Directory(p.join(root.path, 'support', 'reenrich_undo', 'covers'))
+          .listSync(),
       isEmpty,
       reason: 'a restored state leaves no cover behind',
     );
@@ -273,8 +272,10 @@ void main() {
           fileTags = {...fileTags, 'album': 'Greatest Hits'};
           return {'method': 'native', 'lyrics_status': 'not_requested'};
         },
-        writeSidecar:
-            ({required audioFilePath, required reEnrichResult}) async {},
+        writeSidecar: ({
+          required audioFilePath,
+          required reEnrichResult,
+        }) async {},
       );
       final written = await runner.apply(
         [

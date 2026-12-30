@@ -310,9 +310,9 @@ class _NewPlaylistSheetState extends ConsumerState<NewPlaylistSheet> {
       });
     }
     if (!mounted) return;
-    void leave() => Navigator.of(
-      context,
-    ).pop<NewPlaylistAnswer>((rules: false, message: message));
+    void leave() =>
+        Navigator.of(context)
+            .pop<NewPlaylistAnswer>((rules: false, message: message));
     if (still) return leave();
     // The pocket closes on its songs, then goes.
     unawaited(HapticFeedback.mediumImpact());
@@ -383,9 +383,9 @@ class _NewPlaylistSheetState extends ConsumerState<NewPlaylistSheet> {
             key: const ValueKey('new-playlist-rules'),
             icon: Icons.auto_awesome_outlined,
             text: l10n.playlistSourceRules,
-            onTap: () => Navigator.of(
-              context,
-            ).pop<NewPlaylistAnswer>((rules: true, message: null)),
+            onTap: () =>
+                Navigator.of(context)
+                    .pop<NewPlaylistAnswer>((rules: true, message: null)),
           ),
         tile(_Source.folder, Icons.folder_outlined, l10n.playlistSourceFolder),
         tile(_Source.file, Icons.file_open_outlined, l10n.playlistSourceFile),

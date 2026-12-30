@@ -4570,10 +4570,8 @@ class MusicPlayerHandler extends BaseAudioHandler
   @override
   Future<void> skipToNext() async {
     if (_pendingQueue != null && !await _ensureQueue()) return;
-    if (_chapterNavigation case (
-      :final chapters,
-      :final index,
-    ) when index + 1 < chapters.length) {
+    if (_chapterNavigation case (:final chapters, :final index)
+        when index + 1 < chapters.length) {
       await seek(chapters[index + 1].start);
       return;
     }

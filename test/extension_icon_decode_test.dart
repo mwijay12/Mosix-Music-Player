@@ -250,9 +250,8 @@ void main() {
                 localizationsDelegates: AppLocalizations.localizationsDelegates,
                 supportedLocales: AppLocalizations.supportedLocales,
                 builder: (context, child) => MediaQuery(
-                  data: MediaQuery.of(
-                    context,
-                  ).copyWith(devicePixelRatio: density),
+                  data: MediaQuery.of(context)
+                      .copyWith(devicePixelRatio: density),
                   child: child!,
                 ),
                 home: ExtensionDetailsScreen(
@@ -335,9 +334,8 @@ void main() {
                       AppLocalizations.localizationsDelegates,
                   supportedLocales: AppLocalizations.supportedLocales,
                   builder: (context, child) => MediaQuery(
-                    data: MediaQuery.of(
-                      context,
-                    ).copyWith(devicePixelRatio: density),
+                    data: MediaQuery.of(context)
+                        .copyWith(devicePixelRatio: density),
                     child: child!,
                   ),
                   home: home

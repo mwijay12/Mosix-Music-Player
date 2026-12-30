@@ -741,9 +741,8 @@ void main() {
       expect(transport.dense, isTrue);
       // Downloads are app chrome hosted in the bar.
       expect(
-        Theme.of(
-          tester.element(find.byType(DesktopDownloadsButton)),
-        ).colorScheme,
+        Theme.of(tester.element(find.byType(DesktopDownloadsButton)))
+            .colorScheme,
         AppTheme.light().colorScheme,
       );
     });
@@ -765,9 +764,9 @@ void main() {
       items.add(track);
       await tester.pumpAndSettle();
       // The transport stays put while the title crossfades.
-      ColorScheme scheme() => Theme.of(
-        tester.element(find.byType(ExpressivePlaybackTransport)),
-      ).colorScheme;
+      ColorScheme scheme() =>
+          Theme.of(tester.element(find.byType(ExpressivePlaybackTransport)))
+              .colorScheme;
       expect(scheme(), cover);
       expect(barFill(tester), cover.surfaceContainerHigh);
 
@@ -930,9 +929,9 @@ void main() {
       palette.cached[_coverA] = cover;
       await tester.pumpWidget(app(const NowPlayingScreen(), mosix: false));
       // The card, whose page shows the scheme's surface.
-      ProviderScope.containerOf(
-        tester.element(find.byType(NowPlayingScreen)),
-      ).read(settingsProvider.notifier).setPlayerCoverStyle('default');
+      ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+          .read(settingsProvider.notifier)
+          .setPlayerCoverStyle('default');
       await tester.pump();
       await tester.pump(const Duration(seconds: 1));
 

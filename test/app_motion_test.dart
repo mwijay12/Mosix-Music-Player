@@ -28,9 +28,9 @@ void main() {
   });
 
   test('spatial springs overshoot while effects springs do not', () {
-    double peak(SpringCurve curve) => [
-      for (var t = 0.0; t <= 1; t += 0.01) curve.transform(t),
-    ].reduce((a, b) => a > b ? a : b);
+    double peak(SpringCurve curve) =>
+        [for (var t = 0.0; t <= 1; t += 0.01) curve.transform(t)]
+            .reduce((a, b) => a > b ? a : b);
 
     expect(peak(SpringCurve.expressiveDefault), greaterThan(1));
     expect(peak(SpringCurve.expressiveSlow), greaterThan(1));
@@ -59,9 +59,9 @@ void main() {
   });
 
   test('Mosix springs settle without overshoot, except the snappy one', () {
-    double peak(AppMotionSpec spec) => [
-      for (var t = 0.0; t <= 1; t += 0.005) spec.curve.transform(t),
-    ].reduce((a, b) => a > b ? a : b);
+    double peak(AppMotionSpec spec) =>
+        [for (var t = 0.0; t <= 1; t += 0.005) spec.curve.transform(t)]
+            .reduce((a, b) => a > b ? a : b);
 
     for (final spec in [
       MosixMotion.fast,
@@ -159,9 +159,9 @@ void main() {
     ) async {
       const child = SizedBox.shrink();
       await tester.pumpWidget(child);
-      int micros() => SteadyStartTicks.frameFor(
-        tester.element(find.byWidget(child)),
-      ).inMicroseconds;
+      int micros() =>
+          SteadyStartTicks.frameFor(tester.element(find.byWidget(child)))
+              .inMicroseconds;
       addTearDown(tester.view.display.resetRefreshRate);
       tester.view.display.refreshRate = 120;
       expect(micros(), 8333);

@@ -274,9 +274,8 @@ List<Widget> linkHostInfoRows(
             : l10n.linkDesktopSecurityCodeHint,
         trailing: Text(
           linkGroupedCode(server.shortFingerprint),
-          style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-            fontFeatures: const [FontFeature.tabularFigures()],
-          ),
+          style: Theme.of(context).textTheme.bodyLarge
+              ?.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
         ),
         showDivider: host.catalogSongs != null,
       ),
@@ -409,9 +408,9 @@ String linkHostDeviceStatus(
       ? l10n.linkDesktopDeviceConnected
       : device.lastSeenMs > 0
       ? l10n.linkDesktopDeviceLastSeen(
-          DateFormat.yMMMd(locale).add_jm().format(
-            DateTime.fromMillisecondsSinceEpoch(device.lastSeenMs),
-          ),
+          DateFormat.yMMMd(locale)
+              .add_jm()
+              .format(DateTime.fromMillisecondsSinceEpoch(device.lastSeenMs)),
         )
       : l10n.linkDesktopDeviceNeverSeen;
   return [

@@ -811,15 +811,13 @@ class MediaLibraryBrowser {
       if (!includeLocal()) return null;
       final row = await library.getById(id);
       if (row == null) return null;
-      return _playable([
-        playableFromLocal(LocalLibraryItem.fromJson(row)),
-      ]).firstOrNull;
+      return _playable([playableFromLocal(LocalLibraryItem.fromJson(row))])
+          .firstOrNull;
     }
     final row = await history.getById(id);
     if (row == null) return null;
-    return _playable([
-      playableFromHistory(DownloadHistoryItem.fromJson(row)),
-    ]).firstOrNull;
+    return _playable([playableFromHistory(DownloadHistoryItem.fromJson(row))])
+        .firstOrNull;
   }
 
   /// The queue a browser item plays: the songs of the folder a song was

@@ -146,9 +146,10 @@ Future<void> _edit(WidgetTester tester) async {
   expect(find.byKey(_list), findsOneWidget);
 }
 
-HomeLayout _layout(WidgetTester tester) => ProviderScope.containerOf(
-  tester.element(find.byType(HomeTab)),
-).read(settingsProvider).homeLayout;
+HomeLayout _layout(WidgetTester tester) =>
+    ProviderScope.containerOf(tester.element(find.byType(HomeTab)))
+        .read(settingsProvider)
+        .homeLayout;
 
 /// Where [section] stands in the order the Material Home shows.
 int _at(WidgetTester tester, HomeSection section) =>

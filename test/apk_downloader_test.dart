@@ -113,9 +113,8 @@ void main() {
     final finalPath = p.join(directory.path, 'Mosix-$version.apk');
     final part = File('$finalPath.part');
     await part.writeAsBytes(payload.sublist(0, 12));
-    await File(
-      '$finalPath.part.json',
-    ).writeAsString(jsonEncode({'url': url, 'etag': '"release-1"'}));
+    await File('$finalPath.part.json')
+        .writeAsString(jsonEncode({'url': url, 'etag': '"release-1"'}));
     Future<int> kept(String url) => ApkDownloader.keptBytes(
       url: url,
       version: version,

@@ -127,9 +127,8 @@ class ExtensionRow extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         DefaultTextStyle.merge(
-          style: Theme.of(
-            context,
-          ).textTheme.bodyLarge!.copyWith(fontWeight: FontWeight.w500),
+          style: Theme.of(context).textTheme.bodyLarge!
+              .copyWith(fontWeight: FontWeight.w500),
           child: title,
         ),
         SizedBox(height: tokens.gapXs / 2),
@@ -180,9 +179,8 @@ class ExtensionRow extends StatelessWidget {
                                 : ExtensionAvatar.size + tokens.gapLg) -
                             trailingWidth -
                             tokens.gapMd;
-                        final minWidth = MediaQuery.textScalerOf(
-                          context,
-                        ).scale(minTitleWidth);
+                        final minWidth = MediaQuery.textScalerOf(context)
+                            .scale(minTitleWidth);
                         return content(titleWidth < minWidth);
                       },
                     ),

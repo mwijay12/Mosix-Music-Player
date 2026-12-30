@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:mosix/widgets/opening/app_opening.dart' show openingIconProvider;
+import 'package:mosix/widgets/opening/app_opening.dart'
+    show openingIconProvider;
 
 /// The Audenic brand moment that plays over the app for a heartbeat on a cold
 /// start, continuing straight from the native splash screen.
@@ -83,7 +84,8 @@ class _AudenicBrandIntroState extends ConsumerState<AudenicBrandIntro>
             onTap: _skip,
             child: AnimatedBuilder(
               animation: _controller,
-              builder: (context, _) => _IntroLayer(field: field, t: _controller.value),
+              builder: (context, _) =>
+                  _IntroLayer(field: field, t: _controller.value),
             ),
           ),
         ),
@@ -210,11 +212,7 @@ class _Wordmark extends StatelessWidget {
       blendMode: BlendMode.srcATop,
       shaderCallback: (bounds) {
         return LinearGradient(
-          colors: const [
-            Color(0x8CFFFFFF),
-            Colors.white,
-            Color(0x8CFFFFFF),
-          ],
+          colors: const [Color(0x8CFFFFFF), Colors.white, Color(0x8CFFFFFF)],
           stops: [0.0, center, 1.0],
         ).createShader(bounds);
       },

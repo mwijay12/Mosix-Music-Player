@@ -201,10 +201,8 @@ extension _TrackMetadataLyricsAndSaving on _TrackMetadataScreenState {
                 _lyrics!,
                 fade: 48,
                 thumbVisibility: isDesktopPlatform,
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: colorScheme.onSurface,
-                  height: 1.6,
-                ),
+                style: Theme.of(context).textTheme.bodyMedium
+                    ?.copyWith(color: colorScheme.onSurface, height: 1.6),
               ),
               if (!_lyricsEmbedded && _canEditMetadataFile) ...[
                 const SizedBox(height: 16),
@@ -511,9 +509,9 @@ extension _TrackMetadataLyricsAndSaving on _TrackMetadataScreenState {
     // An Android document's .lrc file is out of the lyrics reader's reach.
     String? lrc;
     try {
-      lrc = await const LyricsSidecarStore(
-        extension: lrcExtension,
-      ).read(sourcePath).timeout(const Duration(seconds: 5));
+      lrc = await const LyricsSidecarStore(extension: lrcExtension)
+          .read(sourcePath)
+          .timeout(const Duration(seconds: 5));
     } catch (e) {
       _log.d('Could not read the .lrc lyrics: $e');
     }

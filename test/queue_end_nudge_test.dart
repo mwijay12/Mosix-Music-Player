@@ -25,9 +25,8 @@ void main() {
           theme: AppTheme.dark(),
           home: Builder(
             builder: (context) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(context)
+                  .copyWith(disableAnimations: reducedMotion),
               child: const Center(
                 child: QueueEndNudge(child: Icon(Icons.skip_next)),
               ),

@@ -317,9 +317,8 @@ class AudioCompareView extends StatelessWidget {
               padding: const EdgeInsets.only(top: 20, bottom: 6),
               child: Text(
                 title,
-                style: desktopInfoValueStyle(
-                  context,
-                ).copyWith(fontWeight: FontWeight.w700),
+                style: desktopInfoValueStyle(context)
+                    .copyWith(fontWeight: FontWeight.w700),
               ),
             ),
           )
@@ -976,9 +975,8 @@ class _CompareNotice extends StatelessWidget {
           if (title != null) ...[
             Text(
               title!,
-              style: desktopInfoValueStyle(
-                context,
-              ).copyWith(fontWeight: FontWeight.w600),
+              style: desktopInfoValueStyle(context)
+                  .copyWith(fontWeight: FontWeight.w600),
             ),
             const SizedBox(height: 4),
           ],

@@ -257,9 +257,8 @@ class _AppAnnouncementDialogState extends State<AppAnnouncementDialog> {
         (index == 0
             ? AnnouncementButtonLook.main
             : AnnouncementButtonLook.text);
-    final led = [
-      for (var i = 0; i < index; i++) _look(buttons, i),
-    ].contains(AnnouncementButtonLook.main);
+    final led = [for (var i = 0; i < index; i++) _look(buttons, i)]
+        .contains(AnnouncementButtonLook.main);
     return led && look == AnnouncementButtonLook.main
         ? AnnouncementButtonLook.soft
         : look;

@@ -13,9 +13,8 @@ import 'package:mosix/utils/audio_format_utils.dart';
 
 void main() {
   group('app state database migrations', () {
-    final source = File(
-      'lib/services/app_state_database.dart',
-    ).readAsStringSync();
+    final source = File('lib/services/app_state_database.dart')
+        .readAsStringSync();
 
     test('current schema retains v4 playback queue and scalar state', () {
       expect(source, contains('const _dbVersion = 6;'));
@@ -27,9 +26,8 @@ void main() {
   });
 
   group('iOS background download lifecycle', () {
-    final appDelegateSource = File(
-      'ios/Runner/AppDelegate.swift',
-    ).readAsStringSync();
+    final appDelegateSource = File('ios/Runner/AppDelegate.swift')
+        .readAsStringSync();
     final queueProviderSource = File(
       'lib/providers/download_queue_provider.dart',
     ).readAsStringSync();
@@ -106,18 +104,18 @@ void main() {
   });
 
   test('the Live Activity has only buttons and names Dart knows', () {
-    final view = File(
-      'ios/PlayerWidget/WorkLiveActivity.swift',
-    ).readAsStringSync();
-    final buttons = RegExp(
-      r'\("(\w+)", "[\w.]+"\)',
-    ).allMatches(view).map((match) => match.group(1)).toSet();
+    final view = File('ios/PlayerWidget/WorkLiveActivity.swift')
+        .readAsStringSync();
+    final buttons = RegExp(r'\("(\w+)", "[\w.]+"\)')
+        .allMatches(view)
+        .map((match) => match.group(1))
+        .toSet();
     expect(buttons, {
       for (final control in DownloadControl.values) control.name,
     });
-    final names = RegExp(
-      r'labels\["(\w+)"\]',
-    ).allMatches(view).map((match) => match.group(1)!);
+    final names = RegExp(r'labels\["(\w+)"\]')
+        .allMatches(view)
+        .map((match) => match.group(1)!);
     expect(
       NotificationService().activityLabels.keys,
       containsAll(buttons.followedBy(names)),
@@ -130,9 +128,9 @@ void main() {
 
   test('iOS asks only for app actions Dart knows', () {
     final source = File('ios/Runner/AppActionsBridge.swift').readAsStringSync();
-    final ids = RegExp(
-      r'\("(\w+)", "[\w.]+"\)',
-    ).allMatches(source).map((match) => match.group(1));
+    final ids = RegExp(r'\("(\w+)", "[\w.]+"\)')
+        .allMatches(source)
+        .map((match) => match.group(1));
     expect(ids, unorderedEquals([for (final a in AppAction.values) a.name]));
     final intents = [
       for (final path in [
@@ -141,9 +139,9 @@ void main() {
       ])
         File(path).readAsStringSync(),
     ].join();
-    final asked = RegExp(
-      r'\.run\("(\w+)"\)|case \w+ = "(\w+)"',
-    ).allMatches(intents).map((match) => match.group(1) ?? match.group(2));
+    final asked = RegExp(r'\.run\("(\w+)"\)|case \w+ = "(\w+)"')
+        .allMatches(intents)
+        .map((match) => match.group(1) ?? match.group(2));
     expect(asked, hasLength(4));
     expect(asked.map(AppAction.parse), everyElement(isNotNull));
   });
@@ -161,9 +159,8 @@ void main() {
       'android/app/src/main/kotlin/com/zuancrisp/mosix/'
       'NativeHistoryStore.kt',
     ).readAsStringSync();
-    final historyDatabaseSource = File(
-      'lib/services/history_schema.dart',
-    ).readAsStringSync();
+    final historyDatabaseSource = File('lib/services/history_schema.dart')
+        .readAsStringSync();
     final workerSnapshotSource = File(
       'android/app/src/main/kotlin/com/zuancrisp/mosix/'
       'DownloadServiceSnapshot.kt',
@@ -196,16 +193,14 @@ void main() {
       'waits on one progress delta stream and preserves concurrent items',
       () {
         expect(
-          RegExp(
-            r'coreBackend\.openDownloadProgress\(',
-          ).allMatches(workerSnapshotSource),
+          RegExp(r'coreBackend\.openDownloadProgress\(')
+              .allMatches(workerSnapshotSource),
           hasLength(1),
         );
         expect(workerSnapshotSource, isNot(contains('Gobackend.')));
         expect(
-          RegExp(
-            r'\.waitDelta\(sinceSeq, 5_000L\)',
-          ).allMatches(workerSnapshotSource),
+          RegExp(r'\.waitDelta\(sinceSeq, 5_000L\)')
+              .allMatches(workerSnapshotSource),
           hasLength(1),
         );
         expect(workerSnapshotSource, contains('"item_deltas"'));
@@ -269,9 +264,10 @@ void main() {
         r'[\s\S]*?return values',
       ).firstMatch(finalizerHistorySource);
       expect(buildHistoryRow, isNotNull);
-      final nativeWrittenColumns = RegExp(
-        r'values\.put\("([a-z0-9_]+)"',
-      ).allMatches(buildHistoryRow!.group(0)!).map((m) => m.group(1)!).toSet();
+      final nativeWrittenColumns = RegExp(r'values\.put\("([a-z0-9_]+)"')
+          .allMatches(buildHistoryRow!.group(0)!)
+          .map((m) => m.group(1)!)
+          .toSet();
       expect(
         dartDefinitions.keys,
         containsAll(nativeWrittenColumns),

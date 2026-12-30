@@ -284,9 +284,8 @@ class _SettingsRevealGroupState extends State<SettingsRevealGroup>
   bool _applies(Widget row) =>
       row is! SettingsReveal ||
       _shows(row, _target) ||
-      (SettingsPartScope.maybeOf(
-            context,
-          )?.only?.contains(settingsRowLabel(row)) ??
+      (SettingsPartScope.maybeOf(context)?.only
+              ?.contains(settingsRowLabel(row)) ??
           false);
 
   Object _id(int index, Widget row) => row.key ?? ('row', index);

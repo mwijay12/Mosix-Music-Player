@@ -698,10 +698,8 @@ class AppSettings {
   final bool autoExportFailedDownloads;
   final String
   downloadNetworkMode; // 'any' = WiFi + Mobile, 'wifi_only' = WiFi only
-  final bool
-  networkCompatibilityMode; // Try HTTP + allow invalid TLS cert for API requests
-  final bool
-  allowLocalNetwork; // Allow requests to private/local network targets (local proxy / custom DNS)
+  final bool networkCompatibilityMode; // Try HTTP + allow invalid TLS cert for API requests
+  final bool allowLocalNetwork; // Allow requests to private/local network targets (local proxy / custom DNS)
   final String
   songLinkRegion; // SongLink userCountry region code used for platform lookup
   final bool nativeDownloadWorkerEnabled; // Android service-owned worker
@@ -728,10 +726,8 @@ class AppSettings {
   /// line-synced, then plain) instead of the first provider's lyrics.
   /// [lyricsProviders] order still decides between equals.
   final bool lyricsPreferBestTiming;
-  final bool
-  lyricsMultiPersonWordByWord; // Enable v1/v2 + [bg:] tags for Apple/QQ syllable lyrics
-  final bool
-  lyricsAppleElrcWordSync; // Preserve Apple Music inline word timestamps for eLRC-capable players
+  final bool lyricsMultiPersonWordByWord; // Enable v1/v2 + [bg:] tags for Apple/QQ syllable lyrics
+  final bool lyricsAppleElrcWordSync; // Preserve Apple Music inline word timestamps for eLRC-capable players
 
   /// AI lyrics translation. The API key lives in secure storage, never here.
   final String lyricsAiProvider;

@@ -115,23 +115,20 @@ void main() {
     },
   );
 
-  test(
-    'only current media status can complete a track, and completion is emitted once',
-    () async {
-      var completed = 0;
-      final subscription = deck.onPlayerComplete.listen((_) => completed++);
-      addTearDown(subscription.cancel);
-      await deck.setFileSource('/song.flac');
-      await deck.resume();
-      events.add({'token': -1, 'finished': true});
-      expect(completed, 0);
-      events.add({'token': load['token'], 'state': 2, 'position': 17000});
-      expect(await deck.getCurrentPosition(), const Duration(seconds: 17));
-      events.add({'token': load['token'], 'finished': true});
-      events.add({'token': load['token'], 'finished': true});
-      expect(completed, 1);
-    },
-  );
+  test('only current media status can complete a track, and completion is emitted once', () async {
+    var completed = 0;
+    final subscription = deck.onPlayerComplete.listen((_) => completed++);
+    addTearDown(subscription.cancel);
+    await deck.setFileSource('/song.flac');
+    await deck.resume();
+    events.add({'token': -1, 'finished': true});
+    expect(completed, 0);
+    events.add({'token': load['token'], 'state': 2, 'position': 17000});
+    expect(await deck.getCurrentPosition(), const Duration(seconds: 17));
+    events.add({'token': load['token'], 'finished': true});
+    events.add({'token': load['token'], 'finished': true});
+    expect(completed, 1);
+  });
 
   test('a receiver idle without finishing shows as paused', () async {
     var completed = 0;
@@ -210,37 +207,32 @@ void main() {
     expect(calls.last.method, 'load');
   });
 
-  test(
-    'BluOS stages only audio and distinguishes refusal from a network error at Play',
-    () async {
-      events.add({
-        'connected': true,
-        'deviceId': 'bluos:192.0.2.10:11000',
-        'host': '192.0.2.10',
-        'kind': 'bluos',
-      });
-      await deck.setFileSource('/first.flac');
-      expect(registered, hasLength(1));
-      expect(load.containsKey('artwork'), isFalse);
-      expect(calls.where((c) => c.method == 'play'), isEmpty);
-      var message = 'The player is unreachable';
-      messenger.setMockMethodCallHandler(channel, (call) async {
-        if (call.method == 'play') {
-          throw PlatformException(code: 'CAST_UNAVAILABLE', message: message);
-        }
-        return null;
-      });
-      await expectLater(deck.resume(), throwsA(isA<PlatformException>()));
-      message = 'BLUOS_AUDIO_REFUSED';
-      await expectLater(
-        deck.resume(),
-        throwsA(
-          isA<CastSongRefused>().having((e) => e.format, 'format', 'FLAC'),
-        ),
-      );
-      await expectLater(deck.resume(), throwsStateError);
-    },
-  );
+  test('BluOS stages only audio and distinguishes refusal from a network error at Play', () async {
+    events.add({
+      'connected': true,
+      'deviceId': 'bluos:192.0.2.10:11000',
+      'host': '192.0.2.10',
+      'kind': 'bluos',
+    });
+    await deck.setFileSource('/first.flac');
+    expect(registered, hasLength(1));
+    expect(load.containsKey('artwork'), isFalse);
+    expect(calls.where((c) => c.method == 'play'), isEmpty);
+    var message = 'The player is unreachable';
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      if (call.method == 'play') {
+        throw PlatformException(code: 'CAST_UNAVAILABLE', message: message);
+      }
+      return null;
+    });
+    await expectLater(deck.resume(), throwsA(isA<PlatformException>()));
+    message = 'BLUOS_AUDIO_REFUSED';
+    await expectLater(
+      deck.resume(),
+      throwsA(isA<CastSongRefused>().having((e) => e.format, 'format', 'FLAC')),
+    );
+    await expectLater(deck.resume(), throwsStateError);
+  });
 
   test('a load the receiver refuses names the song format', () async {
     messenger.setMockMethodCallHandler(channel, (call) async {

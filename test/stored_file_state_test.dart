@@ -91,9 +91,8 @@ void main() {
 
     setUp(() async {
       root = await Directory.systemTemp.createTemp('stored_file_state_');
-      album = await Directory(
-        p.join(root.path, 'Artist', 'Album'),
-      ).create(recursive: true);
+      album = await Directory(p.join(root.path, 'Artist', 'Album'))
+          .create(recursive: true);
     });
 
     tearDown(() => root.delete(recursive: true));
@@ -221,38 +220,33 @@ void main() {
     expect(await notifier.settleMissingDownload(item), isNull);
   });
 
-  test(
-    'orphan cleanup removes deleted downloads and keeps those on missing storage',
-    () async {
-      final root = await Directory.systemTemp.createTemp('orphan_storage_');
-      addTearDown(() => root.delete(recursive: true));
-      final album = await Directory(
-        p.join(root.path, 'Artist', 'Album'),
-      ).create(recursive: true);
-      final kept = await File(
-        p.join(album.path, '01 Kept.flac'),
-      ).writeAsString('');
-      final db = InspectionHistory([
-        _download('kept', kept.path),
-        _download('deleted', p.join(album.path, '02 Deleted.flac')),
-        _download(
-          'folder',
-          p.join(root.path, 'Artist', 'Removed Album', '01.flac'),
-        ),
-        _download('unplugged', _unpluggedPath('01 Song.flac')),
-      ]);
-      final container = db.open();
+  test('orphan cleanup removes deleted downloads and keeps those on missing storage', () async {
+    final root = await Directory.systemTemp.createTemp('orphan_storage_');
+    addTearDown(() => root.delete(recursive: true));
+    final album = await Directory(p.join(root.path, 'Artist', 'Album'))
+        .create(recursive: true);
+    final kept = await File(p.join(album.path, '01 Kept.flac'))
+        .writeAsString('');
+    final db = InspectionHistory([
+      _download('kept', kept.path),
+      _download('deleted', p.join(album.path, '02 Deleted.flac')),
+      _download(
+        'folder',
+        p.join(root.path, 'Artist', 'Removed Album', '01.flac'),
+      ),
+      _download('unplugged', _unpluggedPath('01 Song.flac')),
+    ]);
+    final container = db.open();
 
-      final removed = await container
-          .read(downloadHistoryProvider.notifier)
-          .cleanupOrphanedDownloads();
+    final removed = await container
+        .read(downloadHistoryProvider.notifier)
+        .cleanupOrphanedDownloads();
 
-      expect(removed, 2);
-      expect(db.rows.keys, unorderedEquals(['kept', 'unplugged']));
-      expect(
-        container.read(downloadHistoryProvider).items.map((item) => item.id),
-        unorderedEquals(['kept', 'unplugged']),
-      );
-    },
-  );
+    expect(removed, 2);
+    expect(db.rows.keys, unorderedEquals(['kept', 'unplugged']));
+    expect(
+      container.read(downloadHistoryProvider).items.map((item) => item.id),
+      unorderedEquals(['kept', 'unplugged']),
+    );
+  });
 }

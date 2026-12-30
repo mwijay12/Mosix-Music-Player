@@ -388,9 +388,8 @@ class _UpdateDialogState extends State<UpdateDialog> {
       widget.forced
           ? context.l10n.updateRequiredTitle
           : context.l10n.updateAvailable,
-      style: Theme.of(
-        context,
-      ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
+      style: Theme.of(context).textTheme.titleLarge
+          ?.copyWith(fontWeight: FontWeight.bold),
     );
 
     return PopScope(
@@ -542,9 +541,8 @@ class _UpdateDialogState extends State<UpdateDialog> {
               ] else ...[
                 Text(
                   context.l10n.updateWhatsNew,
-                  style: Theme.of(
-                    context,
-                  ).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.bold),
+                  style: Theme.of(context).textTheme.titleSmall
+                      ?.copyWith(fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 8),
                 Container(
@@ -564,9 +562,8 @@ class _UpdateDialogState extends State<UpdateDialog> {
                         widget.updateInfo.changelog,
                         context.l10n.updateSeeReleaseNotes,
                       ),
-                      style: Theme.of(
-                        context,
-                      ).textTheme.bodySmall?.copyWith(height: 1.5),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(height: 1.5),
                     ),
                   ),
                 ),
@@ -577,9 +574,8 @@ class _UpdateDialogState extends State<UpdateDialog> {
                   liveRegion: true,
                   child: Text(
                     _notice!,
-                    style: Theme.of(
-                      context,
-                    ).textTheme.bodyMedium?.copyWith(color: colorScheme.error),
+                    style: Theme.of(context).textTheme.bodyMedium
+                        ?.copyWith(color: colorScheme.error),
                   ),
                 ),
               ],
@@ -723,9 +719,8 @@ class _VersionChip extends StatelessWidget {
       children: [
         Text(
           label,
-          style: Theme.of(
-            context,
-          ).textTheme.labelSmall?.copyWith(color: colorScheme.onSurfaceVariant),
+          style: Theme.of(context).textTheme.labelSmall
+              ?.copyWith(color: colorScheme.onSurfaceVariant),
         ),
         const SizedBox(height: 4),
         Container(

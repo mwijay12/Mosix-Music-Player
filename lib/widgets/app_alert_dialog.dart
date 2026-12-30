@@ -194,9 +194,8 @@ class _MaterialDialogRoute<T> extends RawDialogRoute<T>
          pageBuilder: (context, animation, secondaryAnimation) =>
              builder(context),
          barrierColor: DialogTheme.of(context).barrierColor ?? Colors.black54,
-         barrierLabel: MaterialLocalizations.of(
-           context,
-         ).modalBarrierDismissLabel,
+         barrierLabel: MaterialLocalizations.of(context)
+             .modalBarrierDismissLabel,
          transitionDuration: _entrance(context).duration,
        );
 
@@ -287,9 +286,8 @@ class _MosixDialogRoute<T> extends RawDialogRoute<T>
            kCupertinoModalBarrierColor,
            context,
          ),
-         barrierLabel: CupertinoLocalizations.of(
-           context,
-         ).modalBarrierDismissLabel,
+         barrierLabel: CupertinoLocalizations.of(context)
+             .modalBarrierDismissLabel,
          transitionDuration: MediaQuery.disableAnimationsOf(context)
              ? Duration.zero
              : MosixMotion.fast.duration,

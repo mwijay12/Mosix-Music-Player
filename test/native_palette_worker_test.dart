@@ -7,13 +7,10 @@ import 'package:mosix/theme/cover_palette.dart';
 void main() {
   // Material's seeds, except two near-gray samples whose grays no longer vote.
   test('native ordered counts retain the pinned palette seeds', () {
-    final fixtures =
-        jsonDecode(
-              File(
-                'rust_backend/crates/core/src/native_palette/fixtures.json',
-              ).readAsStringSync(),
-            )
-            as Map;
+    final fixtures = jsonDecode(
+      File('rust_backend/crates/core/src/native_palette/fixtures.json')
+          .readAsStringSync(),
+    ) as Map;
     for (final value in fixtures['fixtures'] as List) {
       final fixture = value as Map<String, dynamic>;
       final colors = [

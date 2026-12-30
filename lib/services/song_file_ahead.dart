@@ -10,9 +10,8 @@ class SongFileAhead {
     done = Future.wait([
       checkFileAccess(path).then((check) => found = check),
       if (tagged)
-        PlatformBridge.readAudioMetadata(
-          path,
-        ).then((read) => said = _usable(read)),
+        PlatformBridge.readAudioMetadata(path)
+            .then((read) => said = _usable(read)),
     ]).then((_) => isDone = true);
   }
 

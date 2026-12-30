@@ -44,9 +44,8 @@ class MosixFullScreenCoverBar extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final isPlaying = ref.watch(playbackPlayingProvider);
     final duration = mediaItem.duration ?? Duration.zero;
-    final timeStyle = Theme.of(context).textTheme.bodySmall?.copyWith(
-      color: colorScheme.onSurface.withValues(alpha: 0.72),
-    );
+    final timeStyle = Theme.of(context).textTheme.bodySmall
+        ?.copyWith(color: colorScheme.onSurface.withValues(alpha: 0.72));
     final showLyricLine = ref.watch(
       settingsProvider.select((s) => s.playerShowLyricSnippet),
     );

@@ -154,8 +154,7 @@ class _ProviderPriorityListPageState
       _savedProviders = List.of(_providers);
       _hasChanges = false;
     });
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(widget.savedSnackbar(context))));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(widget.savedSnackbar(context))));
   }
 }

@@ -177,9 +177,8 @@ void main() {
         tester.element(find.byType(PlaybackSettingsPage)),
       );
       expect(
-        SettingsSearchCatalog(l10n).playback.any(
-          (entry) => entry.matches(SettingsSearchQuery('recents')),
-        ),
+        SettingsSearchCatalog(l10n).playback
+            .any((entry) => entry.matches(SettingsSearchQuery('recents'))),
         isFalse,
       );
       expect(tester.takeException(), isNull);
@@ -303,9 +302,8 @@ void main() {
         await tester.pumpAndSettle();
         expect(container.read(settingsProvider).compactPlayer, isTrue);
         expect(
-          AppSettings.fromJson(
-            container.read(settingsProvider).toJson(),
-          ).compactPlayer,
+          AppSettings.fromJson(container.read(settingsProvider).toJson())
+              .compactPlayer,
           isTrue,
         );
       }

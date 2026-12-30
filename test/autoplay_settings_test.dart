@@ -421,9 +421,8 @@ void main() {
 
       final l10n = AppLocalizations.of(tester.element(label));
       expect(
-        SettingsSearchCatalog(
-          l10n,
-        ).playback.any((entry) => entry.matches(SettingsSearchQuery('bpm'))),
+        SettingsSearchCatalog(l10n).playback
+            .any((entry) => entry.matches(SettingsSearchQuery('bpm'))),
         isTrue,
       );
       expect(tester.takeException(), isNull);

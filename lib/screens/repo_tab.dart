@@ -459,9 +459,8 @@ class _RepoTabState extends ConsumerState<RepoTab> with RepoActions<RepoTab> {
               const SizedBox(height: 24),
               Text(
                 context.l10n.storeAddRepoTitle,
-                style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                  fontWeight: FontWeight.bold,
-                ),
+                style: Theme.of(context).textTheme.headlineSmall
+                    ?.copyWith(fontWeight: FontWeight.bold),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 32),
@@ -795,9 +794,8 @@ class _RepoTabState extends ConsumerState<RepoTab> with RepoActions<RepoTab> {
             const SizedBox(height: 8),
             Text(
               context.friendlyError(error),
-              style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: colorScheme.onSurfaceVariant,
-              ),
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: colorScheme.onSurfaceVariant),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 24),
@@ -845,9 +843,8 @@ class _RepoTabState extends ConsumerState<RepoTab> with RepoActions<RepoTab> {
             hasFilters
                 ? context.l10n.storeEmptyNoResults
                 : context.l10n.storeEmptyNoExtensions,
-            style: Theme.of(context).textTheme.titleMedium?.copyWith(
-              color: colorScheme.onSurfaceVariant,
-            ),
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: colorScheme.onSurfaceVariant),
           ),
           if (hasFilters) ...[
             const SizedBox(height: 8),
@@ -904,9 +901,8 @@ class _DesktopCategoryControl extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final style = Theme.of(
-      context,
-    ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600);
+    final style = Theme.of(context).textTheme.bodyMedium
+        ?.copyWith(fontWeight: FontWeight.w600);
     var widest = 0.0;
     for (final label in labels) {
       final painter = TextPainter(
@@ -1262,9 +1258,8 @@ class _ExtensionItem extends StatelessWidget {
               ),
               child: Text(
                 'v${extension.version}',
-                style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                  color: colorScheme.onSurfaceVariant,
-                ),
+                style: Theme.of(context).textTheme.labelSmall
+                    ?.copyWith(color: colorScheme.onSurfaceVariant),
               ),
             ),
         ],
@@ -1273,9 +1268,8 @@ class _ExtensionItem extends StatelessWidget {
         context,
         Text(
           extension.description,
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: colorScheme.onSurfaceVariant),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: colorScheme.onSurfaceVariant),
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
         ),

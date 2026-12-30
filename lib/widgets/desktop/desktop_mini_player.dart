@@ -492,9 +492,8 @@ class _DesktopMiniPlayerState extends ConsumerState<DesktopMiniPlayer> {
                 ? Center(
                     child: Text(
                       l10n.nowPlayingNothingPlaying,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colorScheme.onSurfaceVariant),
                     ),
                   )
                 : _MiniPlayerLyrics(metadata: _metadata),

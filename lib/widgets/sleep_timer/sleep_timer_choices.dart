@@ -58,9 +58,9 @@ class SleepTimerLine extends StatelessWidget {
   /// For words that say nothing is set yet.
   final bool quiet;
 
-  static TextStyle? _style(BuildContext context) => Theme.of(
-    context,
-  ).textTheme.titleSmall?.copyWith(fontSize: 15, fontWeight: FontWeight.w600);
+  static TextStyle? _style(BuildContext context) =>
+      Theme.of(context).textTheme.titleSmall
+          ?.copyWith(fontSize: 15, fontWeight: FontWeight.w600);
 
   /// The height [text] takes in [width], for a place that keeps it while the
   /// words change.

@@ -286,9 +286,8 @@ extension _TrackMetadataHeader on _TrackMetadataScreenState {
     final mosix = header.isMosix;
     final info = desktopInfoLayout(header);
     final artistStyle = info
-        ? desktopDetailSubtitleStyle(
-            header,
-          ).copyWith(fontSize: 17, height: 1.25)
+        ? desktopDetailSubtitleStyle(header)
+              .copyWith(fontSize: 17, height: 1.25)
         : isDesktopPlatform
         ? desktopDetailSubtitleStyle(header)
         : Theme.of(header).textTheme.titleMedium?.copyWith(
@@ -316,12 +315,10 @@ extension _TrackMetadataHeader on _TrackMetadataScreenState {
           line(
             album,
             style: info
-                ? desktopInfoValueStyle(
-                    header,
-                  ).copyWith(color: scheme.onSurfaceVariant)
-                : Theme.of(header).textTheme.bodyMedium?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
+                ? desktopInfoValueStyle(header)
+                      .copyWith(color: scheme.onSurfaceVariant)
+                : Theme.of(header).textTheme.bodyMedium
+                      ?.copyWith(color: scheme.onSurfaceVariant),
           ),
       ],
     );
@@ -420,9 +417,8 @@ extension _TrackMetadataHeader on _TrackMetadataScreenState {
         borderRadius: BorderRadius.circular(28),
         clipBehavior: Clip.antiAlias,
         child: DividerTheme(
-          data: DividerTheme.of(
-            context,
-          ).copyWith(color: MosixTheme.metadataDividerColor(context)),
+          data: DividerTheme.of(context)
+              .copyWith(color: MosixTheme.metadataDividerColor(context)),
           child: child,
         ),
       );

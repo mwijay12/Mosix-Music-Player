@@ -445,9 +445,8 @@ Future<void> runLinkLibraryAction(
       notify(_resultError(context, read.results.single['error']));
       return;
     }
-    final initial = linkLibraryMap(
-      read.results.single['metadata'],
-    ).map((key, value) => MapEntry(key, value.toString()));
+    final initial = linkLibraryMap(read.results.single['metadata'])
+        .map((key, value) => MapEntry(key, value.toString()));
     final editor = EditMetadataSheet(
       colorScheme: Theme.of(context).colorScheme,
       initialValues: initial,
@@ -539,9 +538,8 @@ Future<LinkLibraryJob?> _awaitJob(
 }) {
   final done = Completer<LinkLibraryJob?>();
   final jobs = container.listen(
-    linkLibraryJobsForServerProvider(
-      client.server.serverId,
-    ).select((state) => state.jobs.where((job) => job.id == id).firstOrNull),
+    linkLibraryJobsForServerProvider(client.server.serverId)
+        .select((state) => state.jobs.where((job) => job.id == id).firstOrNull),
     (_, job) {
       if (job == null || done.isCompleted) return;
       onProgress?.call(job);

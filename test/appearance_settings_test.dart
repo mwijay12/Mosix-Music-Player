@@ -159,9 +159,8 @@ void main() {
       DesktopCloseBehavior.quit,
     );
     expect(
-      AppSettings.fromJson({
-        'desktopCloseBehavior': 'unknown',
-      }).desktopCloseBehavior,
+      AppSettings.fromJson({'desktopCloseBehavior': 'unknown'})
+          .desktopCloseBehavior,
       DesktopCloseBehavior.quit,
     );
     for (final choice in DesktopCloseBehavior.values) {
@@ -188,9 +187,9 @@ void main() {
       for (final choice in BorderlessTitleBarAutoHide.values) {
         final settings = AppSettings(borderlessTitleBarAutoHide: choice);
         expect(
-          AppSettings.fromJson(
-            settings.toJson(),
-          ).copyWith(animationSpeed: 0.5).borderlessTitleBarAutoHide,
+          AppSettings.fromJson(settings.toJson())
+              .copyWith(animationSpeed: 0.5)
+              .borderlessTitleBarAutoHide,
           choice,
         );
       }
@@ -260,15 +259,13 @@ void main() {
       );
       debugDesktopPlatformOverride = false;
       expect(
-        SettingsSearchCatalog(
-          l10n,
-        ).appearance.any((entry) => entry.title == l10n.desktopCloseBehavior),
+        SettingsSearchCatalog(l10n).appearance
+            .any((entry) => entry.title == l10n.desktopCloseBehavior),
         isFalse,
       );
       expect(
-        SettingsSearchCatalog(l10n).appearance.any(
-          (entry) => entry.title == l10n.desktopTitleBarAutoHide,
-        ),
+        SettingsSearchCatalog(l10n).appearance
+            .any((entry) => entry.title == l10n.desktopTitleBarAutoHide),
         isFalse,
       );
       expect(tester.takeException(), isNull);
@@ -480,9 +477,8 @@ void main() {
     await openSettings(tester, prefs);
     TextStyle resolved(Finder text) {
       final widget = tester.widget<Text>(text);
-      return DefaultTextStyle.of(
-        tester.element(text),
-      ).style.merge(widget.style);
+      return DefaultTextStyle.of(tester.element(text)).style
+          .merge(widget.style);
     }
 
     // The page's own large title, and the preview's above its tab bar.
@@ -940,9 +936,10 @@ void main() {
             : openSettings(tester, prefs);
         await open();
         final page = find.byType(AppearanceSettingsPage);
-        final original = Theme.of(
-          tester.element(page),
-        ).textTheme.bodyLarge!.fontFamily;
+        final original = Theme.of(tester.element(page))
+            .textTheme
+            .bodyLarge!
+            .fontFamily;
         final setting = find.text('Use system font');
         await tester.scrollUntilVisible(
           setting,

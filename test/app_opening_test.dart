@@ -155,9 +155,8 @@ Future<void> _open(
       child: MaterialApp(
         theme: mosix ? MosixTheme.build(Brightness.light) : AppTheme.light(),
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(
-            context,
-          ).copyWith(disableAnimations: still, reduceMotion: reduceMotion),
+          data: MediaQuery.of(context)
+              .copyWith(disableAnimations: still, reduceMotion: reduceMotion),
           child: MaterialMotionScope(
             tier: tier,
             child: TickerMode(
@@ -922,9 +921,8 @@ void main() {
 
   test('the first screen of Android plays the same beat', () {
     final vector = XmlDocument.parse(
-      File(
-        'android/app/src/main/res/drawable/opening_mark_playing.xml',
-      ).readAsStringSync(),
+      File('android/app/src/main/res/drawable/opening_mark_playing.xml')
+          .readAsStringSync(),
     );
     final targets = vector.findAllElements('target').toList();
     expect(targets, hasLength(2));

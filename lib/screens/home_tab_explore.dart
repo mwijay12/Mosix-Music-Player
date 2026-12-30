@@ -1361,9 +1361,8 @@ class _ExploreSectionPage extends StatelessWidget {
                       ),
                       Builder(
                         builder: (buttonContext) => AppIconButton(
-                          tooltip: MaterialLocalizations.of(
-                            context,
-                          ).moreButtonTooltip,
+                          tooltip: MaterialLocalizations.of(context)
+                              .moreButtonTooltip,
                           icon: Icon(
                             Icons.more_horiz,
                             color: colorScheme.onSurfaceVariant,

@@ -224,9 +224,8 @@ class AudiobookSectionTitle extends StatelessWidget {
               header: true,
               child: Text(
                 title,
-                style: Theme.of(
-                  context,
-                ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleLarge
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
             ),
           ),

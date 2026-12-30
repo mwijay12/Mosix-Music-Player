@@ -482,9 +482,9 @@ void main() {
       expect(values['title'], contains('{version}'));
       expect(Uri.parse(values['url'] as String).scheme, 'https');
 
-      container(
-        const AppSettings(outsideLook: OutsideLook(versions: false)),
-      ).read(versionWatchProvider).refresh();
+      container(const AppSettings(outsideLook: OutsideLook(versions: false)))
+          .read(versionWatchProvider)
+          .refresh();
       await Future<void>.delayed(Duration.zero);
       expect(calls.last.method, 'versionCheck');
       expect(calls.last.arguments, isNull);

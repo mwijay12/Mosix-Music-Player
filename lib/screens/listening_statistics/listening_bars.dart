@@ -388,9 +388,9 @@ class _ListeningBarsState extends State<ListeningBars>
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
     final surface = Theme.of(context).scaffoldBackgroundColor;
-    final scale = MediaQuery.textScalerOf(
-      context,
-    ).clamp(maxScaleFactor: 1.4).scale(1);
+    final scale = MediaQuery.textScalerOf(context)
+        .clamp(maxScaleFactor: 1.4)
+        .scale(1);
     final selected = widget.selected;
     final last = math.min(widget.chart.window.bars - 1, _lastBar);
     return LayoutBuilder(
@@ -636,10 +636,8 @@ class _BarsPainter extends CustomPainter {
       for (final label in _labels) {
         if (!label.always || label.bar == selected) continue;
         final left = leftOf(label.painter, label.bar);
-        if (taken case (
-          final from,
-          final to,
-        ) when left + label.painter.width > from && left < to) {
+        if (taken case (final from, final to)
+            when left + label.painter.width > from && left < to) {
           continue;
         }
         label.painter.paint(canvas, Offset(left, ground + 12));

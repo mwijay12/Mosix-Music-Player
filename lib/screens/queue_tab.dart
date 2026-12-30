@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io';
 import 'dart:math' as math show exp, max;
 import 'dart:math' show Random;
+
 import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoIcons;
 import 'package:audio_service/audio_service.dart' show MediaItem;
 import 'package:mosix/widgets/open_audio_button.dart';
@@ -617,9 +618,8 @@ class _QueueTabState extends ConsumerState<QueueTab> {
         (settings.defaultLibraryView == 'last'
             ? settings.historyFilterMode
             : settings.defaultLibraryView);
-    final initialPage = _pageIndexFor(
-      initialFilter,
-    ).clamp(0, _filterModes.length - 1);
+    final initialPage = _pageIndexFor(initialFilter)
+        .clamp(0, _filterModes.length - 1);
     _albumsShowSingles = initialFilter == 'singles';
     final initialMode = _modeForPage(initialPage);
     if (widget.librarySection == null &&
@@ -1797,9 +1797,8 @@ class _QueueTabState extends ConsumerState<QueueTab> {
           // ScrollConfiguration disables stretch overscroll to fix _StretchController exception
           // This is a known Flutter issue with NestedScrollView + Material 3 stretch indicator
           ScrollConfiguration(
-            behavior: ScrollConfiguration.of(
-              context,
-            ).copyWith(overscroll: false),
+            behavior: ScrollConfiguration.of(context)
+                .copyWith(overscroll: false),
             child: libraryScrollView(
               headerSlivers: [
                 if (widget.librarySection == null)

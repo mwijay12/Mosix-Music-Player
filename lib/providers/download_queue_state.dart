@@ -340,9 +340,8 @@ class DownloadQueueState {
 
   DownloadQueueState withItemReplacements(Map<int, DownloadItem> replacements) {
     if (replacements.isEmpty) return this;
-    final nextItems = ChunkedList<DownloadItem>.from(
-      items,
-    ).updated(replacements);
+    final nextItems = ChunkedList<DownloadItem>.from(items)
+        .updated(replacements);
     return copyWith(
       items: nextItems,
       lookup: lookup.updatedForIndices(

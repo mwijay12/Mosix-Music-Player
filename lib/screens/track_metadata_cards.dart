@@ -228,9 +228,8 @@ extension _TrackMetadataCards on _TrackMetadataScreenState {
                     child: info
                         ? Text(
                             message,
-                            style: desktopInfoValueStyle(
-                              context,
-                            ).copyWith(color: colorScheme.error),
+                            style: desktopInfoValueStyle(context)
+                                .copyWith(color: colorScheme.error),
                           )
                         : ErrorCard(error: message, colorScheme: colorScheme),
                   ),
@@ -372,9 +371,8 @@ extension _TrackMetadataCards on _TrackMetadataScreenState {
 
   Widget _buildSectionTitle(BuildContext context, String title) => Text(
     title,
-    style: Theme.of(
-      context,
-    ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600),
+    style: Theme.of(context).textTheme.titleMedium
+        ?.copyWith(fontWeight: FontWeight.w600),
   );
 
   /// A Material phone section: a quiet label over one connected group, each

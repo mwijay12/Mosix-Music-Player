@@ -334,9 +334,8 @@ void main() {
       // Same size, new tags: a new modification time.
       final edited = _bytes(150 * _kib, 9);
       await File(file.source).writeAsBytes(edited);
-      await File(
-        file.source,
-      ).setLastModified(DateTime.now().add(const Duration(minutes: 1)));
+      await File(file.source)
+          .setLastModified(DateTime.now().add(const Duration(minutes: 1)));
       await send(files, file);
       expect(desktop.bodies, [120 * _kib, 150 * _kib]);
       expect(desktop.whole['${file.fileId}.flac'], edited);
@@ -445,20 +444,19 @@ void main() {
         ..heldDelay = const Duration(milliseconds: 80);
       final file = await song([1, 2, 3, 4, 5]);
       final events = <String>[];
-      await LinkPhoneFiles(
-        preparingInterval: const Duration(milliseconds: 20),
-      ).upload(
-        client,
-        file,
-        compress: false,
-        resumable: true,
-        onPreparing: () => events.add('preparing'),
-        onStart: (start) {
-          events.add('start');
-          // Bytes changed after this no longer count: the digest is taken.
-          File(file.source).writeAsBytesSync([9, 9, 9, 9, 9]);
-        },
-      );
+      await LinkPhoneFiles(preparingInterval: const Duration(milliseconds: 20))
+          .upload(
+            client,
+            file,
+            compress: false,
+            resumable: true,
+            onPreparing: () => events.add('preparing'),
+            onStart: (start) {
+              events.add('start');
+              // Bytes changed after this no longer count: the digest is taken.
+              File(file.source).writeAsBytesSync([9, 9, 9, 9, 9]);
+            },
+          );
       expect(events.where((event) => event == 'preparing'), isNotEmpty);
       expect(events.last, 'start');
       final digest = base64.encode(sha256.convert([1, 2, 3, 4, 5]).bytes);
@@ -467,15 +465,14 @@ void main() {
       // Nothing to get ready for a desktop without upload.resume.
       final older = FakeLinkClient();
       events.clear();
-      await LinkPhoneFiles(
-        preparingInterval: const Duration(milliseconds: 1),
-      ).upload(
-        older,
-        file,
-        compress: false,
-        resumable: true,
-        onPreparing: () => events.add('preparing'),
-      );
+      await LinkPhoneFiles(preparingInterval: const Duration(milliseconds: 1))
+          .upload(
+            older,
+            file,
+            compress: false,
+            resumable: true,
+            onPreparing: () => events.add('preparing'),
+          );
       expect(events, isEmpty);
     });
 
@@ -535,9 +532,8 @@ void main() {
       final file = await song([1, 2, 3, 4, 5]);
       final files = LinkPhoneFiles();
       await files.upload(client, file, compress: false, resumable: true);
-      await File(
-        file.source,
-      ).setLastModified(DateTime.now().add(const Duration(minutes: 1)));
+      await File(file.source)
+          .setLastModified(DateTime.now().add(const Duration(minutes: 1)));
       await files.upload(client, file, compress: false, resumable: true);
       final [first, second] = client.heldAsks;
       expect(second.version, isNot(first.version));
@@ -555,9 +551,8 @@ void main() {
         compress: () => true,
       ).upload(client, file, resumable: true);
       // No modification time, or 0 as some document providers say.
-      await LinkPhoneFiles(
-        stat: (_) async => const FileAccessStat(size: 5),
-      ).upload(client, file, compress: false, resumable: true);
+      await LinkPhoneFiles(stat: (_) async => const FileAccessStat(size: 5))
+          .upload(client, file, compress: false, resumable: true);
       await LinkPhoneFiles(
         stat: (_) async => FileAccessStat(
           size: 5,
@@ -599,9 +594,8 @@ void main() {
       final file = LinkPhoneFile(fileId: linkFileIdFor(uri, 0), source: uri);
       await files().upload(client, file, compress: false, resumable: true);
       expect(client.sentFrom, hasLength(1));
-      await files(
-        changes: true,
-      ).upload(client, file, compress: false, resumable: true);
+      await files(changes: true)
+          .upload(client, file, compress: false, resumable: true);
       expect(client.sentFrom, hasLength(1));
       expect(client.uploads, hasLength(1));
     });

@@ -230,9 +230,8 @@ void main() {
     await pumpSettings(tester);
     final l10n = AppLocalizations.of(tester.element(find.byType(SettingsTab)));
     final title = l10n.lyricsLockScreenPreference;
-    final entry = SettingsSearchCatalog(
-      l10n,
-    ).lyrics.singleWhere((entry) => entry.title == title);
+    final entry = SettingsSearchCatalog(l10n).lyrics
+        .singleWhere((entry) => entry.title == title);
     expect(entry.targetLabel, title);
     for (final term in [
       'romanization',

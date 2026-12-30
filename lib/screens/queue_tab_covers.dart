@@ -692,9 +692,8 @@ extension _QueueTabCovers on _QueueTabState {
       child: Consumer(
         builder: (context, ref, child) {
           final playing = ref.watch(
-            mediaItemPlaybackUiProvider(
-              libraryPlaybackKey(item),
-            ).select((playback) => playback.isCurrent),
+            mediaItemPlaybackUiProvider(libraryPlaybackKey(item))
+                .select((playback) => playback.isCurrent),
           );
           return _CoverCell(
             columns: columns,
@@ -1108,9 +1107,8 @@ class _HoverShade extends StatelessWidget {
               child: shade,
             ),
             child: ColoredBox(
-              color: Theme.of(
-                context,
-              ).colorScheme.onSurface.withValues(alpha: 0.08),
+              color: Theme.of(context).colorScheme.onSurface
+                  .withValues(alpha: 0.08),
             ),
           ),
         ),

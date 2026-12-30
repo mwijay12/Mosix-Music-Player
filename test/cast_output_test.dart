@@ -48,57 +48,51 @@ class _BonjourBrowser implements LinkServiceBrowser {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test(
-    'iOS BluOS discovery publishes scoped Bonjour events and closes even during startup',
-    () async {
-      final sender = _FakeTransport();
-      final browsers = <String, _BonjourBrowser>{};
-      final output = CastOutput(
-        transport: sender,
-        bonjour: BluosBonjour(
-          browser: (type) => browsers[type] = _BonjourBrowser(),
-        ),
-      );
-      addTearDown(sender.close);
-      addTearDown(output.dispose);
-      await output.discover(true, kinds: {CastKind.dlna});
-      expect(browsers, isEmpty);
-      await output.discover(true);
-      expect(browsers.keys, unorderedEquals(['_musc._tcp', '_musp._tcp']));
-      final primary = browsers['_musc._tcp']!;
-      final late = browsers['_musp._tcp']!;
-      primary.ready.complete();
-      primary.events.add(
-        const LinkServiceResolved(
-          name: 'Den',
-          addresses: ['192.168.1.4'],
-          port: 11000,
-          attributes: {'ignored': 'unused'},
-        ),
-      );
-      primary.events.add(const LinkServiceLost('Den'));
-      await Future<void>.delayed(Duration.zero);
-      expect(
-        sender.calls.where((c) => c.$1 == 'bluosBonjour').map((c) => c.$2),
-        [
-          {
-            'type': '_musc._tcp',
-            'name': 'Den',
-            'port': 11000,
-            'addresses': ['192.168.1.4'],
-          },
-          {'type': '_musc._tcp', 'name': 'Den'},
-        ],
-      );
-      await output.discover(false);
-      late.ready.complete();
-      await Future<void>.delayed(Duration.zero);
-      expect(primary.events.isClosed, isTrue);
-      expect(late.events.isClosed, isTrue);
-      expect(sender.calls.last.$1, 'discover');
-      expect(sender.calls.last.$2, {'on': false});
-    },
-  );
+  test('iOS BluOS discovery publishes scoped Bonjour events and closes even during startup', () async {
+    final sender = _FakeTransport();
+    final browsers = <String, _BonjourBrowser>{};
+    final output = CastOutput(
+      transport: sender,
+      bonjour: BluosBonjour(
+        browser: (type) => browsers[type] = _BonjourBrowser(),
+      ),
+    );
+    addTearDown(sender.close);
+    addTearDown(output.dispose);
+    await output.discover(true, kinds: {CastKind.dlna});
+    expect(browsers, isEmpty);
+    await output.discover(true);
+    expect(browsers.keys, unorderedEquals(['_musc._tcp', '_musp._tcp']));
+    final primary = browsers['_musc._tcp']!;
+    final late = browsers['_musp._tcp']!;
+    primary.ready.complete();
+    primary.events.add(
+      const LinkServiceResolved(
+        name: 'Den',
+        addresses: ['192.168.1.4'],
+        port: 11000,
+        attributes: {'ignored': 'unused'},
+      ),
+    );
+    primary.events.add(const LinkServiceLost('Den'));
+    await Future<void>.delayed(Duration.zero);
+    expect(sender.calls.where((c) => c.$1 == 'bluosBonjour').map((c) => c.$2), [
+      {
+        'type': '_musc._tcp',
+        'name': 'Den',
+        'port': 11000,
+        'addresses': ['192.168.1.4'],
+      },
+      {'type': '_musc._tcp', 'name': 'Den'},
+    ]);
+    await output.discover(false);
+    late.ready.complete();
+    await Future<void>.delayed(Duration.zero);
+    expect(primary.events.isClosed, isTrue);
+    expect(late.events.isClosed, isTrue);
+    expect(sender.calls.last.$1, 'discover');
+    expect(sender.calls.last.$2, {'on': false});
+  });
 
   group('CastKind.parse', () {
     test('reads every kind the platforms send', () {

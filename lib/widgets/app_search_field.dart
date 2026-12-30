@@ -137,17 +137,15 @@ class AppSearchField extends StatelessWidget {
     final glassColor = darkToolbar
         ? const Color(0xffa9a9a9)
         : colorScheme.onSurfaceVariant;
-    final height = MediaQuery.textScalerOf(
-      context,
-    ).scale(form ? formHeight : (compact ? compactHeight : toolbarHeight));
+    final height = MediaQuery.textScalerOf(context)
+        .scale(form ? formHeight : (compact ? compactHeight : toolbarHeight));
     final glassRadius = fixed ? height / 2 : 28.0;
     final radius = BorderRadius.circular(
       mosix ? glassRadius : context.tokens.radiusSheet,
     );
     final style = compact
-        ? Theme.of(
-            context,
-          ).textTheme.bodyMedium?.copyWith(fontSize: mosix ? 13 : 14)
+        ? Theme.of(context).textTheme.bodyMedium
+              ?.copyWith(fontSize: mosix ? 13 : 14)
         : null;
     // A Mosix toolbar sets its placeholder in semibold, as the reference's
     // toolbar fields.

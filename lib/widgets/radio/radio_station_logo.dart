@@ -455,9 +455,9 @@ class _StationMark extends StatelessWidget {
         ? words
         : words.isNotEmpty && words.first.length > 8
         ? [
-            [
-              for (final word in words) word.substring(0, 1),
-            ].join().toUpperCase(),
+            [for (final word in words) word.substring(0, 1)]
+                .join()
+                .toUpperCase(),
           ]
         : words.take(1).toList();
     return ColoredBox(

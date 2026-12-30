@@ -206,9 +206,8 @@ void main() {
             'link-close-',
           );
           addTearDown(() => directory.delete(recursive: true));
-          final file = await File(
-            '${directory.path}/song.flac',
-          ).writeAsString('fLaC data');
+          final file = await File('${directory.path}/song.flac')
+              .writeAsString('fLaC data');
           final pending = upload
               ? delayed.upload('${linkFileIdFor(file.path, 9)}.flac', file)
               : delayed.get(LinkOps.state);
@@ -590,9 +589,8 @@ void main() {
     test(
       'the replacement socket survives slow cancellation of a LAN listener',
       () async {
-        final server = _record(
-          'https://10.0.0.2:47710',
-        ).copyWith(publicAddress: 'https://link.example.org');
+        final server = _record('https://10.0.0.2:47710')
+            .copyWith(publicAddress: 'https://link.example.org');
         final cancelled = Completer<void>();
         final old = _FakeSocket(welcome: const {'type': 'unexpected'});
         old.incoming.onCancel = () => cancelled.future;

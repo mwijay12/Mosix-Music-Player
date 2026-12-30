@@ -92,9 +92,10 @@ class _Phone {
   ScrollPosition get position =>
       tester.state<ScrollableState>(find.byType(Scrollable).first).position;
 
-  void play(int? number) => ProviderScope.containerOf(
-    tester.element(find.byType(LocalAlbumScreen)),
-  ).read(_now.notifier).play(number);
+  void play(int? number) =>
+      ProviderScope.containerOf(tester.element(find.byType(LocalAlbumScreen)))
+          .read(_now.notifier)
+          .play(number);
 
   /// Scrolls the row of song [number] to the middle of the screen.
   Future<void> bring(int number) async {
@@ -243,9 +244,8 @@ Future<_Phone> _open(
             onGenerateRoute: (_) => MaterialPageRoute<void>(
               builder: (context) => Theme(
                 data: Theme.of(context).copyWith(
-                  colorScheme: Theme.of(
-                    context,
-                  ).colorScheme.copyWith(primaryContainer: page),
+                  colorScheme: Theme.of(context).colorScheme
+                      .copyWith(primaryContainer: page),
                 ),
                 child: LocalAlbumScreen(
                   albumName: 'Album',
@@ -572,9 +572,8 @@ void main() {
     expect(find.byType(RowPlayerRow), findsNothing);
     expect(phone.rows.dockShown.value, 1);
 
-    await Navigator.of(
-      tester.element(find.byType(LocalAlbumScreen)),
-    ).maybePop();
+    await Navigator.of(tester.element(find.byType(LocalAlbumScreen)))
+        .maybePop();
     await phone.rest();
     expect(phone.held, 'S2');
     await phone.close();

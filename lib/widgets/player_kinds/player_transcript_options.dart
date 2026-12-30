@@ -525,9 +525,8 @@ class _TranscriptOptionsButtonState
         final painter = TextPainter(
           text: TextSpan(
             text: label,
-            style: Theme.of(
-              context,
-            ).textTheme.bodyLarge?.copyWith(fontSize: 16),
+            style: Theme.of(context).textTheme.bodyLarge
+                ?.copyWith(fontSize: 16),
           ),
           textDirection: Directionality.of(context),
           textScaler: MediaQuery.textScalerOf(context),

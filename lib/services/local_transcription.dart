@@ -100,8 +100,10 @@ class LocalSpeechModel {
   }
 }
 
-typedef RecognizeSpeech =
-    Future<List<LyricLine>> Function(String path, String model);
+typedef RecognizeSpeech = Future<List<LyricLine>> Function(
+  String path,
+  String model,
+);
 
 Future<List<LyricLine>> recognizeSpeech(String path, String model) async {
   const whisper = Whisper(model: WhisperModel.base);
@@ -176,9 +178,9 @@ class LocalTranscription {
     _cancelled = true;
     if (_runningNative) {
       unawaited(
-        const Whisper(
-          model: WhisperModel.base,
-        ).abort().catchError((Object _) {}),
+        const Whisper(model: WhisperModel.base)
+            .abort()
+            .catchError((Object _) {}),
       );
     }
   }

@@ -67,9 +67,8 @@ class _RegionPickerSheetState extends State<_RegionPickerSheet> {
                       padding: const EdgeInsets.all(24),
                       child: Text(
                         context.l10n.searchEmptyResultSubtitle,
-                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
-                        ),
+                        style: Theme.of(context).textTheme.bodyMedium
+                            ?.copyWith(color: colorScheme.onSurfaceVariant),
                       ),
                     ),
                   ],
@@ -223,9 +222,8 @@ class _ServiceSelector extends ConsumerWidget {
                 Expanded(
                   child: Text(
                     context.l10n.extensionsNoDownloadProvider,
-                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                    style: Theme.of(context).textTheme.bodyMedium
+                        ?.copyWith(color: colorScheme.onSurfaceVariant),
                   ),
                 ),
               ],

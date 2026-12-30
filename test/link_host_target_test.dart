@@ -323,32 +323,26 @@ void main() {
           LinkActions.jump,
           LinkQueueControl.enqueue,
         ]) {
-          final error =
-              await refusal(
-                    tester,
-                    requester.client.post(LinkOps.command, {
-                      ...LinkCommand(action).toJson(),
-                      'target': 'p2',
-                    }),
-                  )
-                  as LinkException;
+          final error = await refusal(
+            tester,
+            requester.client.post(LinkOps.command, {
+              ...LinkCommand(action).toJson(),
+              'target': 'p2',
+            }),
+          ) as LinkException;
           expect(error.code, LinkDeviceErrors.unsupported, reason: action);
         }
 
         // A file check asks for no song files: they would land here.
-        final check =
-            await run(
-                  tester,
-                  requester.client.post(LinkOps.handoffPlay, {
-                    'queue': [
-                      const TrackRef(title: 'Mine', artist: 'Band').toJson(),
-                    ],
-                    'index': 0,
-                    'check': true,
-                    'target': 'p2',
-                  }),
-                )
-                as Map;
+        final check = await run(
+          tester,
+          requester.client.post(LinkOps.handoffPlay, {
+            'queue': [const TrackRef(title: 'Mine', artist: 'Band').toJson()],
+            'index': 0,
+            'check': true,
+            'target': 'p2',
+          }),
+        ) as Map;
         expect(check['missing'], isEmpty);
 
         // Every other op refuses a target in plain words.
@@ -362,30 +356,26 @@ void main() {
             continue;
           }
           for (final get in [false, true]) {
-            final error =
-                await refusal(
-                      tester,
-                      get
-                          ? requester.client.get(op, {'target': 'p2'})
-                          : requester.client.post(op, {'target': 'p2'}),
-                    )
-                    as LinkException;
+            final error = await refusal(
+              tester,
+              get
+                  ? requester.client.get(op, {'target': 'p2'})
+                  : requester.client.post(op, {'target': 'p2'}),
+            ) as LinkException;
             expect(error.code, LinkDeviceErrors.unsupported, reason: op);
           }
         }
 
         // A target nobody knows is refused for every op.
         for (final op in [...relayed, LinkOps.state]) {
-          final error =
-              await refusal(
-                    tester,
-                    requester.client.post(op, {
-                      'action': LinkActions.play,
-                      'queue': const <Object>[],
-                      'target': 'nobody',
-                    }),
-                  )
-                  as LinkException;
+          final error = await refusal(
+            tester,
+            requester.client.post(op, {
+              'action': LinkActions.play,
+              'queue': const <Object>[],
+              'target': 'nobody',
+            }),
+          ) as LinkException;
           expect(error.code, LinkDeviceErrors.away, reason: op);
         }
 
@@ -402,18 +392,14 @@ void main() {
           ])
             (LinkOps.command, {'action': action, 'value': 0.0}),
         ]) {
-          final error =
-              await refusal(
-                    tester,
-                    requester.client.post(op, {
-                      'queue': [
-                        const TrackRef(title: 'Mine', artist: 'Band').toJson(),
-                      ],
-                      ...args,
-                      'target': 'p3',
-                    }),
-                  )
-                  as LinkException;
+          final error = await refusal(
+            tester,
+            requester.client.post(op, {
+              'queue': [const TrackRef(title: 'Mine', artist: 'Band').toJson()],
+              ...args,
+              'target': 'p3',
+            }),
+          ) as LinkException;
           expect(error.code, LinkDeviceErrors.cannotPlay, reason: op);
         }
         expect(
@@ -451,12 +437,10 @@ void main() {
 
         Future<void> refused() async {
           final asked = requester.client.asked.length;
-          final error =
-              await refusal(
-                    tester,
-                    requester.handoff.continueOnPhone(target: 'p2'),
-                  )
-                  as LinkException;
+          final error = await refusal(
+            tester,
+            requester.handoff.continueOnPhone(target: 'p2'),
+          ) as LinkException;
           expect(error.code, LinkDeviceErrors.refused);
           // The one answer it got carries no queue, and nothing played.
           expect(requester.client.asked.sublist(asked), hasLength(1));
@@ -532,17 +516,13 @@ void main() {
         await flush(tester);
 
         // A second move meanwhile is refused.
-        final busy =
-            await refusal(
-                  tester,
-                  requester.client.post(LinkOps.handoffPlay, {
-                    'queue': [
-                      const TrackRef(title: 'Mine', artist: 'Band').toJson(),
-                    ],
-                    'target': 'p2',
-                  }),
-                )
-                as LinkException;
+        final busy = await refusal(
+          tester,
+          requester.client.post(LinkOps.handoffPlay, {
+            'queue': [const TrackRef(title: 'Mine', artist: 'Band').toJson()],
+            'target': 'p2',
+          }),
+        ) as LinkException;
         expect(busy.code, LinkDeviceErrors.busy);
 
         await tester.pump(LinkDesktopHost.commandTimeout);

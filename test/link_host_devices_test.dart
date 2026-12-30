@@ -157,9 +157,10 @@ void main() {
       'phone sees them', (tester) async {
     await boot(tester);
     final pixel = await connect(tester);
-    final list =
-        await ask(tester, pixel.client.get(LinkOps.devices))
-            as Map<String, dynamic>;
+    final list = await ask(
+      tester,
+      pixel.client.get(LinkOps.devices),
+    ) as Map<String, dynamic>;
 
     expect(list['targetId'], 'server-1');
     expect(list.containsKey('activeId'), isFalse);

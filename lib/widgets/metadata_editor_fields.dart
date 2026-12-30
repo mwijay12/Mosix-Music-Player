@@ -65,9 +65,8 @@ class MetadataEditorQuickSelectButton extends StatelessWidget {
         onPressed: fetching ? null : onTap,
         child: Text(
           label,
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: cs.primary),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: cs.primary),
         ),
       );
     }
@@ -133,9 +132,8 @@ class MetadataEditorSwitchField extends StatelessWidget {
                       Text(label, style: desktopInfoValueStyle(context)),
                       Text(
                         subtitle,
-                        style: desktopInfoNoteStyle(
-                          context,
-                        ).copyWith(fontSize: 11),
+                        style: desktopInfoNoteStyle(context)
+                            .copyWith(fontSize: 11),
                       ),
                     ],
                   ),
@@ -164,9 +162,8 @@ class MetadataEditorSwitchField extends StatelessWidget {
               title: Text(label, style: Theme.of(context).textTheme.bodyLarge),
               subtitle: Text(
                 subtitle,
-                style: Theme.of(
-                  context,
-                ).textTheme.bodySmall?.copyWith(color: cs.onSurfaceVariant),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: cs.onSurfaceVariant),
               ),
             ),
           ),
@@ -264,9 +261,8 @@ class MetadataEditorSelectionField extends StatelessWidget {
               padding: const EdgeInsetsDirectional.only(start: 4, bottom: 6),
               child: Text(
                 label,
-                style: Theme.of(
-                  context,
-                ).textTheme.bodySmall?.copyWith(color: cs.onSurfaceVariant),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: cs.onSurfaceVariant),
               ),
             ),
             CupertinoButton(
@@ -370,9 +366,8 @@ class _OpenerBox extends StatelessWidget {
                   text,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                    color: enabled ? cs.onSurface : cs.outline,
-                  ),
+                  style: Theme.of(context).textTheme.bodyLarge
+                      ?.copyWith(color: enabled ? cs.onSurface : cs.outline),
                 ),
               ),
               const SizedBox(width: 8),
@@ -473,10 +468,8 @@ class MetadataEditorSectionCard extends StatelessWidget {
         Expanded(
           child: Text(
             title,
-            style: Theme.of(context).textTheme.titleMedium?.copyWith(
-              fontWeight: FontWeight.w600,
-              color: cs.onSurface,
-            ),
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface),
           ),
         ),
         if (collapsible)
@@ -537,9 +530,8 @@ class MetadataEditorSectionCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(28),
               clipBehavior: Clip.antiAlias,
               child: DividerTheme(
-                data: DividerTheme.of(
-                  context,
-                ).copyWith(color: MosixTheme.metadataDividerColor(context)),
+                data: DividerTheme.of(context)
+                    .copyWith(color: MosixTheme.metadataDividerColor(context)),
                 child: content,
               ),
             )
@@ -567,10 +559,8 @@ class MetadataEditorSectionCard extends StatelessWidget {
     const inset = 16.0;
     final label = Text(
       title,
-      style: Theme.of(context).textTheme.titleSmall?.copyWith(
-        color: cs.onSurfaceVariant,
-        fontWeight: FontWeight.w700,
-      ),
+      style: Theme.of(context).textTheme.titleSmall
+          ?.copyWith(color: cs.onSurfaceVariant, fontWeight: FontWeight.w700),
     );
     final collapsible = onHeaderTap != null;
     final Widget header = collapsible && boxed

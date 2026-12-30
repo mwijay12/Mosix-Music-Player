@@ -341,9 +341,8 @@ class _HomeStageState extends State<HomeStage>
   @override
   void initState() {
     super.initState();
-    final left = PageStorage.maybeOf(
-      context,
-    )?.readState(context, identifier: _place);
+    final left = PageStorage.maybeOf(context)
+        ?.readState(context, identifier: _place);
     if (widget.picks.any((pick) => pick.id == left)) {
       _front = left as String;
       _turned = true;
@@ -1707,8 +1706,10 @@ class _Words extends StatelessWidget {
     return form.playInset + math.sqrt(radius * radius - low * low) + 8;
   }
 
-  TextStyle _detail(BuildContext context, Color note) =>
-      Theme.of(context).textTheme.bodyLarge!.copyWith(
+  TextStyle _detail(BuildContext context, Color note) => Theme.of(context)
+      .textTheme
+      .bodyLarge!
+      .copyWith(
         fontSize: 15,
         height: 1.4,
         fontWeight: FontWeight.w500,

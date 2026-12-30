@@ -39,9 +39,8 @@ List<String> playlistNameIdeas(
     return common;
   }
 
-  final month = DateFormat.yMMMM(
-    Localizations.localeOf(context).toString(),
-  ).format(DateTime.now());
+  final month = DateFormat.yMMMM(Localizations.localeOf(context).toString())
+      .format(DateTime.now());
   final used = {for (final name in taken) name.trim().toLowerCase()};
   final ideas = <String>[];
   bool take(String? name) {

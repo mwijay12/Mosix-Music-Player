@@ -354,9 +354,8 @@ class _RowPlayerFaceState extends ConsumerState<RowPlayerFace> {
                   null,
                   () => _SpokenLeft(
                     scrub: _scrub,
-                    style: _leftStyle(
-                      textTheme,
-                    ).copyWith(color: ink.withValues(alpha: 0.86)),
+                    style: _leftStyle(textTheme)
+                        .copyWith(color: ink.withValues(alpha: 0.86)),
                   ),
                 ),
               ),

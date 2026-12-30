@@ -169,9 +169,9 @@ class LinkDevicesSheet extends ConsumerWidget {
     // The selected host's entry for this phone, so taking over targets the
     // device that plays rather than the host's default output.
     final phoneDevice = connected && listsDevices(selectedServerId)
-        ? devicesOf(
-            selectedServerId,
-          ).devices.where((device) => device.self).firstOrNull
+        ? devicesOf(selectedServerId).devices
+              .where((device) => device.self)
+              .firstOrNull
         : null;
 
     final check = AppIcon(

@@ -12,8 +12,10 @@ import 'package:mosix/services/source_deletion_events.dart';
 import 'package:mosix/services/source_metadata_events.dart';
 import 'package:mosix/utils/logger.dart';
 
-typedef LinkLibraryReconcile =
-    Future<void> Function(LinkClientApi client, LinkLibraryJob job);
+typedef LinkLibraryReconcile = Future<void> Function(
+  LinkClientApi client,
+  LinkLibraryJob job,
+);
 
 /// Only successful mutations of this desktop's files retire cached state.
 Iterable<({String source, bool removed})> linkLibraryChangedSources(

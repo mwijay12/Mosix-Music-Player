@@ -89,9 +89,8 @@ Set<String> _referenceKeys(
   for (final track in tracks) {
     final isrc = track.isrc?.trim();
     final found =
-        HistoryDatabase.spotifyLookupCandidates(
-          track.spotifyId,
-        ).any(holdsSpotifyId) ||
+        HistoryDatabase.spotifyLookupCandidates(track.spotifyId)
+            .any(holdsSpotifyId) ||
         (isrc != null && isrc.isNotEmpty && holdsIsrc(isrc)) ||
         holdsTrackArtist(_oldTrackArtistKey(track.trackName, track.artistName));
     if (found) {
@@ -248,9 +247,8 @@ void main() {
       final container = ProviderContainer.test(
         overrides: [
           downloadHistoryProvider.overrideWith(() => history),
-          downloadHistoryBatchExistsProvider(
-            request,
-          ).overrideWith((_) => persisted),
+          downloadHistoryBatchExistsProvider(request)
+              .overrideWith((_) => persisted),
         ],
       );
       final subscription = container.listen(provider, (_, _) {});
@@ -308,9 +306,8 @@ void main() {
       final container = ProviderContainer(
         overrides: [
           downloadHistoryProvider.overrideWithBuild((_, _) => state),
-          downloadHistoryBatchExistsProvider(
-            request,
-          ).overrideWith((_) => persisted),
+          downloadHistoryBatchExistsProvider(request)
+              .overrideWith((_) => persisted),
         ],
       );
       try {
@@ -419,9 +416,8 @@ void main() {
     final container = ProviderContainer(
       overrides: [
         downloadHistoryProvider.overrideWith(() => history),
-        downloadHistoryBatchExistsProvider(
-          request,
-        ).overrideWith((ref) => const <String>{}),
+        downloadHistoryBatchExistsProvider(request)
+            .overrideWith((ref) => const <String>{}),
       ],
     );
     addTearDown(container.dispose);
@@ -458,9 +454,8 @@ void main() {
     final container = ProviderContainer(
       overrides: [
         downloadHistoryProvider.overrideWith(() => history),
-        downloadHistoryBatchExistsProvider(
-          request,
-        ).overrideWith((ref) => const <String>{}),
+        downloadHistoryBatchExistsProvider(request)
+            .overrideWith((ref) => const <String>{}),
       ],
     );
     addTearDown(container.dispose);

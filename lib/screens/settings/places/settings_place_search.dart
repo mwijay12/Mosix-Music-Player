@@ -34,8 +34,11 @@ import 'package:mosix/widgets/settings_part_scope.dart';
 typedef SettingsFound = ({SettingsPart part, String? target});
 
 /// Opens a place at a part of it, or at the row a search found.
-typedef SettingsPlaceOpener =
-    void Function(SettingsPlace place, {SettingsPart? part, String? target});
+typedef SettingsPlaceOpener = void Function(
+  SettingsPlace place, {
+  SettingsPart? part,
+  String? target,
+});
 
 /// Searches every option of Settings. The field grows out of [from], the
 /// button or field that was used.
@@ -587,10 +590,8 @@ class _SearchPageState extends ConsumerState<_SearchPage> {
                   header: true,
                   child: Text(
                     l10n.settingsSearchMostChanged,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      fontSize: 18,
-                      fontWeight: FontWeight.w700,
-                    ),
+                    style: Theme.of(context).textTheme.titleMedium
+                        ?.copyWith(fontSize: 18, fontWeight: FontWeight.w700),
                   ),
                 ),
               ),

@@ -251,8 +251,8 @@ class _ExploreStationCard extends ConsumerWidget {
 
   /// A stable hue per station so its card always looks the same.
   Color get _accent {
-    final hue = (station.name.codeUnits.fold<int>(0, (a, b) => a + b) * 37) %
-        360.0;
+    final hue =
+        (station.name.codeUnits.fold<int>(0, (a, b) => a + b) * 37) % 360.0;
     return HSLColor.fromAHSL(1, hue, 0.55, 0.42).toColor();
   }
 
@@ -446,7 +446,8 @@ class _CountrySection extends ConsumerWidget {
         children: [
           MediaSectionHeading(
             title: 'Browse by country',
-            onShowAll: () => pushPage<void>(context, (_) => const _AllCountriesPage()),
+            onShowAll: () =>
+                pushPage<void>(context, (_) => const _AllCountriesPage()),
           ),
           Padding(
             padding: EdgeInsets.symmetric(horizontal: inset),
@@ -549,23 +550,23 @@ class _ExploreChip extends StatelessWidget {
         decoration: BoxDecoration(
           color: scheme.surfaceContainerHighest,
           borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: scheme.outlineVariant.withValues(alpha: 0.5)),
+          border: Border.all(
+            color: scheme.outlineVariant.withValues(alpha: 0.5),
+          ),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
               label,
-              style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                fontWeight: FontWeight.w600,
-              ),
+              style: Theme.of(context).textTheme.labelLarge
+                  ?.copyWith(fontWeight: FontWeight.w600),
             ),
             const SizedBox(width: 6),
             Text(
               _compact(count),
-              style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                color: scheme.onSurfaceVariant,
-              ),
+              style: Theme.of(context).textTheme.labelSmall
+                  ?.copyWith(color: scheme.onSurfaceVariant),
             ),
           ],
         ),
@@ -601,10 +602,8 @@ class _PopularListSection extends ConsumerWidget {
       padding: EdgeInsets.symmetric(horizontal: inset),
       sliver: SliverList.builder(
         itemCount: stations.length,
-        itemBuilder: (context, index) => RadioStationTile(
-          station: stations[index],
-          among: stations,
-        ),
+        itemBuilder: (context, index) =>
+            RadioStationTile(station: stations[index], among: stations),
       ),
     );
   }
@@ -653,4 +652,3 @@ class _AllCountriesPage extends ConsumerWidget {
     );
   }
 }
-

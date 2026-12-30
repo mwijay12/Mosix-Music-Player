@@ -311,10 +311,8 @@ class _UprightBar extends StatelessWidget {
               child: Text(
                 title,
                 maxLines: 1,
-                style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                  fontSize: 23,
-                  fontWeight: FontWeight.w700,
-                ),
+                style: Theme.of(context).textTheme.titleLarge
+                    ?.copyWith(fontSize: 23, fontWeight: FontWeight.w700),
               ),
             ),
           ),

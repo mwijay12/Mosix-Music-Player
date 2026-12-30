@@ -463,9 +463,8 @@ class WeekPage extends RewindPage with RewindHeading {
 
   late final int _favorite = rewind.favoriteWeekday!;
   late final int _most = rewind.weekdayMilliseconds[_favorite]!;
-  late final String _day = DateFormat.EEEE(
-    tale.locale,
-  ).format(DateTime(2024, 1, _favorite));
+  late final String _day = DateFormat.EEEE(tale.locale)
+      .format(DateTime(2024, 1, _favorite));
   late final _initials = [
     // 1 January 2024 was a Monday.
     for (var day = 1; day <= 7; day++)

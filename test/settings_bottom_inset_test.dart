@@ -33,9 +33,8 @@ void main() {
             supportedLocales: AppLocalizations.supportedLocales,
             // Over every route, as the shell's chrome floats over a part too.
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(padding: const EdgeInsets.only(bottom: inset)),
+              data: MediaQuery.of(context)
+                  .copyWith(padding: const EdgeInsets.only(bottom: inset)),
               child: Stack(
                 fit: StackFit.expand,
                 children: [

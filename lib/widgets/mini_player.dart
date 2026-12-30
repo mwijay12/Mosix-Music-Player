@@ -561,9 +561,8 @@ class _MiniPlayerBodyState extends ConsumerState<_MiniPlayerBody>
               final style = widget.floating
                   ? _floatingTitleStyle(textTheme)
                   : textTheme.titleSmall;
-              final fontSize = MediaQuery.textScalerOf(
-                context,
-              ).scale(style?.fontSize ?? 16);
+              final fontSize = MediaQuery.textScalerOf(context)
+                  .scale(style?.fontSize ?? 16);
               return (
                 bounds: bounds,
                 fontSize: fontSize,
@@ -717,9 +716,8 @@ class _MiniPlayerBodyState extends ConsumerState<_MiniPlayerBody>
                       explicit:
                           parseExplicitFlag(mediaItem.extras?['explicit']) ==
                           true,
-                      style: _floatingTitleStyle(
-                        textTheme,
-                      ).copyWith(color: colorScheme.onSurface),
+                      style: _floatingTitleStyle(textTheme)
+                          .copyWith(color: colorScheme.onSurface),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),

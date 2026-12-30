@@ -297,9 +297,8 @@ void main() {
           desktop: desktop,
           brightness: brightness,
         );
-        final scheme = Theme.of(
-          tester.element(find.byType(HomeTab)),
-        ).colorScheme;
+        final scheme = Theme.of(tester.element(find.byType(HomeTab)))
+            .colorScheme;
         final artists = find.textContaining(RegExp(r'^Found artist \d$'));
         expect(artists, findsWidgets);
         final shapes = find.byWidgetPredicate(

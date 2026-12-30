@@ -267,9 +267,8 @@ void main() {
   for (final (name, backup, expected) in [
     (
       'a new backup',
-      const AppSettings(
-        librarySongTap: AppSettings.librarySongTapPlay,
-      ).toJson(),
+      const AppSettings(librarySongTap: AppSettings.librarySongTapPlay)
+          .toJson(),
       AppSettings.librarySongTapPlay,
     ),
     (

@@ -342,9 +342,9 @@ class _FilterRow extends ConsumerWidget {
                           AppIcon.adaptive(
                             Icons.chevron_right,
                             size: 13,
-                            color: Theme.of(
-                              context,
-                            ).colorScheme.onSurfaceVariant,
+                            color: Theme.of(context)
+                                .colorScheme
+                                .onSurfaceVariant,
                           ),
                         ],
                       ),

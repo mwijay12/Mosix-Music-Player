@@ -86,9 +86,8 @@ void main() {
               valueListenable: padding,
               child: child,
               builder: (context, value, child) => MediaQuery(
-                data: MediaQuery.of(
-                  context,
-                ).copyWith(padding: EdgeInsets.only(bottom: value)),
+                data: MediaQuery.of(context)
+                    .copyWith(padding: EdgeInsets.only(bottom: value)),
                 child: child!,
               ),
             ),

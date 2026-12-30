@@ -116,9 +116,8 @@ class LinkComputerPermissions {
 
   /// Whether [serverId] may do less than it may before the owner chooses.
   bool limited(String serverId, {bool phoneHost = false}) =>
-      !linkComputerEffective(
-        chosenFor(serverId, phoneHost: phoneHost),
-      ).containsAll(linkComputerDefaults(phoneHost: phoneHost));
+      !linkComputerEffective(chosenFor(serverId, phoneHost: phoneHost))
+          .containsAll(linkComputerDefaults(phoneHost: phoneHost));
 }
 
 /// Keeps [LinkComputerPermissions] in shared preferences. Tests pass
@@ -282,8 +281,10 @@ final linkComputerPermissionsProvider =
     );
 
 /// Whether the computer [serverId] may do [permission] on this phone.
-typedef LinkComputerAllows =
-    bool Function(String serverId, LinkPermission permission);
+typedef LinkComputerAllows = bool Function(
+  String serverId,
+  LinkPermission permission,
+);
 
 /// Reads [linkComputerPermissionsProvider] when a computer asks.
 LinkComputerAllows linkComputerAllowsFrom(Ref ref) =>

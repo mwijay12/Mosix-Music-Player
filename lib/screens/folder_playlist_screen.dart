@@ -261,9 +261,8 @@ class _FolderPlaylistScreenState extends ConsumerState<FolderPlaylistScreen> {
                         builder: (button) => CompactMenuPress(
                           builder: (context, onPressed) => AppIconButton(
                             icon: const Icon(Icons.more_horiz),
-                            tooltip: MaterialLocalizations.of(
-                              context,
-                            ).showMenuTooltip,
+                            tooltip: MaterialLocalizations.of(context)
+                                .showMenuTooltip,
                             onPressed: onPressed,
                           ),
                           onOpen: () => showHeaderMenu(

@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:sqflite/sqflite.dart';
 import 'package:path_provider/path_provider.dart';
@@ -421,8 +422,7 @@ class HistoryDatabase {
         batch.update(
           'history',
           {'cover_url': entry.value.cover},
-          where:
-              "id = ? AND file_path = ? AND (cover_url IS NULL OR TRIM(cover_url) = '')",
+          where: "id = ? AND file_path = ? AND (cover_url IS NULL OR TRIM(cover_url) = '')",
           whereArgs: [entry.key, entry.value.file],
         );
       }

@@ -347,9 +347,9 @@ void main() {
         expect(same, first);
         expect(identical(same.items, first.items), isTrue);
 
-        (container.read(localLibraryIndexRevisionProvider.notifier)
-                as _Revision)
-            .bumpForTest();
+        (container.read(
+          localLibraryIndexRevisionProvider.notifier,
+        ) as _Revision).bumpForTest();
         await _settle();
         expect(reloads, includeLocal ? 2 : 1);
 
@@ -473,9 +473,8 @@ void main() {
             1,
           ),
       ]);
-      final songs = await _container(
-        includeLocal: includeLocal,
-      ).read(shownSongsInLibraryProvider(shown).future);
+      final songs = await _container(includeLocal: includeLocal)
+          .read(shownSongsInLibraryProvider(shown).future);
       expect(
         [for (final song in songs) song.track.title],
         [if (includeLocal) 's0', 'd0'],

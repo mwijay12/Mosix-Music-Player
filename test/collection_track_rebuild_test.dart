@@ -317,9 +317,8 @@ void main() {
             await tester.tap(find.text('Song 0'));
             await tester.pumpAndSettle();
             expect(table().markedRow?.value, rows.first.id);
-            final scroll = Scrollable.of(
-              tester.element(find.text('Song 0')),
-            ).position;
+            final scroll = Scrollable.of(tester.element(find.text('Song 0')))
+                .position;
             scroll.jumpTo(8000);
             await tester.pumpAndSettle();
             expect(find.text('Song 0'), findsNothing);

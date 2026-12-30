@@ -77,9 +77,8 @@ void main() {
 
     setUp(() async {
       directory = await Directory.systemTemp.createTemp('dlna-test-');
-      final file = await File(
-        '${directory.path}/private.flac',
-      ).writeAsBytes(bytes);
+      final file = await File('${directory.path}/private.flac')
+          .writeAsBytes(bytes);
       final track = song(file.path, number: 2)!;
       final catalog = DlnaCatalog([
         track,

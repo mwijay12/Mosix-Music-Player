@@ -167,9 +167,8 @@ class DeviceTransfer {
             final header = '#EXTM3U\n#MOSIX:$key\n';
             final content = M3uPlaylistService.buildM3u8Content(entries);
             final extension = preset.playlistExtension;
-            final file = await File(
-              p.join(temp.path, 'list.$extension'),
-            ).writeAsString(content.replaceFirst('#EXTM3U\n', header));
+            final file = await File(p.join(temp.path, 'list.$extension'))
+                .writeAsString(content.replaceFirst('#EXTM3U\n', header));
             final saved = await _publish(
               file,
               '$_playlistDir${_name(list.title)}',

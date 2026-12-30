@@ -49,9 +49,8 @@ void main() {
           theme: look.theme,
           themeAnimationDuration: Duration.zero,
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(textScaler: TextScaler.linear(look.text)),
+            data: MediaQuery.of(context)
+                .copyWith(textScaler: TextScaler.linear(look.text)),
             child: child!,
           ),
           home: Scaffold(

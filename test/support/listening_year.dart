@@ -149,9 +149,8 @@ ListeningChart listeningChartOf(
     },
     beforeMilliseconds: first == null || first.isAfter(before.start)
         ? null
-        : ListeningSummary.fromRows(
-            within(before.start, before.end),
-          ).milliseconds,
+        : ListeningSummary.fromRows(within(before.start, before.end))
+              .milliseconds,
     firstDay: first,
     hasRewind: hasRewind && rows.isNotEmpty,
   );

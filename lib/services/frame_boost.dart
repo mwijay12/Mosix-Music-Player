@@ -236,14 +236,13 @@ void startFrameBoost() {
     },
   );
   _running = boost;
-  const MethodChannel('com.zuancrisp.mosix/frame_boost').setMethodCallHandler((
-    call,
-  ) async {
-    if (call.method != 'allow') return;
-    // Only Android 13 and later sends this.
-    if (!asked) _supported.value = asked = true;
-    boost.allow(call.arguments == true);
-  });
+  const MethodChannel('com.zuancrisp.mosix/frame_boost')
+      .setMethodCallHandler((call) async {
+        if (call.method != 'allow') return;
+        // Only Android 13 and later sends this.
+        if (!asked) _supported.value = asked = true;
+        boost.allow(call.arguments == true);
+      });
   WidgetsBinding.instance.addObserver(_BackPress(boost));
 }
 

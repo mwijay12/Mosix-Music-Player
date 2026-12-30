@@ -173,70 +173,63 @@ void main() {
     },
   );
 
-  test(
-    'delayed settings load gates startup, install, upgrade, and repository init',
-    () async {
-      SharedPreferences.setMockInitialValues({});
-      final settings = _DelayedSettingsNotifier();
-      final notifier = _DelayedExtensionNotifier();
-      final container = ProviderContainer(
-        overrides: [
-          extensionProvider.overrideWith(() => notifier),
-          settingsProvider.overrideWith(() => settings),
-        ],
-      );
-      addTearDown(container.dispose);
-      container.read(extensionProvider);
-      final calls = <String>[];
-      messenger.setMockMethodCallHandler(backend, (call) async {
-        calls.add(call.method);
-        return {
-          'name': 'example-extension',
-          'display_name': 'Example',
-          'version': '1.0.0',
-        };
-      });
+  test('delayed settings load gates startup, install, upgrade, and repository init', () async {
+    SharedPreferences.setMockInitialValues({});
+    final settings = _DelayedSettingsNotifier();
+    final notifier = _DelayedExtensionNotifier();
+    final container = ProviderContainer(
+      overrides: [
+        extensionProvider.overrideWith(() => notifier),
+        settingsProvider.overrideWith(() => settings),
+      ],
+    );
+    addTearDown(container.dispose);
+    container.read(extensionProvider);
+    final calls = <String>[];
+    messenger.setMockMethodCallHandler(backend, (call) async {
+      calls.add(call.method);
+      return {
+        'name': 'example-extension',
+        'display_name': 'Example',
+        'version': '1.0.0',
+      };
+    });
 
-      final startup = notifier.ensureInitialized();
-      final install = notifier.installExtension(
-        '/cache/example-extension.sflx',
-      );
-      final upgrade = notifier.upgradeExtension(
-        '/cache/example-extension.sflx',
-      );
-      final repository = container
-          .read(repoProvider.notifier)
-          .initialize('/cache/store');
-      await Future<void>.delayed(Duration.zero);
+    final startup = notifier.ensureInitialized();
+    final install = notifier.installExtension('/cache/example-extension.sflx');
+    final upgrade = notifier.upgradeExtension('/cache/example-extension.sflx');
+    final repository = container
+        .read(repoProvider.notifier)
+        .initialize('/cache/store');
+    await Future<void>.delayed(Duration.zero);
 
-      expect(settings._loads, 1);
-      expect(notifier._initializations, 0);
-      expect(notifier._started.isCompleted, isFalse);
-      expect(calls, isEmpty);
+    expect(settings._loads, 1);
+    expect(notifier._initializations, 0);
+    expect(notifier._started.isCompleted, isFalse);
+    expect(calls, isEmpty);
 
-      settings.complete();
-      await notifier._started.future;
-      expect(notifier._initializations, 1);
-      expect(calls, isEmpty);
+    settings.complete();
+    await notifier._started.future;
+    expect(notifier._initializations, 1);
+    expect(calls, isEmpty);
 
-      notifier._ready.complete();
-      await startup;
-      expect(await install, isTrue);
-      expect(await upgrade, isTrue);
-      await repository;
-      expect(container.read(repoProvider).isInitialized, isTrue);
-      expect(settings._loads, 1);
-      expect(notifier._initializations, 1);
-      expect(
-        calls,
-        containsAll([
-          'loadExtensionFromPath',
-          'upgradeExtension',
-          'initExtensionRepo',
-        ]),
-      );
-    },
-  );
+    notifier._ready.complete();
+    await startup;
+    expect(await install, isTrue);
+    expect(await upgrade, isTrue);
+    await repository;
+    expect(container.read(repoProvider).isInitialized, isTrue);
+    expect(settings._loads, 1);
+    expect(notifier._initializations, 1);
+    expect(
+      calls,
+      containsAll([
+        'loadExtensionFromPath',
+        'upgradeExtension',
+        'initExtensionRepo',
+      ]),
+    );
+  });
 
   test('startup, install and upgrade wait for one initialization', () async {
     SharedPreferences.setMockInitialValues({});
@@ -435,93 +428,84 @@ void main() {
     },
   );
 
-  test(
-    'download and metadata priorities recover after all providers were disabled',
-    () async {
-      const saved = ['example-b', 'example-a'];
-      SharedPreferences.setMockInitialValues({
-        'provider_priority': jsonEncode(saved),
-        'metadata_provider_priority': jsonEncode(saved),
-      });
-      final notifier = _PriorityExtensionNotifier();
-      final container = ProviderContainer(
-        overrides: [extensionProvider.overrideWith(() => notifier)],
-      );
-      addTearDown(container.dispose);
-      final enabled = {'example-a': true, 'example-b': true};
-      final priorities = <List<String>>[];
-      final metadata = <List<String>>[];
-      messenger.setMockMethodCallHandler(backend, (call) async {
-        switch (call.method) {
-          case 'getInstalledExtensions':
-            return jsonEncode([
-              for (final entry in enabled.entries)
-                {
-                  'id': entry.key,
-                  'enabled': entry.value,
-                  'has_download_provider': true,
-                  'has_metadata_provider': true,
-                  'search_behavior': {
-                    'enabled': true,
-                    'primary': entry.key == 'example-c',
-                  },
+  test('download and metadata priorities recover after all providers were disabled', () async {
+    const saved = ['example-b', 'example-a'];
+    SharedPreferences.setMockInitialValues({
+      'provider_priority': jsonEncode(saved),
+      'metadata_provider_priority': jsonEncode(saved),
+    });
+    final notifier = _PriorityExtensionNotifier();
+    final container = ProviderContainer(
+      overrides: [extensionProvider.overrideWith(() => notifier)],
+    );
+    addTearDown(container.dispose);
+    final enabled = {'example-a': true, 'example-b': true};
+    final priorities = <List<String>>[];
+    final metadata = <List<String>>[];
+    messenger.setMockMethodCallHandler(backend, (call) async {
+      switch (call.method) {
+        case 'getInstalledExtensions':
+          return jsonEncode([
+            for (final entry in enabled.entries)
+              {
+                'id': entry.key,
+                'enabled': entry.value,
+                'has_download_provider': true,
+                'has_metadata_provider': true,
+                'search_behavior': {
+                  'enabled': true,
+                  'primary': entry.key == 'example-c',
                 },
-            ]);
-          case 'setProviderPriority':
-          case 'setMetadataProviderPriority':
-            final args = call.arguments as Map;
-            final target = call.method == 'setProviderPriority'
-                ? priorities
-                : metadata;
-            target.add(
-              (jsonDecode(args['priority'] as String) as List).cast<String>(),
-            );
-          case 'setExtensionEnabled':
-            final args = call.arguments as Map;
-            enabled[args['extension_id'] as String] = args['enabled'] as bool;
-        }
-        return null;
-      });
-
-      await container.read(settingsProvider.notifier).ensureLoaded();
-      container.read(extensionProvider);
-      await notifier.loadInitialPriority();
-      expect(priorities, [saved]);
-      expect(metadata, [saved]);
-      expect(container.read(settingsProvider).searchProvider, isNull);
-      container.read(settingsProvider.notifier).setSearchProvider('example-a');
-      await notifier.refreshExtensions();
-      expect(container.read(settingsProvider).searchProvider, 'example-a');
-      for (final id in saved) {
-        await notifier.setExtensionEnabled(id, false);
+              },
+          ]);
+        case 'setProviderPriority':
+        case 'setMetadataProviderPriority':
+          final args = call.arguments as Map;
+          final target = call.method == 'setProviderPriority'
+              ? priorities
+              : metadata;
+          target.add(
+            (jsonDecode(args['priority'] as String) as List).cast<String>(),
+          );
+        case 'setExtensionEnabled':
+          final args = call.arguments as Map;
+          enabled[args['extension_id'] as String] = args['enabled'] as bool;
       }
-      expect(priorities.last, isEmpty);
-      expect(metadata.last, isEmpty);
-      expect(container.read(settingsProvider).searchProvider, isNull);
-      await notifier.setExtensionEnabled('example-b', true);
-      expect(priorities.last, ['example-b']);
-      expect(metadata.last, ['example-b']);
+      return null;
+    });
 
-      enabled['example-c'] = true;
-      await notifier.refreshExtensions();
-      const updated = ['example-b', 'example-c'];
-      expect(priorities.last, updated);
-      expect(notifier.state.providerPriority, updated);
-      expect(metadata.last, updated);
-      expect(notifier.state.metadataProviderPriority, updated);
-      expect(container.read(settingsProvider).searchProvider, isNull);
-      expect(
-        resolveSearchExtension(notifier.state.extensions)?.id,
-        'example-c',
-      );
-      final prefs = await SharedPreferences.getInstance();
-      expect(jsonDecode(prefs.getString('provider_priority')!), updated);
-      expect(
-        jsonDecode(prefs.getString('metadata_provider_priority')!),
-        updated,
-      );
-    },
-  );
+    await container.read(settingsProvider.notifier).ensureLoaded();
+    container.read(extensionProvider);
+    await notifier.loadInitialPriority();
+    expect(priorities, [saved]);
+    expect(metadata, [saved]);
+    expect(container.read(settingsProvider).searchProvider, isNull);
+    container.read(settingsProvider.notifier).setSearchProvider('example-a');
+    await notifier.refreshExtensions();
+    expect(container.read(settingsProvider).searchProvider, 'example-a');
+    for (final id in saved) {
+      await notifier.setExtensionEnabled(id, false);
+    }
+    expect(priorities.last, isEmpty);
+    expect(metadata.last, isEmpty);
+    expect(container.read(settingsProvider).searchProvider, isNull);
+    await notifier.setExtensionEnabled('example-b', true);
+    expect(priorities.last, ['example-b']);
+    expect(metadata.last, ['example-b']);
+
+    enabled['example-c'] = true;
+    await notifier.refreshExtensions();
+    const updated = ['example-b', 'example-c'];
+    expect(priorities.last, updated);
+    expect(notifier.state.providerPriority, updated);
+    expect(metadata.last, updated);
+    expect(notifier.state.metadataProviderPriority, updated);
+    expect(container.read(settingsProvider).searchProvider, isNull);
+    expect(resolveSearchExtension(notifier.state.extensions)?.id, 'example-c');
+    final prefs = await SharedPreferences.getInstance();
+    expect(jsonDecode(prefs.getString('provider_priority')!), updated);
+    expect(jsonDecode(prefs.getString('metadata_provider_priority')!), updated);
+  });
 
   for (final hasWorkingExtension in [false, true]) {
     test('native package load errors stay visible and recover on retry '

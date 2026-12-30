@@ -358,9 +358,8 @@ void main() {
         ['君の名前'],
       );
       expect(
-        linesNeedingAiRomanization(
-          _lyrics([_line(1, 'สวัสดี')]),
-        ).map((line) => line.text),
+        linesNeedingAiRomanization(_lyrics([_line(1, 'สวัสดี')]))
+            .map((line) => line.text),
         ['สวัสดี'],
       );
       expect(lyricsNeedPinyin(_lyrics([_line(1, '我爱你')])), isTrue);

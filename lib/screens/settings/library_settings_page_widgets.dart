@@ -60,9 +60,8 @@ class _LibrarySourceSettingsItem extends StatelessWidget {
     if (diff.inHours < 1) return context.l10n.timeMinutesAgo(diff.inMinutes);
     if (diff.inDays < 1) return context.l10n.timeHoursAgo(diff.inHours);
     if (diff.inDays < 7) return context.l10n.dateDaysAgo(diff.inDays);
-    return DateFormat.yMMMd(
-      Localizations.localeOf(context).toLanguageTag(),
-    ).format(value);
+    return DateFormat.yMMMd(Localizations.localeOf(context).toLanguageTag())
+        .format(value);
   }
 
   Future<void> _showActions(BuildContext context) async {
@@ -773,9 +772,8 @@ class _ScanProgressTile extends StatelessWidget {
                       isPaused
                           ? context.l10n.libraryScanPaused
                           : context.l10n.libraryScanning,
-                      style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                        fontWeight: FontWeight.w500,
-                      ),
+                      style: Theme.of(context).textTheme.bodyLarge
+                          ?.copyWith(fontWeight: FontWeight.w500),
                     ),
                     Text(
                       isFinalizing
@@ -786,9 +784,8 @@ class _ScanProgressTile extends StatelessWidget {
                               totalFiles,
                             )
                           : context.l10n.libraryScanning,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colorScheme.onSurfaceVariant),
                     ),
                   ],
                 ),
@@ -823,9 +820,8 @@ class _ScanProgressTile extends StatelessWidget {
             const SizedBox(height: 4),
             Text(
               currentFile!,
-              style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: colorScheme.onSurfaceVariant,
-              ),
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: colorScheme.onSurfaceVariant),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
             ),
@@ -868,9 +864,8 @@ class _ArtworkProgressTile extends StatelessWidget {
                   children: [
                     Text(
                       context.l10n.libraryFindArtworkRunning,
-                      style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                        fontWeight: FontWeight.w500,
-                      ),
+                      style: Theme.of(context).textTheme.bodyLarge
+                          ?.copyWith(fontWeight: FontWeight.w500),
                     ),
                     if (stopping || total > 0)
                       Text(
@@ -880,9 +875,8 @@ class _ArtworkProgressTile extends StatelessWidget {
                                 done,
                                 total,
                               ),
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
-                        ),
+                        style: Theme.of(context).textTheme.bodySmall
+                            ?.copyWith(color: colorScheme.onSurfaceVariant),
                       ),
                   ],
                 ),

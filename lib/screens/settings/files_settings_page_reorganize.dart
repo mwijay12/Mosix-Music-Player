@@ -299,9 +299,8 @@ class _ReorganizePlan extends StatelessWidget {
       fontFamily: 'monospace',
       color: colorScheme.onSurfaceVariant,
     );
-    final arrowSize = MediaQuery.textScalerOf(
-      context,
-    ).scale(pathStyle?.fontSize ?? 12);
+    final arrowSize = MediaQuery.textScalerOf(context)
+        .scale(pathStyle?.fontSize ?? 12);
     final notes = <String>[
       if (plan.alreadyOrganized > 0)
         l10n.reorganizeLibraryAlreadyOrganized(plan.alreadyOrganized),

@@ -367,9 +367,8 @@ extension _DeskFlow on _OnboardingFlowState {
                       : const Duration(milliseconds: 220),
                   child: IconButton(
                     onPressed: _index == 0 ? null : _back,
-                    tooltip: MaterialLocalizations.of(
-                      context,
-                    ).backButtonTooltip,
+                    tooltip: MaterialLocalizations.of(context)
+                        .backButtonTooltip,
                     color: ink,
                     iconSize: 26,
                     icon: const Icon(Icons.arrow_back),

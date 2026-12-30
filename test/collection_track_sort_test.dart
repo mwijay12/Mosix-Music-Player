@@ -312,11 +312,9 @@ void main() {
       (tester) async {
         await _open(tester, mosix: mosix, mode: LibraryTracksFolderMode.loved);
         final page = find.byType(LibraryTracksFolderScreen);
-        final collections =
-            ProviderScope.containerOf(
-                  tester.element(page),
-                ).read(libraryCollectionsProvider.notifier)
-                as _Collections;
+        final collections = ProviderScope.containerOf(
+          tester.element(page),
+        ).read(libraryCollectionsProvider.notifier) as _Collections;
         final after = find.text('Apple 2');
         final rest = tester.getTopLeft(after).dy;
         final step = rest - tester.getTopLeft(find.text('apple 10')).dy;

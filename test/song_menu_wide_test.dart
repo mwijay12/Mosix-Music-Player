@@ -151,9 +151,8 @@ void main() {
           supportedLocales: AppLocalizations.supportedLocales,
           theme: AppTheme.dark(),
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: still ? true : null),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: still ? true : null),
             child: Directionality(textDirection: direction, child: child!),
           ),
           home: Scaffold(

@@ -54,9 +54,9 @@ class FavoriteArtistsScreen extends ConsumerWidget {
         ? null
         : extensionNames[artist.providerId] ?? artist.providerId!;
 
-    void openReleases() => Navigator.of(
-      context,
-    ).push(slidePageRoute<void>(page: const WeeklyReleasesScreen()));
+    void openReleases() =>
+        Navigator.of(context)
+            .push(slidePageRoute<void>(page: const WeeklyReleasesScreen()));
 
     if (mosix && isDesktopPlatform) {
       return Scaffold(

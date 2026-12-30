@@ -141,9 +141,8 @@ class _Words extends StatelessWidget {
                               overflow: words.textLines == null
                                   ? null
                                   : TextOverflow.ellipsis,
-                              style: promptMessageStyle(
-                                context,
-                              )?.copyWith(fontFeatures: _figures),
+                              style: promptMessageStyle(context)
+                                  ?.copyWith(fontFeatures: _figures),
                             ),
                           ],
                         ],
@@ -188,9 +187,8 @@ class _Words extends StatelessWidget {
           child: actions.isEmpty
               ? const SizedBox.shrink()
               : StepSwap(
-                  value: [
-                    for (final action in actions) action.label,
-                  ].join('\n'),
+                  value: [for (final action in actions) action.label]
+                      .join('\n'),
                   step: 0,
                   alignment: AlignmentDirectional.bottomEnd,
                   child: shape.stacks || !_fitSideBySide(context)
@@ -240,9 +238,8 @@ class _Words extends StatelessWidget {
 }
 
 double _labelWidth(BuildContext context, String label, double size) {
-  final style = Theme.of(
-    context,
-  ).textTheme.labelLarge?.copyWith(fontSize: size, fontWeight: FontWeight.w600);
+  final style = Theme.of(context).textTheme.labelLarge
+      ?.copyWith(fontSize: size, fontWeight: FontWeight.w600);
   final painter = TextPainter(
     text: TextSpan(text: label, style: style),
     textDirection: Directionality.of(context),
@@ -421,9 +418,8 @@ class _CompactWords extends StatelessWidget {
                 ),
               ),
               StepSwap(
-                value: [
-                  for (final action in words.actions) action.label,
-                ].join('\n'),
+                value: [for (final action in words.actions) action.label]
+                    .join('\n'),
                 step: 0,
                 alignment: AlignmentDirectional.bottomEnd,
                 child: Align(

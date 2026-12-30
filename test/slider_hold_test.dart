@@ -147,9 +147,8 @@ Future<void> _host(
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: reducedMotion),
             child: child!,
           ),
           home: Scaffold(body: child),

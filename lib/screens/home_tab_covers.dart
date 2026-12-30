@@ -287,8 +287,10 @@ class _HomeHeaderChip extends StatelessWidget {
   static const _gap = 8.0;
   static const _end = 14.0;
 
-  static TextStyle? _style(BuildContext context) =>
-      Theme.of(context).textTheme.labelLarge?.copyWith(
+  static TextStyle? _style(BuildContext context) => Theme.of(context)
+      .textTheme
+      .labelLarge
+      ?.copyWith(
         fontSize: 13,
         height: 18 / 13,
         fontWeight: FontWeight.w600,

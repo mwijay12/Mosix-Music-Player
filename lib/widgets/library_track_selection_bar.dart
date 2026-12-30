@@ -343,9 +343,8 @@ class LibraryTrackSelectionBar extends StatelessWidget {
                       fontSize: 11,
                       color: colorScheme.onSurfaceVariant,
                     )
-                  : Theme.of(context).textTheme.labelLarge?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                  : Theme.of(context).textTheme.labelLarge
+                        ?.copyWith(color: colorScheme.onSurfaceVariant),
             ),
           ),
         // The refreshed bar groups actions itself in the More sheet.

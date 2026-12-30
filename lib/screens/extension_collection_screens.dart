@@ -1,4 +1,5 @@
 import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:mosix/theme/app_tokens.dart';
 import 'package:mosix/theme/mosix_theme.dart';
@@ -165,9 +166,8 @@ class _LoadingOrErrorScaffold extends StatelessWidget {
           // Material sets the artist line in bodyLarge, Mosix in bodyMedium.
           final textTheme = Theme.of(context).textTheme;
           final line = context.isMosix ? null : textTheme.bodyLarge;
-          final fontSize = MediaQuery.textScalerOf(
-            context,
-          ).scale(line?.fontSize ?? context.tokens.headerSubtitleSize);
+          final fontSize = MediaQuery.textScalerOf(context)
+              .scale(line?.fontSize ?? context.tokens.headerSubtitleSize);
           final lineHeight =
               line?.height ?? textTheme.bodyMedium?.height ?? 1.4;
           if (subtitle != null) {
@@ -635,9 +635,8 @@ class _ArtistLoadingScaffold extends StatelessWidget {
                     child: Center(
                       child: HeaderCircleButton(
                         icon: Icons.arrow_back,
-                        tooltip: MaterialLocalizations.of(
-                          context,
-                        ).backButtonTooltip,
+                        tooltip: MaterialLocalizations.of(context)
+                            .backButtonTooltip,
                         onPressed: () => Navigator.pop(context),
                       ),
                     ),

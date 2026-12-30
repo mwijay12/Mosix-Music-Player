@@ -195,16 +195,14 @@ class _SongVerdictLineState extends State<SongVerdictLine>
               children: [
                 RollingWords(
                   shown.title,
-                  style: SongTextStyles.value(
-                    context,
-                  ).copyWith(fontWeight: FontWeight.w700),
+                  style: SongTextStyles.value(context)
+                      .copyWith(fontWeight: FontWeight.w700),
                 ),
                 if (shown.body case final body?)
                   RollingWords(
                     body,
-                    style: SongTextStyles.label(
-                      context,
-                    ).copyWith(fontSize: 13.5, height: 18.5 / 13.5),
+                    style: SongTextStyles.label(context)
+                        .copyWith(fontSize: 13.5, height: 18.5 / 13.5),
                   ),
               ],
             ),

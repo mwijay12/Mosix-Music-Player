@@ -343,9 +343,8 @@ class _HomeIncompleteAlbumsPage extends ConsumerWidget {
             unawaited(
               ref
                   .read(
-                    libraryBrowseProvider(
-                      _homeIncompleteAlbumsRequest,
-                    ).notifier,
+                    libraryBrowseProvider(_homeIncompleteAlbumsRequest)
+                        .notifier,
                   )
                   .loadMore(),
             );

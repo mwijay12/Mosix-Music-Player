@@ -248,9 +248,8 @@ Future<ProviderContainer> _pump(
         home: directional
             ? Builder(
                 builder: (context) => MediaQuery(
-                  data: MediaQuery.of(
-                    context,
-                  ).copyWith(navigationMode: NavigationMode.directional),
+                  data: MediaQuery.of(context)
+                      .copyWith(navigationMode: NavigationMode.directional),
                   child: home,
                 ),
               )
@@ -288,9 +287,9 @@ List<Map<String, dynamic>> _answerFeed(
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(channel, (call) async {
     if (call.method != 'getExtensionHomeFeed') return null;
-    final options =
-        jsonDecode((call.arguments as Map)['options'] as String)
-            as Map<String, dynamic>;
+    final options = jsonDecode(
+      (call.arguments as Map)['options'] as String,
+    ) as Map<String, dynamic>;
     sent.add(options);
     return jsonEncode(answer(options['section'] as String?));
   });

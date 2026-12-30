@@ -562,9 +562,8 @@ void main() {
         size: size,
         wrapPlayer: (player) => Builder(
           builder: (context) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(textScaler: TextScaler.linear(textScale)),
+            data: MediaQuery.of(context)
+                .copyWith(textScaler: TextScaler.linear(textScale)),
             child: player,
           ),
         ),
@@ -1333,9 +1332,8 @@ void main() {
 
     // A new answer, as when a song changes or the player opens again.
     video = 'file:///two.mp4';
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).invalidate(playerMotionArtworkProvider);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .invalidate(playerMotionArtworkProvider);
     await settlePlayer(tester);
     expect(backdropVideo(), 'file:///two.mp4');
     expect(player(), same(before));
@@ -2249,9 +2247,8 @@ void main() {
           playbackEvents: playbackEvents.stream,
           wrapPlayer: (player) => Builder(
             builder: (context) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(context)
+                  .copyWith(disableAnimations: reducedMotion),
               child: player,
             ),
           ),
@@ -2323,9 +2320,9 @@ void main() {
     );
     mediaItems.add(item('first'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setPlayerCoverStyle('fullscreen');
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setPlayerCoverStyle('fullscreen');
     await settlePlayer(tester);
     final background = tester.widget<MosixPlayerBackground>(
       find.byType(MosixPlayerBackground),
@@ -2377,9 +2374,8 @@ void main() {
     // The sample's own result is driven below instead.
     MosixArtworkContrast.debugReadback = (_, _) => Completer<ui.Image>().future;
     addTearDown(() => MosixArtworkContrast.debugReadback = null);
-    final song = item(
-      'first',
-    ).copyWith(artUri: Uri.parse('file:///covers/remembered-dim.jpg'));
+    final song = item('first')
+        .copyWith(artUri: Uri.parse('file:///covers/remembered-dim.jpg'));
     Future<void> open() async {
       await pumpNowPlaying(
         tester,
@@ -2388,9 +2384,9 @@ void main() {
       );
       mediaItems.add(song);
       await settlePlayer(tester);
-      ProviderScope.containerOf(
-        tester.element(find.byType(NowPlayingScreen)),
-      ).read(settingsProvider.notifier).setPlayerCoverStyle('fullscreen');
+      ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+          .read(settingsProvider.notifier)
+          .setPlayerCoverStyle('fullscreen');
       await settlePlayer(tester);
     }
 
@@ -2425,9 +2421,9 @@ void main() {
       mediaItems.add(item('first'));
       await settlePlayer(tester);
       if (fullScreen) {
-        ProviderScope.containerOf(
-          tester.element(find.byType(NowPlayingScreen)),
-        ).read(settingsProvider.notifier).setPlayerCoverStyle('fullscreen');
+        ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+            .read(settingsProvider.notifier)
+            .setPlayerCoverStyle('fullscreen');
         await settlePlayer(tester);
       }
       final covers = find.byType(MosixPlayerArtwork);
@@ -2575,9 +2571,8 @@ void main() {
             controller: controller,
             wrapPlayer: (player) => Builder(
               builder: (context) => MediaQuery(
-                data: MediaQuery.of(
-                  context,
-                ).copyWith(disableAnimations: reducedMotion),
+                data: MediaQuery.of(context)
+                    .copyWith(disableAnimations: reducedMotion),
                 child: player,
               ),
             ),
@@ -2801,9 +2796,8 @@ void main() {
   ) async {
     await pumpNowPlaying(
       tester,
-      theme: MosixTheme.build(
-        Brightness.dark,
-      ).copyWith(platform: TargetPlatform.android),
+      theme: MosixTheme.build(Brightness.dark)
+          .copyWith(platform: TargetPlatform.android),
       size: const Size(900, 420),
     );
     mediaItems.add(item('first'));
@@ -2999,9 +2993,8 @@ void main() {
           playback: PlaybackState(playing: true),
           wrapPlayer: (player) => Builder(
             builder: (context) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(context)
+                  .copyWith(disableAnimations: reducedMotion),
               child: player,
             ),
           ),
@@ -3230,9 +3223,8 @@ void main() {
           playback: PlaybackState(playing: playing),
           wrapPlayer: (player) => Builder(
             builder: (context) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(accessibleNavigation: accessible),
+              data: MediaQuery.of(context)
+                  .copyWith(accessibleNavigation: accessible),
               child: player,
             ),
           ),
@@ -3396,9 +3388,9 @@ void main() {
     await tester.pump(const Duration(seconds: 6));
     expect(toggle.hitTestable(), findsOneWidget);
 
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setLandscapeLyricsArtwork(true);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setLandscapeLyricsArtwork(true);
     await tester.pump();
     await tester.pump(const Duration(seconds: 5));
     await settlePlayer(tester);
@@ -3508,9 +3500,9 @@ void main() {
         );
         mediaItems.add(item('many'));
         await settlePlayer(tester);
-        ProviderScope.containerOf(
-          tester.element(find.byType(NowPlayingScreen)),
-        ).read(settingsProvider.notifier).setLandscapeLyricsArtwork(true);
+        ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+            .read(settingsProvider.notifier)
+            .setLandscapeLyricsArtwork(true);
         await settlePlayer(tester);
         final toggle = find.byKey(const ValueKey('material-lyrics-toggle'));
         await tester.tap(toggle);
@@ -3567,9 +3559,9 @@ void main() {
     );
     mediaItems.add(item('many'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setLandscapeLyricsArtwork(true);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setLandscapeLyricsArtwork(true);
     await settlePlayer(tester);
     final lyricsToggle = find.byKey(const ValueKey('material-lyrics-toggle'));
     final minimize = find.byKey(const ValueKey('now-playing-minimize'));
@@ -3765,9 +3757,8 @@ void main() {
             valueListenable: accessibility,
             child: player,
             builder: (context, accessible, child) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(accessibleNavigation: accessible),
+              data: MediaQuery.of(context)
+                  .copyWith(accessibleNavigation: accessible),
               child: child!,
             ),
           ),
@@ -3908,9 +3899,9 @@ void main() {
       );
       expect(tester.widget<MosixGlassPanel>(glass.first).strongTint, isFalse);
       expect(
-        Theme.of(
-          tester.element(glass.first),
-        ).extension<MosixTheme>()?.chromeSurface,
+        Theme.of(tester.element(glass.first))
+            .extension<MosixTheme>()
+            ?.chromeSurface,
         isNull,
       );
       expect(
@@ -3988,9 +3979,8 @@ void main() {
     };
     await pumpNowPlaying(
       tester,
-      theme: MosixTheme.build(
-        Brightness.dark,
-      ).copyWith(platform: TargetPlatform.android),
+      theme: MosixTheme.build(Brightness.dark)
+          .copyWith(platform: TargetPlatform.android),
       size: const Size(393, 852),
     );
     mediaItems.add(item('first'));
@@ -4795,9 +4785,9 @@ void main() {
     mediaItems.add(item('first'));
     await settlePlayer(tester);
     // The card; full screen also draws the cover behind the player.
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setPlayerCoverStyle('default');
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setPlayerCoverStyle('default');
     await settlePlayer(tester);
     mediaItems.add(item('second'));
     await completeLyrics(tester);
@@ -4821,9 +4811,9 @@ void main() {
     await pumpNowPlaying(tester, theme: AppTheme.dark());
     mediaItems.add(item('first'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setPlayerShowLyricSnippet(true);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setPlayerShowLyricSnippet(true);
     await settlePlayer(tester);
     final line = find.descendant(
       of: find.byType(MaterialPlayerLayout),
@@ -5044,9 +5034,8 @@ void main() {
       playbackEvents: playbackEvents.stream,
     );
     mediaItems.add(
-      item(
-        'first',
-      ).copyWith(duration: const Duration(seconds: 180, milliseconds: 600)),
+      item('first')
+          .copyWith(duration: const Duration(seconds: 180, milliseconds: 600)),
     );
 
     Future<void> positionAt(int milliseconds) async {
@@ -5216,17 +5205,16 @@ void main() {
       coverScreenBars(tester);
       await pumpNowPlaying(
         tester,
-        theme: MosixTheme.build(
-          Brightness.dark,
-        ).copyWith(platform: TargetPlatform.android),
+        theme: MosixTheme.build(Brightness.dark)
+            .copyWith(platform: TargetPlatform.android),
         size: size,
       );
       mediaItems.add(item('first'));
       await settlePlayer(tester);
       // The full screen cover style has no room here either.
-      ProviderScope.containerOf(
-        tester.element(find.byType(NowPlayingScreen)),
-      ).read(settingsProvider.notifier).setPlayerCoverStyle('fullscreen');
+      ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+          .read(settingsProvider.notifier)
+          .setPlayerCoverStyle('fullscreen');
       await settlePlayer(tester);
       expect(tester.takeException(), isNull);
 
@@ -5296,9 +5284,9 @@ void main() {
       mediaItems.add(item('first'));
       await settlePlayer(tester);
       // The full screen cover style has no room here either.
-      ProviderScope.containerOf(
-        tester.element(find.byType(NowPlayingScreen)),
-      ).read(settingsProvider.notifier).setPlayerCoverStyle('fullscreen');
+      ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+          .read(settingsProvider.notifier)
+          .setPlayerCoverStyle('fullscreen');
       await settlePlayer(tester);
       expect(tester.takeException(), isNull);
       expect(find.byType(Hero), findsOneWidget);
@@ -5493,9 +5481,9 @@ void main() {
     );
     mediaItems.add(item('first'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setFullScreenMotionArtwork(true);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setFullScreenMotionArtwork(true);
     await settlePlayer(tester);
     final artwork = find.descendant(
       of: find.byType(MosixPlayerBackground),
@@ -5546,9 +5534,9 @@ void main() {
               body: Align(
                 alignment: Alignment.bottomLeft,
                 child: TextButton(
-                  onPressed: () => Navigator.of(
-                    context,
-                  ).push(NowPlayingRoute(child: playerScreen())),
+                  onPressed: () =>
+                      Navigator.of(context)
+                          .push(NowPlayingRoute(child: playerScreen())),
                   child: const Hero(
                     tag: kNowPlayingArtworkHeroTag,
                     child: SizedBox.square(dimension: 38, child: Text('Open')),
@@ -6421,9 +6409,8 @@ void main() {
       await settlePlayer(tester);
 
       await tester.tap(
-        findAppIcon(
-          mosix ? CupertinoIcons.ellipsis : Icons.more_vert,
-        ).hitTestable(),
+        findAppIcon(mosix ? CupertinoIcons.ellipsis : Icons.more_vert)
+            .hitTestable(),
       );
       await settlePlayer(tester);
       await tester.tap(find.text('Share lyrics'));
@@ -6557,8 +6544,7 @@ void main() {
     'lyrics end with writer and provider credits and clear them on track change',
     (tester) async {
       metadataOverrides['composer'] = 'Example Composer';
-      metadataOverrides['lyrics'] =
-          '[by:SpotiFLAC-Mobile via Example Lyrics API (source: upstream)]\n[00:01]Last lyric';
+      metadataOverrides['lyrics'] = '[by:SpotiFLAC-Mobile via Example Lyrics API (source: upstream)]\n[00:01]Last lyric';
       await pumpNowPlaying(
         tester,
         theme: MosixTheme.build(Brightness.dark),
@@ -7464,9 +7450,8 @@ void main() {
           playbackEvents: playback.stream,
           wrapPlayer: (player) => Builder(
             builder: (context) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(disableAnimations: reducedMotion),
+              data: MediaQuery.of(context)
+                  .copyWith(disableAnimations: reducedMotion),
               child: player,
             ),
           ),
@@ -7719,9 +7704,8 @@ void main() {
     await pumpNowPlaying(tester);
     mediaItems.add(item('first'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-        tester.element(find.byType(NowPlayingScreen)),
-      ).read(settingsProvider.notifier)
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
       ..setPlaybackSpeed(1.25)
       ..setPlaybackPitch(2);
     await settlePlayer(tester);
@@ -7889,9 +7873,8 @@ void main() {
         expect(find.byType(PlaybackTempoControls), findsOneWidget);
         if (mosix) {
           expect(
-            Theme.of(
-              tester.element(find.byType(PlaybackTempoControls)),
-            ).brightness,
+            Theme.of(tester.element(find.byType(PlaybackTempoControls)))
+                .brightness,
             Brightness.dark,
           );
         }
@@ -7917,9 +7900,9 @@ void main() {
     );
     mediaItems.add(item('first'));
     await settlePlayer(tester);
-    ProviderScope.containerOf(
-      tester.element(find.byType(NowPlayingScreen)),
-    ).read(settingsProvider.notifier).setPlaybackKeepPitch(false);
+    ProviderScope.containerOf(tester.element(find.byType(NowPlayingScreen)))
+        .read(settingsProvider.notifier)
+        .setPlaybackKeepPitch(false);
     await settlePlayer(tester);
 
     await tester.tap(findAppIcon(CupertinoIcons.ellipsis).hitTestable());
@@ -7992,9 +7975,8 @@ void main() {
         await settlePlayer(tester);
 
         await tester.tap(
-          findAppIcon(
-            mosix ? CupertinoIcons.ellipsis : Icons.more_vert,
-          ).hitTestable(),
+          findAppIcon(mosix ? CupertinoIcons.ellipsis : Icons.more_vert)
+              .hitTestable(),
         );
         await settlePlayer(tester);
         final row = find.text('View Cover');

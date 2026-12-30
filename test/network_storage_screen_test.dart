@@ -1676,9 +1676,9 @@ void main() {
           );
           expect(
             button.color,
-            Theme.of(
-              tester.element(find.text('My NAS')),
-            ).colorScheme.surfaceContainerHighest,
+            Theme.of(tester.element(find.text('My NAS')))
+                .colorScheme
+                .surfaceContainerHighest,
           );
         }
       }

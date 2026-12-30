@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart' show setEquals;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -291,10 +292,11 @@ class DownloadHistoryNotifier extends Notifier<DownloadHistoryState> {
     }
   }
 
-  Future<void> reloadFromStorage() => _reloadFuture ??=
-      _enqueueHistoryWrite(_loadFromDatabase).whenComplete(() {
-        _reloadFuture = null;
-      });
+  Future<void> reloadFromStorage() =>
+      _reloadFuture ??= _enqueueHistoryWrite(_loadFromDatabase)
+          .whenComplete(() {
+            _reloadFuture = null;
+          });
 
   /// A read already in progress can hold a snapshot from before the native
   /// worker committed the completed download.
@@ -308,11 +310,10 @@ class DownloadHistoryNotifier extends Notifier<DownloadHistoryState> {
   Future<void> refreshFromStorage() =>
       _reloadFuture ??
       (_refreshFuture ??=
-          _enqueueHistoryWrite(
-            () => _loadFromDatabase(publishUnchanged: false),
-          ).whenComplete(() {
-            _refreshFuture = null;
-          }));
+          _enqueueHistoryWrite(() => _loadFromDatabase(publishUnchanged: false))
+              .whenComplete(() {
+                _refreshFuture = null;
+              }));
 
   bool _holdsLoadedSnapshot(List<DownloadHistoryItem> items, int totalCount) =>
       state.totalCount == totalCount &&

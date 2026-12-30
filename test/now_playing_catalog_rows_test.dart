@@ -171,9 +171,9 @@ TrackCard _card(WidgetTester tester, String title) => tester.widget<TrackCard>(
 void _expectOnlyCurrentAccented(WidgetTester tester) {
   Color? titleColor(String title) =>
       tester.widget<Text>(find.text(title)).style?.color;
-  final accent = Theme.of(
-    tester.element(find.text('Current song')),
-  ).colorScheme.primary;
+  final accent = Theme.of(tester.element(find.text('Current song')))
+      .colorScheme
+      .primary;
   expect(titleColor('Current song'), accent);
   expect(titleColor('Other song'), isNot(accent));
   expect(titleColor('Same id song'), isNot(accent));
@@ -269,9 +269,8 @@ void main() {
             ),
           )
           .first;
-      final scheme = Theme.of(
-        tester.element(find.text('Current song')),
-      ).colorScheme;
+      final scheme = Theme.of(tester.element(find.text('Current song')))
+          .colorScheme;
       expect(surface.color, scheme.primaryContainer);
       expect(tester.takeException(), isNull);
     });

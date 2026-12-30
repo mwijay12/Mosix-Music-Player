@@ -292,38 +292,35 @@ void main() {
     expect(await LinkClientStore().servers(), isEmpty);
   });
 
-  test(
-    'removing the current host falls back to another and routing stays per-server',
-    () async {
-      final harness = await _started();
-      await harness.controller.pair(linkTestTarget('a'), '123456');
-      await harness.controller.pair(
-        linkTestTarget('b', host: '10.0.0.3'),
-        '654321',
-      );
-      await pumpEventQueue();
-      await harness.controller.setActive('b');
-      await pumpEventQueue();
+  test('removing the current host falls back to another and routing stays per-server', () async {
+    final harness = await _started();
+    await harness.controller.pair(linkTestTarget('a'), '123456');
+    await harness.controller.pair(
+      linkTestTarget('b', host: '10.0.0.3'),
+      '654321',
+    );
+    await pumpEventQueue();
+    await harness.controller.setActive('b');
+    await pumpEventQueue();
 
-      final a = harness.sessions
-          .where((session) => session.server.serverId == 'a')
-          .single;
-      final b = harness.sessions
-          .where((session) => session.server.serverId == 'b')
-          .single;
-      expect(harness.clientFor('a'), same(a));
-      expect(harness.clientFor('b'), same(b));
+    final a = harness.sessions
+        .where((session) => session.server.serverId == 'a')
+        .single;
+    final b = harness.sessions
+        .where((session) => session.server.serverId == 'b')
+        .single;
+    expect(harness.clientFor('a'), same(a));
+    expect(harness.clientFor('b'), same(b));
 
-      await harness.controller.forget('b', removeLibrary: true);
-      await pumpEventQueue();
-      expect(harness.state.activeServerId, 'a');
-      expect(harness.active, same(a));
-      expect(harness.clientFor('b'), isNull);
-      expect(harness.clientFor('a'), same(a));
-      expect(a.disposed, isFalse);
-      expect(b.disposed, isTrue);
-    },
-  );
+    await harness.controller.forget('b', removeLibrary: true);
+    await pumpEventQueue();
+    expect(harness.state.activeServerId, 'a');
+    expect(harness.active, same(a));
+    expect(harness.clientFor('b'), isNull);
+    expect(harness.clientFor('a'), same(a));
+    expect(a.disposed, isFalse);
+    expect(b.disposed, isTrue);
+  });
 
   test(
     'the first host to connect becomes current without being picked',
@@ -1570,40 +1567,34 @@ void main() {
     ]);
   });
 
-  test(
-    'connecting and reconnecting refresh missed desktop catalog changes',
-    () async {
-      final harness = await _started();
-      final record = await harness.controller.pair(
-        linkTestTarget('a'),
-        '123456',
-      );
-      await pumpEventQueue();
-      final session = harness.sessions.single;
-      await harness.controller.setActive('a');
-      await pumpEventQueue();
-      session.emit(LinkConnectionState.connected);
-      await Future<void>.delayed(
-        LinkClientController.rescanDelay + const Duration(milliseconds: 200),
-      );
-      expect(harness.bridge.calls.where((c) => c.startsWith('rescan')), [
-        'rescan ${record.connectionId}',
-      ]);
-      // The server may think its push arrived before the old socket disconnected.
-      session.emit(LinkConnectionState.disconnected);
-      await pumpEventQueue();
-      session.emit(LinkConnectionState.connected);
-      await pumpEventQueue();
-      session.emit(LinkConnectionState.connected);
-      await Future<void>.delayed(
-        LinkClientController.rescanDelay + const Duration(milliseconds: 200),
-      );
-      expect(harness.bridge.calls.where((c) => c.startsWith('rescan')), [
-        'rescan ${record.connectionId}',
-        'rescan ${record.connectionId}',
-      ]);
-    },
-  );
+  test('connecting and reconnecting refresh missed desktop catalog changes', () async {
+    final harness = await _started();
+    final record = await harness.controller.pair(linkTestTarget('a'), '123456');
+    await pumpEventQueue();
+    final session = harness.sessions.single;
+    await harness.controller.setActive('a');
+    await pumpEventQueue();
+    session.emit(LinkConnectionState.connected);
+    await Future<void>.delayed(
+      LinkClientController.rescanDelay + const Duration(milliseconds: 200),
+    );
+    expect(harness.bridge.calls.where((c) => c.startsWith('rescan')), [
+      'rescan ${record.connectionId}',
+    ]);
+    // The server may think its push arrived before the old socket disconnected.
+    session.emit(LinkConnectionState.disconnected);
+    await pumpEventQueue();
+    session.emit(LinkConnectionState.connected);
+    await pumpEventQueue();
+    session.emit(LinkConnectionState.connected);
+    await Future<void>.delayed(
+      LinkClientController.rescanDelay + const Duration(milliseconds: 200),
+    );
+    expect(harness.bridge.calls.where((c) => c.startsWith('rescan')), [
+      'rescan ${record.connectionId}',
+      'rescan ${record.connectionId}',
+    ]);
+  });
 
   test('a disconnect cancels a pending desktop catalog refresh', () async {
     final harness = await _started();

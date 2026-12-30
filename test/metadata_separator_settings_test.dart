@@ -77,16 +77,15 @@ void main() {
           // A Material phone's intro is the quiet note colour.
           final intro = tester.widget<Text>(
             find.text(
-              lookupAppLocalizations(
-                const Locale('en'),
-              ).metadataSeparatorsDescription,
+              lookupAppLocalizations(const Locale('en'))
+                  .metadataSeparatorsDescription,
             ),
           );
           expect(
             intro.style?.color,
-            Theme.of(
-              tester.element(find.byType(MetadataSeparatorSettingsPage)),
-            ).colorScheme.onSurfaceVariant,
+            Theme.of(tester.element(find.byType(MetadataSeparatorSettingsPage)))
+                .colorScheme
+                .onSurfaceVariant,
           );
         }
         Future<void> tap(String text) async {

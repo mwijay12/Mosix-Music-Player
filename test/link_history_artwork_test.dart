@@ -113,54 +113,51 @@ Future<List<Map<String, Object?>>> _counts(Database db) => db.rawQuery(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test(
-    'old statistics repair local covers both ways, persist offline, and stop sending',
-    () async {
-      final phone = await _side('phone');
-      final desk = await _side('desk');
-      final phoneImage = await _image(phone.directory, 'phone', 0xFFCC0000);
-      final deskImage = await _image(desk.directory, 'desk', 0xFF0000CC);
-      await _heard(phone.db, 'phone:a', 'Phone song', artwork: phoneImage);
-      await _heard(
-        phone.db,
-        'phone:b',
-        'Desktop song',
-        artwork: '/missing/foreign.jpg',
-      );
-      await _heard(desk.db, 'desk:a', 'Phone song');
-      await _heard(desk.db, 'desk:b', 'Desktop song', artwork: deskImage);
-      final phoneCounts = await _counts(phone.db);
-      final deskCounts = await _counts(desk.db);
-      final peer = _Peer(desk.artwork);
+  test('old statistics repair local covers both ways, persist offline, and stop sending', () async {
+    final phone = await _side('phone');
+    final desk = await _side('desk');
+    final phoneImage = await _image(phone.directory, 'phone', 0xFFCC0000);
+    final deskImage = await _image(desk.directory, 'desk', 0xFF0000CC);
+    await _heard(phone.db, 'phone:a', 'Phone song', artwork: phoneImage);
+    await _heard(
+      phone.db,
+      'phone:b',
+      'Desktop song',
+      artwork: '/missing/foreign.jpg',
+    );
+    await _heard(desk.db, 'desk:a', 'Phone song');
+    await _heard(desk.db, 'desk:b', 'Desktop song', artwork: deskImage);
+    final phoneCounts = await _counts(phone.db);
+    final deskCounts = await _counts(desk.db);
+    final peer = _Peer(desk.artwork);
 
-      expect(await phone.artwork.sync(peer), 1);
-      final phoneCover = (await _covers(phone.db))['phone:b']!;
-      final deskCover = (await _covers(desk.db))['desk:a']!;
-      expect(phoneCover, startsWith('${phone.directory.path}/received/'));
-      expect(deskCover, startsWith('${desk.directory.path}/received/'));
-      expect(await File(phoneCover).exists(), isTrue);
-      expect(await File(deskCover).exists(), isTrue);
-      expect(await _counts(phone.db), phoneCounts);
-      expect(await _counts(desk.db), deskCounts);
+    expect(await phone.artwork.sync(peer), 1);
+    final phoneCover = (await _covers(phone.db))['phone:b']!;
+    final deskCover = (await _covers(desk.db))['desk:a']!;
+    expect(phoneCover, startsWith('${phone.directory.path}/received/'));
+    expect(deskCover, startsWith('${desk.directory.path}/received/'));
+    expect(await File(phoneCover).exists(), isTrue);
+    expect(await File(deskCover).exists(), isTrue);
+    expect(await _counts(phone.db), phoneCounts);
+    expect(await _counts(desk.db), deskCounts);
 
-      peer.posts.clear();
-      expect(await phone.artwork.sync(peer), 0);
-      expect(peer.posts, isEmpty);
+    peer.posts.clear();
+    expect(await phone.artwork.sync(peer), 0);
+    expect(peer.posts, isEmpty);
 
-      // The cache is local and survives a closed link or a removed source image.
-      await File(phoneImage).delete();
-      await File(deskImage).delete();
-      expect(await File(phoneCover).exists(), isTrue);
-      expect(await File(deskCover).exists(), isTrue);
-      final codec = await ui.instantiateImageCodec(
-        await File(phoneCover).readAsBytes(),
-      );
-      final frame = (await codec.getNextFrame()).image;
-      expect((frame.width, frame.height), (256, 256));
-      frame.dispose();
-      codec.dispose();
-    },
-  );
+    // The cache is local and survives a closed link or a removed source image.
+    await File(phoneImage).delete();
+    await File(deskImage).delete();
+    expect(await File(phoneCover).exists(), isTrue);
+    expect(await File(deskCover).exists(), isTrue);
+    final codec = await ui.instantiateImageCodec(
+      await File(phoneCover).readAsBytes(),
+    );
+    final frame = (await codec.getNextFrame()).image;
+    expect((frame.width, frame.height), (256, 256));
+    frame.dispose();
+    codec.dispose();
+  });
 
   test('an empty history skips the artwork inventory', () async {
     final phone = await _side('phone');
@@ -182,9 +179,9 @@ void main() {
     expect(first['cursor'], 'row:199');
     expect(first['more'], isTrue);
     // An earlier cursor may no longer exist in the refreshed inventory.
-    final last =
-        await peer.get(LinkOps.historyArtwork, {'after': 'row:199a'})
-            as Map<String, dynamic>;
+    final last = await peer.get(LinkOps.historyArtwork, {
+      'after': 'row:199a',
+    }) as Map<String, dynamic>;
     expect(last['tracks'], hasLength(100));
     expect(last['cursor'], 'row:299');
     expect(last['more'], isFalse);

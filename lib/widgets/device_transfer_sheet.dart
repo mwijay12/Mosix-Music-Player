@@ -425,9 +425,8 @@ class _TransferOptionsState extends State<_TransferOptions> {
                   description,
                 if (includePlaylist) l10n.deviceTransferRefresh,
               ].join('\n'),
-              style: Theme.of(
-                context,
-              ).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: colors.onSurfaceVariant),
             ),
           ),
           Padding(

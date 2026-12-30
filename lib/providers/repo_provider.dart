@@ -1,6 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import 'dart:async';
 import 'dart:convert';
+
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:mosix/services/extension_storage_service.dart';
@@ -739,9 +741,9 @@ class RepoNotifier extends Notifier<RepoState> {
       _runSerialized(() async {
         await _ensureInitializedForChange();
         var next = state.registryUrls;
-        final missing = normalizeRegistryUrls(
-          urls,
-        ).where((url) => !next.contains(url)).toList();
+        final missing = normalizeRegistryUrls(urls)
+            .where((url) => !next.contains(url))
+            .toList();
         if (missing.isEmpty) return;
         try {
           await PlatformBridge.setRepoRegistryUrls([...next, ...missing]);

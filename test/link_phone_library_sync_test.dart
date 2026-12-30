@@ -812,10 +812,8 @@ void main() {
       client.whileUploading = (_, _, _) => uploading.future;
       final handler = LinkPhoneFileRequests(
         client: client,
-        library: FakeLibraryRows([
-          linkLocalRow(song),
-          linkLocalRow(other),
-        ]).library(),
+        library: FakeLibraryRows([linkLocalRow(song), linkLocalRow(other)])
+            .library(),
         files: LinkPhoneFiles(),
         maxUploads: 1,
         readLyrics: (_) {

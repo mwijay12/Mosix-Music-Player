@@ -136,15 +136,14 @@ abstract class OnboardingStep extends StageStep {
   HeroPose? get hero => null;
 }
 
-typedef PutChild =
-    void Function(
-      int child,
-      double x,
-      double y, {
-      double scale,
-      double turn,
-      double opacity,
-    });
+typedef PutChild = void Function(
+  int child,
+  double x,
+  double y, {
+  double scale,
+  double turn,
+  double opacity,
+});
 
 /// Places controls on a step's picture and moves them without a rebuild.
 class StagePoses extends StatelessWidget {

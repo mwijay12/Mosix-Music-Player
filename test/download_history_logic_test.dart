@@ -386,38 +386,35 @@ void main() {
       expect(existing.keyReads, initialReads);
     });
 
-    test(
-      'prepends update shared ID and path indexes without changing older snapshots',
-      () {
-        final original = _CountingHistoryItem(
-          _historyItem(
-            id: 'song',
-            filePath: '/music/song.flac',
-            downloadedAt: DateTime.utc(2026, 7, 22),
-          ),
-        );
-        final state = DownloadHistoryState(items: [original]);
-        final copy = state.copyWith(totalCount: 1);
-        expect(copy.getById('song'), same(original));
-        expect(copy.getByFilePath('/music/song.mp3'), same(original));
-        final added = _CountingHistoryItem(
-          original.item.copyWith(filePath: '/music/song.opus'),
-        );
-        final next = state.copyWithPrependedLookup(
-          added,
-          items: [added],
-          totalCount: 2,
-        );
-        expect(added.keyReads, 2);
-        expect(next.getById('song'), same(added));
-        expect(next.getByFilePath('/music/song.mp3'), same(added));
-        expect(next.getByFilePath('/music/song.flac'), same(original));
-        expect(state.getById('song'), same(original));
-        expect(state.getByFilePath('/music/song.mp3'), same(original));
-        expect(original.keyReads, 2);
-        expect(added.keyReads, 2);
-      },
-    );
+    test('prepends update shared ID and path indexes without changing older snapshots', () {
+      final original = _CountingHistoryItem(
+        _historyItem(
+          id: 'song',
+          filePath: '/music/song.flac',
+          downloadedAt: DateTime.utc(2026, 7, 22),
+        ),
+      );
+      final state = DownloadHistoryState(items: [original]);
+      final copy = state.copyWith(totalCount: 1);
+      expect(copy.getById('song'), same(original));
+      expect(copy.getByFilePath('/music/song.mp3'), same(original));
+      final added = _CountingHistoryItem(
+        original.item.copyWith(filePath: '/music/song.opus'),
+      );
+      final next = state.copyWithPrependedLookup(
+        added,
+        items: [added],
+        totalCount: 2,
+      );
+      expect(added.keyReads, 2);
+      expect(next.getById('song'), same(added));
+      expect(next.getByFilePath('/music/song.mp3'), same(added));
+      expect(next.getByFilePath('/music/song.flac'), same(original));
+      expect(state.getById('song'), same(original));
+      expect(state.getByFilePath('/music/song.mp3'), same(original));
+      expect(original.keyReads, 2);
+      expect(added.keyReads, 2);
+    });
 
     test('incremental lookups match a full rebuild after mixed edits', () {
       final random = Random(20261023);

@@ -360,9 +360,9 @@ Future<Uint8List> _capture(WidgetTester tester, double pixelRatio) async =>
       );
       final image = await boundary.toImage(pixelRatio: pixelRatio);
       try {
-        return (await image.toByteData(
-          format: ui.ImageByteFormat.rawRgba,
-        ))!.buffer.asUint8List();
+        return (await image.toByteData(format: ui.ImageByteFormat.rawRgba))!
+            .buffer
+            .asUint8List();
       } finally {
         image.dispose();
       }
@@ -614,9 +614,8 @@ void main() {
     tester.view.physicalSize = const Size(360, 780);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    final item = _item(
-      _cover,
-    ).copyWith(extras: {'trackArtworkAnimation': _animated.path});
+    final item = _item(_cover)
+        .copyWith(extras: {'trackArtworkAnimation': _animated.path});
     Widget page(bool visible, {bool enabled = true}) => ProviderScope(
       key: ValueKey(enabled),
       overrides: [

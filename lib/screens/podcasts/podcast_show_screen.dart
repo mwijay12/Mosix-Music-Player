@@ -965,9 +965,8 @@ class _PodcastShowScreenState extends ConsumerState<PodcastShowScreen>
                 start: desktopMediaListInset(context, detail: true),
                 end: desktopMediaListInset(context, detail: true) - 8,
               )
-            : EdgeInsets.symmetric(
-                horizontal: wideListInset(context),
-              ).copyWith(top: collectionRunTopGap(context)),
+            : EdgeInsets.symmetric(horizontal: wideListInset(context))
+                  .copyWith(top: collectionRunTopGap(context)),
         sliver: SliverList.builder(
           itemCount: views.length,
           itemBuilder: (context, index) {
@@ -1549,9 +1548,8 @@ class PodcastShowActions extends StatelessWidget {
     final painter = TextPainter(
       text: TextSpan(
         text: label,
-        style: Theme.of(
-          context,
-        ).textTheme.labelLarge?.copyWith(fontWeight: FontWeight.w600),
+        style: Theme.of(context).textTheme.labelLarge
+            ?.copyWith(fontWeight: FontWeight.w600),
       ),
       textDirection: Directionality.of(context),
       textScaler: MediaQuery.textScalerOf(context),

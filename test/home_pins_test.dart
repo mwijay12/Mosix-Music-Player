@@ -149,9 +149,9 @@ Future<void> _reveal(WidgetTester tester, String label) async {
   await _settle(tester);
 }
 
-List<HomePin> _pinsOf(WidgetTester tester) => ProviderScope.containerOf(
-  tester.element(find.byType(HomeTab)),
-).read(homePinsProvider);
+List<HomePin> _pinsOf(WidgetTester tester) =>
+    ProviderScope.containerOf(tester.element(find.byType(HomeTab)))
+        .read(homePinsProvider);
 
 void main() {
   group('HomePin', () {

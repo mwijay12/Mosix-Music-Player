@@ -175,9 +175,8 @@ void main() {
               child: MaterialApp(
                 theme: theme,
                 builder: (context, child) => MediaQuery(
-                  data: MediaQuery.of(
-                    context,
-                  ).copyWith(disableAnimations: reducedMotion),
+                  data: MediaQuery.of(context)
+                      .copyWith(disableAnimations: reducedMotion),
                   child: child!,
                 ),
                 home: Scaffold(
@@ -1496,9 +1495,11 @@ void main() {
         expect(_segmentBoxes(tester), isNot(same(boxes)));
         if (width == 180) {
           expect(
-            _segmentBoxes(
-              tester,
-            ).expand((boxes) => boxes).map((box) => box.top).toSet().length,
+            _segmentBoxes(tester)
+                .expand((boxes) => boxes)
+                .map((box) => box.top)
+                .toSet()
+                .length,
             greaterThan(1),
           );
         }

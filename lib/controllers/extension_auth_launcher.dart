@@ -250,9 +250,8 @@ Future<bool> openVerificationAndAwaitGrant(
   Map<String, dynamic>? pending;
   try {
     pending = await _awaitVerificationStepOrCancellation<Map<String, dynamic>?>(
-      PlatformBridge.getExtensionPendingAuth(
-        owner,
-      ).timeout(extensionVerificationGrantTimeout),
+      PlatformBridge.getExtensionPendingAuth(owner)
+          .timeout(extensionVerificationGrantTimeout),
       cancellationSignal,
     );
     if (pending == null) return false;
@@ -462,9 +461,9 @@ Future<bool> showExtensionVerificationHelpDialog(
                           ?.copyWith(
                             color: noticeIsError
                                 ? Theme.of(dialogContext).colorScheme.error
-                                : Theme.of(
-                                    dialogContext,
-                                  ).colorScheme.onSurfaceVariant,
+                                : Theme.of(dialogContext)
+                                      .colorScheme
+                                      .onSurfaceVariant,
                           ),
                     ),
                     const SizedBox(height: 12),
@@ -478,9 +477,9 @@ Future<bool> showExtensionVerificationHelpDialog(
                   const SizedBox(height: 16),
                   DecoratedBox(
                     decoration: BoxDecoration(
-                      color: Theme.of(
-                        dialogContext,
-                      ).colorScheme.surfaceContainerHigh,
+                      color: Theme.of(dialogContext)
+                          .colorScheme
+                          .surfaceContainerHigh,
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Padding(

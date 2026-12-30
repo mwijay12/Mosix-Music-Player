@@ -244,9 +244,8 @@ void main() {
         await probe.wait(const Duration(milliseconds: 1450));
         expect(motion.ring.face, face);
       });
-      final scroll = Scrollable.of(
-        tester.element(find.byType(ProfileGoals)),
-      ).position;
+      final scroll = Scrollable.of(tester.element(find.byType(ProfileGoals)))
+          .position;
       expect(scroll.maxScrollExtent, greaterThan(0));
       await probe.measure('profile_scroll', () async {
         for (final destination in [scroll.maxScrollExtent, 0.0]) {

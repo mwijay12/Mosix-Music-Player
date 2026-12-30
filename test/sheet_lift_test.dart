@@ -51,9 +51,8 @@ void main() {
           supportedLocales: AppLocalizations.supportedLocales,
           theme: AppTheme.dark(),
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: still, reduceMotion: less),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: still, reduceMotion: less),
             child: MaterialMotionScope(tier: tier, child: child!),
           ),
           home: Scaffold(

@@ -661,9 +661,8 @@ class _MosixLibraryScreenState extends ConsumerState<MosixLibraryScreen>
           ? genres
           : [
               for (final genre in genres)
-                if (LibraryDatabase.normalizeLookupText(
-                  genre.name,
-                ).contains(query))
+                if (LibraryDatabase.normalizeLookupText(genre.name)
+                    .contains(query))
                   genre,
             ],
       hasMore: false,
@@ -892,9 +891,8 @@ class _MosixLibraryScreenState extends ConsumerState<MosixLibraryScreen>
             ),
             child: Text(
               text,
-              style: Theme.of(
-                sheetContext,
-              ).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w600),
+              style: Theme.of(sheetContext).textTheme.titleSmall
+                  ?.copyWith(fontWeight: FontWeight.w600),
             ),
           );
           return SingleChildScrollView(
@@ -1718,10 +1716,10 @@ class _MosixLibraryScreenState extends ConsumerState<MosixLibraryScreen>
                                                           maxLines: 1,
                                                           overflow: TextOverflow
                                                               .ellipsis,
-                                                          style: Theme.of(context)
-                                                              .textTheme
-                                                              .bodyMedium
-                                                              ?.copyWith(
+                                                          style:
+                                                              Theme.of(
+                                                                context,
+                                                              ).textTheme.bodyMedium?.copyWith(
                                                                 fontSize: 13,
                                                                 color: selected
                                                                     ? _shownRowText(

@@ -1685,94 +1685,91 @@ void main() {
     },
   );
 
-  test(
-    'Cast handoff keeps position, controls and queue, and disconnect returns paused',
-    () async {
-      const channel = MethodChannel('runtime-cast-test');
-      final messenger =
-          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-      messenger.setMockMethodCallHandler(
-        channel,
-        (call) async => call.method == 'state' ? {'connected': false} : null,
-      );
-      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
-      final events = StreamController<Object?>.broadcast(sync: true);
-      final output = CastOutput(channel: channel, events: events.stream);
-      final local = <_Deck>[];
-      final tv = <_CastDeck>[];
-      final runtime = _runtime(
-        isMacOS: true,
-        createDeck: (id) {
-          final deck = _DarwinDeck(id);
-          local.add(deck);
-          return deck;
-        },
-        createCastDeck: (_, _) {
-          final deck = _CastDeck();
-          tv.add(deck);
-          return deck;
-        },
-      );
-      final handler = MusicPlayerHandler(runtime: runtime, castOutput: output);
-      expect(runtime.airPlayPlayerId.value, 'music-player');
-      await output.initialize();
-      await handler.setQueueAndPlay([
-        _track,
-        const PlayableMedia(
-          id: 'two',
-          source: '/two.flac',
-          title: 'Two',
-          artist: 'Artist',
-        ),
-      ]);
-      await handler.seek(const Duration(seconds: 12));
-      addTearDown(() {
-        playbackSpeed.value = 1;
-        playbackTempoSupport.value = PlaybackTempoSupport.full;
-      });
-      playbackSpeed.value = 1.5;
-      expect(handler.playbackState.value.speed, 1.5);
-      events.add({
-        'connected': true,
-        'deviceId': 'tv',
-        'host': '192.0.2.10',
-        'volume': 0.4,
-      });
-      await handler.play();
-      // The receiver plays at normal speed, whatever the setting.
-      expect(runtime.airPlayPlayerId.value, isNull);
-      expect(handler.playbackState.value.speed, 1);
-      expect(playbackTempoSupport.value, PlaybackTempoSupport.none);
-      expect(local.single.disposals, 1);
-      expect(tv.single.sources, [_track.source]);
-      expect(tv.single.position.inSeconds, 12);
-      expect(handler.playbackState.value.playing, isTrue);
-      await handler.pause();
-      expect(tv.single.state, PlaybackDeckState.paused);
-      tv.single.remotePlay();
-      expect(handler.playbackState.value.playing, isTrue);
-      tv.single.complete();
-      for (var i = 0; i < 20; i++) {
-        await _settle();
-      }
-      expect(tv.single.sources.last, '/two.flac');
-      expect(handler.queue.value, hasLength(2));
-      events.add({'connected': false});
-      for (var i = 0; i < 20; i++) {
-        await _settle();
-      }
-      expect(local, hasLength(2));
-      expect(runtime.airPlayPlayerId.value, 'music-player');
-      expect(local.last.sources.last, '/two.flac');
-      expect(local.last.state, isNot(PlaybackDeckState.playing));
-      expect(handler.playbackState.value.playing, isFalse);
-      expect(handler.playbackState.value.speed, 1.5);
-      expect(playbackTempoSupport.value, PlaybackTempoSupport.full);
-      await runtime.dispose();
-      output.dispose();
-      await events.close();
-    },
-  );
+  test('Cast handoff keeps position, controls and queue, and disconnect returns paused', () async {
+    const channel = MethodChannel('runtime-cast-test');
+    final messenger =
+        TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(
+      channel,
+      (call) async => call.method == 'state' ? {'connected': false} : null,
+    );
+    addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+    final events = StreamController<Object?>.broadcast(sync: true);
+    final output = CastOutput(channel: channel, events: events.stream);
+    final local = <_Deck>[];
+    final tv = <_CastDeck>[];
+    final runtime = _runtime(
+      isMacOS: true,
+      createDeck: (id) {
+        final deck = _DarwinDeck(id);
+        local.add(deck);
+        return deck;
+      },
+      createCastDeck: (_, _) {
+        final deck = _CastDeck();
+        tv.add(deck);
+        return deck;
+      },
+    );
+    final handler = MusicPlayerHandler(runtime: runtime, castOutput: output);
+    expect(runtime.airPlayPlayerId.value, 'music-player');
+    await output.initialize();
+    await handler.setQueueAndPlay([
+      _track,
+      const PlayableMedia(
+        id: 'two',
+        source: '/two.flac',
+        title: 'Two',
+        artist: 'Artist',
+      ),
+    ]);
+    await handler.seek(const Duration(seconds: 12));
+    addTearDown(() {
+      playbackSpeed.value = 1;
+      playbackTempoSupport.value = PlaybackTempoSupport.full;
+    });
+    playbackSpeed.value = 1.5;
+    expect(handler.playbackState.value.speed, 1.5);
+    events.add({
+      'connected': true,
+      'deviceId': 'tv',
+      'host': '192.0.2.10',
+      'volume': 0.4,
+    });
+    await handler.play();
+    // The receiver plays at normal speed, whatever the setting.
+    expect(runtime.airPlayPlayerId.value, isNull);
+    expect(handler.playbackState.value.speed, 1);
+    expect(playbackTempoSupport.value, PlaybackTempoSupport.none);
+    expect(local.single.disposals, 1);
+    expect(tv.single.sources, [_track.source]);
+    expect(tv.single.position.inSeconds, 12);
+    expect(handler.playbackState.value.playing, isTrue);
+    await handler.pause();
+    expect(tv.single.state, PlaybackDeckState.paused);
+    tv.single.remotePlay();
+    expect(handler.playbackState.value.playing, isTrue);
+    tv.single.complete();
+    for (var i = 0; i < 20; i++) {
+      await _settle();
+    }
+    expect(tv.single.sources.last, '/two.flac');
+    expect(handler.queue.value, hasLength(2));
+    events.add({'connected': false});
+    for (var i = 0; i < 20; i++) {
+      await _settle();
+    }
+    expect(local, hasLength(2));
+    expect(runtime.airPlayPlayerId.value, 'music-player');
+    expect(local.last.sources.last, '/two.flac');
+    expect(local.last.state, isNot(PlaybackDeckState.playing));
+    expect(handler.playbackState.value.playing, isFalse);
+    expect(handler.playbackState.value.speed, 1.5);
+    expect(playbackTempoSupport.value, PlaybackTempoSupport.full);
+    await runtime.dispose();
+    output.dispose();
+    await events.close();
+  });
 
   test('a paused song stays paused when moved to the TV', () async {
     const channel = MethodChannel('paused-cast-test');
@@ -2111,51 +2108,48 @@ void main() {
     },
   );
 
-  test(
-    'SAF ReplayGain uses the document when the playback handle cannot read tags',
-    () async {
-      const source = 'content://music/document/42';
-      final decks = <_Deck>[];
-      final reads = <String>[];
-      var opens = 0;
-      const settings = AppSettings(playbackNormalization: true);
-      final runtime = _runtime(
-        isAndroid: true,
-        settings: settings,
-        decks: decks,
-        openPlaybackLease: (_) async {
-          opens++;
-          return const ContentUriPlaybackLease(
-            path: '/proc/self/fd/7',
-            token: 'lease',
-            displayName: 'Song.flac',
-          );
-        },
-        readMetadata: (path, {displayName}) async {
-          reads.add(path);
-          if (path != source) return {'error': 'descriptor read failed'};
-          return {
-            'replaygain_track_gain': '-6 dB',
-            'replaygain_album_gain': '-12 dB',
-          };
-        },
-      );
-      final player = await runtime.initialize();
-      await player.setQueueAndPlay([
-        PlayableMedia.fromJson({..._track.toJson(), 'source': source})!,
-      ]);
-      expect(decks.single.volumes.last, closeTo(0.501, 0.001));
-      runtime.configure(settings.copyWith(playbackNormalizationMode: 'album'));
-      await _settle();
-      expect(decks.single.volumes.last, closeTo(0.251, 0.001));
-      runtime.configure(settings.copyWith(playbackNormalization: false));
-      await _settle();
-      expect(decks.single.volumes.last, 1);
-      expect(opens, 1);
-      expect(decks.single.sources, ['/proc/self/fd/7']);
-      expect(reads.where((path) => path == source), hasLength(1));
-    },
-  );
+  test('SAF ReplayGain uses the document when the playback handle cannot read tags', () async {
+    const source = 'content://music/document/42';
+    final decks = <_Deck>[];
+    final reads = <String>[];
+    var opens = 0;
+    const settings = AppSettings(playbackNormalization: true);
+    final runtime = _runtime(
+      isAndroid: true,
+      settings: settings,
+      decks: decks,
+      openPlaybackLease: (_) async {
+        opens++;
+        return const ContentUriPlaybackLease(
+          path: '/proc/self/fd/7',
+          token: 'lease',
+          displayName: 'Song.flac',
+        );
+      },
+      readMetadata: (path, {displayName}) async {
+        reads.add(path);
+        if (path != source) return {'error': 'descriptor read failed'};
+        return {
+          'replaygain_track_gain': '-6 dB',
+          'replaygain_album_gain': '-12 dB',
+        };
+      },
+    );
+    final player = await runtime.initialize();
+    await player.setQueueAndPlay([
+      PlayableMedia.fromJson({..._track.toJson(), 'source': source})!,
+    ]);
+    expect(decks.single.volumes.last, closeTo(0.501, 0.001));
+    runtime.configure(settings.copyWith(playbackNormalizationMode: 'album'));
+    await _settle();
+    expect(decks.single.volumes.last, closeTo(0.251, 0.001));
+    runtime.configure(settings.copyWith(playbackNormalization: false));
+    await _settle();
+    expect(decks.single.volumes.last, 1);
+    expect(opens, 1);
+    expect(decks.single.sources, ['/proc/self/fd/7']);
+    expect(reads.where((path) => path == source), hasLength(1));
+  });
 
   test(
     'batch ReplayGain edits leave the active SAF volume update intact',
@@ -2294,9 +2288,9 @@ void main() {
       messenger.setMockMethodCallHandler(channel, (call) async {
         if (call.method == 'editFileMetadata') {
           final args = Map<String, dynamic>.from(call.arguments as Map);
-          final tags =
-              jsonDecode(args['metadata_json'] as String)
-                  as Map<String, dynamic>;
+          final tags = jsonDecode(
+            args['metadata_json'] as String,
+          ) as Map<String, dynamic>;
           expect(tags['lyrics'], lyrics);
           edits.add(args['file_path'] as String);
           return {'success': true, 'method': 'native'};
@@ -2525,9 +2519,8 @@ void main() {
       });
       addTearDown(subscription.cancel);
       final playing = desktop
-          ? RuntimeLinkPlayerPort(
-              runtime,
-            ).playQueue([_track], index: 0, position: target, playing: true)
+          ? RuntimeLinkPlayerPort(runtime)
+                .playQueue([_track], index: 0, position: target, playing: true)
           : LinkMusicPhonePlayer(
               runtime: runtime,
               controller: MusicPlayerController(runtime: runtime),
@@ -2839,21 +2832,18 @@ void main() {
     expect(handler.playbackState.value.playing, isTrue);
   });
 
-  test(
-    'external startup does not initialize the internal player or restore a session',
-    () async {
-      final store = _ResumeSessionStore();
-      final runtime = _runtime(
-        settings: const AppSettings(playerMode: 'external'),
-        sessionDatabase: store,
-      );
-      await runtime.restoreSession();
-      await runtime.recoverRestoredArtwork();
-      expect(runtime.handler, isNull);
-      expect(store.clears, 0);
-      expect(store.resumeReads, 0);
-    },
-  );
+  test('external startup does not initialize the internal player or restore a session', () async {
+    final store = _ResumeSessionStore();
+    final runtime = _runtime(
+      settings: const AppSettings(playerMode: 'external'),
+      sessionDatabase: store,
+    );
+    await runtime.restoreSession();
+    await runtime.recoverRestoredArtwork();
+    expect(runtime.handler, isNull);
+    expect(store.clears, 0);
+    expect(store.resumeReads, 0);
+  });
 
   test('a repeated Resume request cannot replace newer playback', () async {
     final entered = Completer<void>();
@@ -2917,9 +2907,8 @@ void main() {
     () async {
       final directory = await Directory.systemTemp.createTemp('resume-delete-');
       addTearDown(() => directory.delete(recursive: true));
-      final file = await File(
-        '${directory.path}/saved.flac',
-      ).writeAsString('audio');
+      final file = await File('${directory.path}/saved.flac')
+          .writeAsString('audio');
       final events = SourceDeletionEvents();
       final store = _ResumeSessionStore()
         ..preview = {
@@ -3204,9 +3193,8 @@ void main() {
               artist: '$group ${1 + i % 3}',
             ),
             previous: null,
-            at: DateTime(
-              2026,
-            ).add(Duration(hours: 3 * session, minutes: 4 * i)),
+            at: DateTime(2026)
+                .add(Duration(hours: 3 * session, minutes: 4 * i)),
             reward: 1,
           ),
         );
@@ -3358,9 +3346,8 @@ void main() {
       artist: 'Artist $id',
       duration: const Duration(seconds: 60),
     );
-    await MusicPlayerController(
-      runtime: runtime,
-    ).playMix(LibraryMixKind.genre, [_track, song('two'), song('three')]);
+    await MusicPlayerController(runtime: runtime)
+        .playMix(LibraryMixKind.genre, [_track, song('two'), song('three')]);
     await _settle();
     final mixQueue = handler.queueGeneration;
     // Shuffling reorders the mix's queue; it stays the same queue.
@@ -3537,9 +3524,8 @@ void main() {
     () async {
       final temp = await Directory.systemTemp.createTemp('player-offline-');
       addTearDown(() => temp.delete(recursive: true));
-      final local = await File(
-        '${temp.path}/song.flac',
-      ).writeAsBytes([1, 2, 3]);
+      final local = await File('${temp.path}/song.flac')
+          .writeAsBytes([1, 2, 3]);
       final decks = <_Deck>[];
       var remoteRequests = 0;
       final handler = await _runtime(
@@ -5184,9 +5170,8 @@ void main() {
         'muted-playback-',
       );
       addTearDown(() => directory.delete(recursive: true));
-      final file = await File(
-        '${directory.path}/song.flac',
-      ).writeAsString('audio');
+      final file = await File('${directory.path}/song.flac')
+          .writeAsString('audio');
       final volume = StreamController<double>.broadcast();
       addTearDown(volume.close);
       final runtime = _runtime(
@@ -5615,9 +5600,8 @@ void main() {
         'queued-deletion-',
       );
       addTearDown(() => directory.delete(recursive: true));
-      final file = await File(
-        '${directory.path}/one.flac',
-      ).writeAsString('audio');
+      final file = await File('${directory.path}/one.flac')
+          .writeAsString('audio');
       final events = SourceDeletionEvents();
       final runtimes = [
         _runtime(sourceDeletionEvents: events),
@@ -5649,9 +5633,8 @@ void main() {
     test('local deletion releases the decoder first ($hasSuccessor)', () async {
       final directory = await Directory.systemTemp.createTemp('open-deletion-');
       addTearDown(() => directory.delete(recursive: true));
-      final file = await File(
-        '${directory.path}/song.flac',
-      ).writeAsString('audio');
+      final file = await File('${directory.path}/song.flac')
+          .writeAsString('audio');
       final events = SourceDeletionEvents();
       final decks = <_Deck>[];
       final handler = await _runtime(
@@ -5721,9 +5704,8 @@ void main() {
   test('failed decoder release keeps the current song resumable', () async {
     final directory = await Directory.systemTemp.createTemp('held-deletion-');
     addTearDown(() => directory.delete(recursive: true));
-    final file = await File(
-      '${directory.path}/song.flac',
-    ).writeAsString('audio');
+    final file = await File('${directory.path}/song.flac')
+        .writeAsString('audio');
     final events = SourceDeletionEvents();
     final decks = <_Deck>[];
     final handler = await _runtime(
@@ -5765,9 +5747,8 @@ void main() {
       'a rejected deletion stays paused on later removal (retry: $retry)',
       () async {
         final events = SourceDeletionEvents();
-        final handler = await _runtime(
-          sourceDeletionEvents: events,
-        ).initialize();
+        final handler = await _runtime(sourceDeletionEvents: events)
+            .initialize();
         const next = PlayableMedia(
           id: 'next',
           source: '/next.flac',
@@ -5796,9 +5777,8 @@ void main() {
         'pending-release-',
       );
       addTearDown(() => directory.delete(recursive: true));
-      final file = await File(
-        '${directory.path}/song.flac',
-      ).writeAsString('audio');
+      final file = await File('${directory.path}/song.flac')
+          .writeAsString('audio');
       final events = SourceDeletionEvents();
       final decks = <_Deck>[];
       final handler = await _runtime(
@@ -5865,9 +5845,8 @@ void main() {
         'cached-deletion-',
       );
       addTearDown(() => directory.delete(recursive: true));
-      final cached = await File(
-        '${directory.path}/copy.flac',
-      ).writeAsString('audio');
+      final cached = await File('${directory.path}/copy.flac')
+          .writeAsString('audio');
       const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -6003,9 +5982,8 @@ void main() {
   test('failed player stop cannot undo a confirmed storage deletion', () async {
     final directory = await Directory.systemTemp.createTemp('failed-reaction-');
     addTearDown(() => directory.delete(recursive: true));
-    final file = await File(
-      '${directory.path}/song.flac',
-    ).writeAsString('audio');
+    final file = await File('${directory.path}/song.flac')
+        .writeAsString('audio');
     final events = SourceDeletionEvents();
     final decks = <_Deck>[];
     final runtime = _runtime(decks: decks, sourceDeletionEvents: events);
@@ -6031,12 +6009,10 @@ void main() {
         'pending-deletion-',
       );
       addTearDown(() => directory.delete(recursive: true));
-      final stale = await File(
-        '${directory.path}/stale.flac',
-      ).writeAsString('old');
-      final replacement = await File(
-        '${directory.path}/new.flac',
-      ).writeAsString('new');
+      final stale = await File('${directory.path}/stale.flac')
+          .writeAsString('old');
+      final replacement = await File('${directory.path}/new.flac')
+          .writeAsString('new');
       final copying = Completer<void>();
       final release = Completer<String>();
       const channel = MethodChannel('com.zuancrisp.mosix/backend');
@@ -6245,9 +6221,8 @@ void main() {
         createDeck: (id) => id == 'music-player' ? deck : incoming,
       );
       handler = await runtime.initialize();
-      final album = (await handler.getChildren(
-        MediaLibraryBrowser.albumsId,
-      )).single;
+      final album = (await handler.getChildren(MediaLibraryBrowser.albumsId))
+          .single;
       final songs = await handler.getChildren(album.id);
       await handler.playFromMediaId(songs.first.id);
     });
@@ -6318,9 +6293,8 @@ void main() {
     );
     final handler = await runtime.initialize();
 
-    final album = (await handler.getChildren(
-      MediaLibraryBrowser.albumsId,
-    )).single;
+    final album = (await handler.getChildren(MediaLibraryBrowser.albumsId))
+        .single;
     final songs = await handler.getChildren(album.id);
     expect(
       [for (final song in songs) song.title],
@@ -6336,9 +6310,8 @@ void main() {
     );
     // Media resumption offers the song that plays.
     expect(
-      (await handler.getChildren(
-        AudioService.recentRootId,
-      )).map((item) => item.id),
+      (await handler.getChildren(AudioService.recentRootId))
+          .map((item) => item.id),
       ['b'],
     );
     // Queue items still play by their own ids.
@@ -6472,9 +6445,8 @@ void main() {
       ),
     );
     final handler = await runtime.initialize();
-    final album = (await handler.getChildren(
-      MediaLibraryBrowser.albumsId,
-    )).single;
+    final album = (await handler.getChildren(MediaLibraryBrowser.albumsId))
+        .single;
     await handler.playFromMediaId(
       (await handler.getChildren(album.id)).first.id,
     );
@@ -6916,45 +6888,37 @@ void main() {
       expect(handler.queue.value.last, same(queue[3]));
     });
 
-    test(
-      'track artwork overrides the notification while the original NAS cover stays available',
-      () async {
-        SharedPreferences.setMockInitialValues({});
-        const paths = MethodChannel('plugins.flutter.io/path_provider');
-        final messenger =
-            TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-        messenger.setMockMethodCallHandler(paths, (_) async => directory.path);
-        addTearDown(() => messenger.setMockMethodCallHandler(paths, null));
-        final pictures = await Directory('${directory.path}/pictures').create();
-        await File(
-          '${pictures.path}/01.gif',
-        ).writeAsBytes(base64Decode(animatedCoverGif));
-        final artwork = TrackArtworkFolder.instance;
-        await artwork.select((
-          path: pictures.path,
-          name: 'Covers',
-          bookmark: '',
-        ));
-        addTearDown(() => artwork.select(null));
-        final original = Uri.file((await covers.file(cover))!);
-        final handler = await _runtime(
-          coverStore: covers,
-          resolveNetworkSource: resolve,
-          readNetworkMetadata: (_) async => {},
-        ).initialize();
-        await handler.setQueueAndPlay([song]);
-        final item = await shown(
-          handler,
-          (item) => item.extras?['trackArtwork'] == true,
-        );
-        expect(item.artUri!.path, endsWith('.png'));
-        expect(item.extras!['trackArtworkAnimation'], endsWith('.gif'));
-        expect(handler.queue.value.single.artUri, original);
-        await File('${pictures.path}/01.gif').delete();
-        await artwork.refresh();
-        expect(handler.mediaItem.value!.artUri, original);
-      },
-    );
+    test('track artwork overrides the notification while the original NAS cover stays available', () async {
+      SharedPreferences.setMockInitialValues({});
+      const paths = MethodChannel('plugins.flutter.io/path_provider');
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(paths, (_) async => directory.path);
+      addTearDown(() => messenger.setMockMethodCallHandler(paths, null));
+      final pictures = await Directory('${directory.path}/pictures').create();
+      await File('${pictures.path}/01.gif')
+          .writeAsBytes(base64Decode(animatedCoverGif));
+      final artwork = TrackArtworkFolder.instance;
+      await artwork.select((path: pictures.path, name: 'Covers', bookmark: ''));
+      addTearDown(() => artwork.select(null));
+      final original = Uri.file((await covers.file(cover))!);
+      final handler = await _runtime(
+        coverStore: covers,
+        resolveNetworkSource: resolve,
+        readNetworkMetadata: (_) async => {},
+      ).initialize();
+      await handler.setQueueAndPlay([song]);
+      final item = await shown(
+        handler,
+        (item) => item.extras?['trackArtwork'] == true,
+      );
+      expect(item.artUri!.path, endsWith('.png'));
+      expect(item.extras!['trackArtworkAnimation'], endsWith('.gif'));
+      expect(handler.queue.value.single.artUri, original);
+      await File('${pictures.path}/01.gif').delete();
+      await artwork.refresh();
+      expect(handler.mediaItem.value!.artUri, original);
+    });
 
     test(
       'a stored cover shows from the first item, the same every play',
@@ -7207,85 +7171,82 @@ void main() {
       },
     );
 
-    test(
-      'a tag cover read to a temporary file is stored before the session keeps it',
-      () async {
-        final temporary = await Directory.systemTemp.createTemp('nas-tags-');
-        addTearDown(() => temporary.delete(recursive: true));
-        final tagCover =
-            File(p.join(temporary.path, 'network_metadata', 'tags.image'))
-              ..createSync(recursive: true)
-              ..writeAsBytesSync([0xFF, 0xD8, 0xFF, 1]);
-        var title = 'Tagged';
-        final events = SourceMetadataEvents();
-        final session = _ResumeSessionStore();
-        final recorder = _Recorder(
-          write: (_) async {},
-          elapsed: () => Duration.zero,
-          now: () => DateTime(2026),
-        );
-        final handler = await _runtime(
-          coverStore: covers,
-          recorder: recorder,
-          sessionDatabase: session,
-          sourceMetadataEvents: events,
-          resolveNetworkSource: resolve,
-          readNetworkMetadata: (_) async => {
-            'title': title,
-            'cover_path': tagCover.path,
-          },
-        ).initialize();
-        const tagged = PlayableMedia(
-          id: 'nas-tagged',
-          source: 'network://nas/Album/02.flac',
-          title: 'Two',
-          artist: 'Artist',
-        );
-        final reference = CoverStore.songCoverReference(tagged.source);
-        await handler.setQueueAndPlay([tagged]);
-        final first = await shown(handler, (item) => item.title == 'Tagged');
-        expect(first.artUri!.toFilePath(), covers.indexedFile(reference));
-        await _settle();
-        // Statistics keep the tag cover's reference, not a store file.
-        expect(recorder.latestTrack?.artwork, reference);
+    test('a tag cover read to a temporary file is stored before the session keeps it', () async {
+      final temporary = await Directory.systemTemp.createTemp('nas-tags-');
+      addTearDown(() => temporary.delete(recursive: true));
+      final tagCover =
+          File(p.join(temporary.path, 'network_metadata', 'tags.image'))
+            ..createSync(recursive: true)
+            ..writeAsBytesSync([0xFF, 0xD8, 0xFF, 1]);
+      var title = 'Tagged';
+      final events = SourceMetadataEvents();
+      final session = _ResumeSessionStore();
+      final recorder = _Recorder(
+        write: (_) async {},
+        elapsed: () => Duration.zero,
+        now: () => DateTime(2026),
+      );
+      final handler = await _runtime(
+        coverStore: covers,
+        recorder: recorder,
+        sessionDatabase: session,
+        sourceMetadataEvents: events,
+        resolveNetworkSource: resolve,
+        readNetworkMetadata: (_) async => {
+          'title': title,
+          'cover_path': tagCover.path,
+        },
+      ).initialize();
+      const tagged = PlayableMedia(
+        id: 'nas-tagged',
+        source: 'network://nas/Album/02.flac',
+        title: 'Two',
+        artist: 'Artist',
+      );
+      final reference = CoverStore.songCoverReference(tagged.source);
+      await handler.setQueueAndPlay([tagged]);
+      final first = await shown(handler, (item) => item.title == 'Tagged');
+      expect(first.artUri!.toFilePath(), covers.indexedFile(reference));
+      await _settle();
+      // Statistics keep the tag cover's reference, not a store file.
+      expect(recorder.latestTrack?.artwork, reference);
 
-        // A tag edit stores the new cover. The session keeps neither file:
-        // the store finds the song's tag cover by its source.
-        tagCover.writeAsBytesSync([0xFF, 0xD8, 0xFF, 2]);
-        title = 'Retagged';
-        await events.publish(tagged.source);
-        final edited = await shown(handler, (item) => item.title == title);
-        final path = edited.artUri!.toFilePath();
-        expect(path, isNot(first.artUri!.toFilePath()));
-        expect(path, covers.indexedFile(reference));
-        expect(p.isWithin(directory.path, path), isTrue);
-        expect(handler.queue.value.single.artUri, edited.artUri);
-        await until(
-          () =>
-              ((session.active?['media'] as List?)?.single as Map?)?['title'] ==
-              title,
-        );
-        final saved = (session.active!['media'] as List).single as Map;
-        expect(saved.containsKey('artUri'), isFalse);
-        expect('${session.active}', isNot(contains(temporary.path)));
-        await tagCover.delete();
-        expect(File(path).readAsBytesSync(), [0xFF, 0xD8, 0xFF, 2]);
+      // A tag edit stores the new cover. The session keeps neither file:
+      // the store finds the song's tag cover by its source.
+      tagCover.writeAsBytesSync([0xFF, 0xD8, 0xFF, 2]);
+      title = 'Retagged';
+      await events.publish(tagged.source);
+      final edited = await shown(handler, (item) => item.title == title);
+      final path = edited.artUri!.toFilePath();
+      expect(path, isNot(first.artUri!.toFilePath()));
+      expect(path, covers.indexedFile(reference));
+      expect(p.isWithin(directory.path, path), isTrue);
+      expect(handler.queue.value.single.artUri, edited.artUri);
+      await until(
+        () =>
+            ((session.active?['media'] as List?)?.single as Map?)?['title'] ==
+            title,
+      );
+      final saved = (session.active!['media'] as List).single as Map;
+      expect(saved.containsKey('artUri'), isFalse);
+      expect('${session.active}', isNot(contains(temporary.path)));
+      await tagCover.delete();
+      expect(File(path).readAsBytesSync(), [0xFF, 0xD8, 0xFF, 2]);
 
-        final restarted = store();
-        addTearDown(restarted.dispose);
-        final restored = await _runtime(
-          coverStore: restarted,
-          resolveNetworkSource: resolve,
-        ).initialize();
-        await restored.restoreSession(
-          items: [PlayableMedia.fromJson(Map<String, dynamic>.from(saved))!],
-          index: 0,
-          position: Duration.zero,
-          shuffle: false,
-        );
-        expect(restored.mediaItem.value!.artUri, edited.artUri);
-      },
-    );
+      final restarted = store();
+      addTearDown(restarted.dispose);
+      final restored = await _runtime(
+        coverStore: restarted,
+        resolveNetworkSource: resolve,
+      ).initialize();
+      await restored.restoreSession(
+        items: [PlayableMedia.fromJson(Map<String, dynamic>.from(saved))!],
+        index: 0,
+        position: Duration.zero,
+        shuffle: false,
+      );
+      expect(restored.mediaItem.value!.artUri, edited.artUri);
+    });
 
     test(
       'a known tag cover wins over the folder cover on every later play',

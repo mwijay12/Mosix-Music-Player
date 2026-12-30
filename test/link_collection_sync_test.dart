@@ -226,9 +226,10 @@ void main() {
           );
           try {
             expect(
-              (await projected.rawQuery(
-                'PRAGMA user_version',
-              )).first.values.first,
+              (await projected.rawQuery('PRAGMA user_version'))
+                  .first
+                  .values
+                  .first,
               2,
             );
             final tables = await projected.rawQuery(
@@ -359,9 +360,8 @@ void main() {
     final store = LinkCollectionSyncStore(() async => db);
     final future = DateTime.now().millisecondsSinceEpoch + 3600000;
     await store.apply([_loved('example:1', future, 'desk')]);
-    await LibraryCollectionsDatabase.withDatabase(
-      db,
-    ).deleteLovedEntry('example:1');
+    await LibraryCollectionsDatabase.withDatabase(db)
+        .deleteLovedEntry('example:1');
     final record = await _change(db, LinkSyncKinds.loved, 'example:1');
     expect(record!['updated_ms'], future + 1);
     expect(record['origin'], await store.deviceId());
@@ -472,16 +472,14 @@ void main() {
 
     // An older delete loses, a newer one wins, an older re-add then loses.
     expect(
-      (await store.apply([
-        _loved('example:1', 900, 'b', deleted: true),
-      ])).applied,
+      (await store.apply([_loved('example:1', 900, 'b', deleted: true)]))
+          .applied,
       0,
     );
     expect(await _keys(db, 'loved_tracks'), ['example:1']);
     expect(
-      (await store.apply([
-        _loved('example:1', 1100, 'b', deleted: true),
-      ])).applied,
+      (await store.apply([_loved('example:1', 1100, 'b', deleted: true)]))
+          .applied,
       1,
     );
     expect(await _keys(db, 'loved_tracks'), isEmpty);
@@ -574,9 +572,8 @@ void main() {
       final directory = await linkSyncTempDirectory();
       final db = await openLinkCollectionsDatabase(directory, 'desk');
       final ids = List.generate(linkSyncPageSize, (i) => 'list-$i');
-      final parents = await LinkCollectionSyncStore(
-        () async => db,
-      ).apply([for (final id in ids) _playlist(id, 1000, 'peer')]);
+      final parents = await LinkCollectionSyncStore(() async => db)
+          .apply([for (final id in ids) _playlist(id, 1000, 'peer')]);
       final batch = db.batch();
       for (final id in ids) {
         batch.insert('playlist_tracks', {
@@ -854,9 +851,8 @@ void main() {
     }
     await sync(phoneStore, deskStore);
     expect(
-      (await deskCollections.loadPlaylistTracks(
-        'pl_1',
-      )).map((track) => track.coverUrl),
+      (await deskCollections.loadPlaylistTracks('pl_1'))
+          .map((track) => track.coverUrl),
       [null, null],
     );
 
@@ -877,9 +873,8 @@ void main() {
     );
     await sync(deskStore, phoneStore);
     expect(
-      (await phoneCollections.loadPlaylistTracks(
-        'pl_1',
-      )).map((track) => (track.id, track.coverUrl)),
+      (await phoneCollections.loadPlaylistTracks('pl_1'))
+          .map((track) => (track.id, track.coverUrl)),
       [('two', cover('two')), ('one', cover('one'))],
     );
     expect(

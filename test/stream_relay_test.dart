@@ -38,9 +38,8 @@ Future<ServerSocket> upstream(
         answered = true;
         final index = count++;
         unawaited(
-          Future.sync(
-            () => onConnection(socket, text, index, gone.future),
-          ).catchError((Object _) {}),
+          Future.sync(() => onConnection(socket, text, index, gone.future))
+              .catchError((Object _) {}),
         );
       },
       onDone: left,
@@ -300,9 +299,8 @@ void main() {
       out.headers
         ..set('accept-ranges', 'bytes')
         ..set('content-type', 'audio/mpeg');
-      final range = RegExp(
-        r'bytes=(\d+)-(\d*)',
-      ).firstMatch(request.headers.value('range') ?? '');
+      final range = RegExp(r'bytes=(\d+)-(\d*)')
+          .firstMatch(request.headers.value('range') ?? '');
       if (range == null) {
         out.contentLength = data.length;
         if (request.method != 'HEAD') out.add(data);

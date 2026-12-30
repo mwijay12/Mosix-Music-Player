@@ -212,9 +212,8 @@ void main() {
         final implementations =
             await PlatformBridge.getBackendImplementations();
         expect(implementations['downloads'], 'rust');
-        final provider = await Directory(
-          '${sources.path}/example.pipeline',
-        ).create();
+        final provider = await Directory('${sources.path}/example.pipeline')
+            .create();
         await File('${provider.path}/manifest.json').writeAsString(
           jsonEncode({
             'name': 'example.pipeline',

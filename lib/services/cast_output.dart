@@ -110,9 +110,8 @@ class MethodChannelCastTransport implements CastTransport {
   @override
   Stream<Object?> events() =>
       eventStream ??
-      const EventChannel(
-        'com.zuancrisp.mosix/cast/events',
-      ).receiveBroadcastStream();
+      const EventChannel('com.zuancrisp.mosix/cast/events')
+          .receiveBroadcastStream();
 }
 
 class DesktopCastTransport implements CastTransport {

@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart' show listEquals;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path/path.dart' as p;
@@ -311,16 +312,14 @@ class SettingsNotifier extends Notifier<AppSettings> {
     if (!PlatformBridge.supportsCoreBackend) return;
 
     await Future.wait([
-      PlatformBridge.setLyricsProviders(snapshot.lyricsProviders).catchError((
-        Object e,
-      ) {
-        _log.w('Failed to sync lyrics providers to backend: $e');
-      }),
-      PlatformBridge.setLyricsFetchOptions(
-        snapshot.lyricsFetchOptions,
-      ).catchError((Object e) {
-        _log.w('Failed to sync lyrics fetch options to backend: $e');
-      }),
+      PlatformBridge.setLyricsProviders(snapshot.lyricsProviders)
+          .catchError((Object e) {
+            _log.w('Failed to sync lyrics providers to backend: $e');
+          }),
+      PlatformBridge.setLyricsFetchOptions(snapshot.lyricsFetchOptions)
+          .catchError((Object e) {
+            _log.w('Failed to sync lyrics fetch options to backend: $e');
+          }),
     ]);
   }
 
@@ -335,11 +334,10 @@ class SettingsNotifier extends Notifier<AppSettings> {
       ).catchError((Object e) {
         _log.w('Failed to sync network compatibility options to backend: $e');
       }),
-      PlatformBridge.setAllowPrivateNetwork(state.allowLocalNetwork).catchError(
-        (Object e) {
-          _log.w('Failed to sync allow local network option to backend: $e');
-        },
-      ),
+      PlatformBridge.setAllowPrivateNetwork(state.allowLocalNetwork)
+          .catchError((Object e) {
+            _log.w('Failed to sync allow local network option to backend: $e');
+          }),
     ]);
   }
 

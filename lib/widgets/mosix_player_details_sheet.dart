@@ -42,9 +42,8 @@ class MosixPlayerDetailsSheet extends ConsumerWidget {
               alignment: AlignmentDirectional.centerStart,
               child: Text(
                 context.l10n.nowPlayingDetails,
-                style: desktopInfoHeadingStyle(
-                  context,
-                ).copyWith(fontWeight: FontWeight.w700),
+                style: desktopInfoHeadingStyle(context)
+                    .copyWith(fontWeight: FontWeight.w700),
               ),
             ),
           ),
@@ -84,9 +83,8 @@ class MosixPlayerDetailsSheet extends ConsumerWidget {
                                     item.title,
                                     maxLines: 2,
                                     overflow: TextOverflow.ellipsis,
-                                    style: desktopInfoValueStyle(
-                                      context,
-                                    ).copyWith(fontWeight: FontWeight.w600),
+                                    style: desktopInfoValueStyle(context)
+                                        .copyWith(fontWeight: FontWeight.w600),
                                   ),
                                   Text(
                                     item.artist ?? '',

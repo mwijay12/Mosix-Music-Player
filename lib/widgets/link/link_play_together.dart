@@ -109,9 +109,8 @@ Future<void> linkStartPlayTogether(
 /// The phone timing as the slider shows it: signed with a real minus sign,
 /// in milliseconds.
 String linkPlayTogetherTimingLabel(AppLocalizations l10n, int shiftMs) {
-  final digits = NumberFormat.decimalPattern(
-    l10n.localeName,
-  ).format(shiftMs.abs());
+  final digits = NumberFormat.decimalPattern(l10n.localeName)
+      .format(shiftMs.abs());
   final sign = shiftMs > 0
       ? '+'
       : shiftMs < 0

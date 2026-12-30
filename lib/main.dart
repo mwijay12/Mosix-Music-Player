@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+
 import 'package:mosix/services/audio_file_open_service.dart';
 import 'package:audio_service/audio_service.dart' show AudioService;
 import 'package:crypto/crypto.dart';
@@ -551,9 +552,8 @@ class _StartupBenchmark {
 
   Future<void> _write(Map<String, Object?> result) async {
     final support = await getApplicationSupportDirectory();
-    await File(
-      '${support.path}/core-backend-probe-result.json',
-    ).writeAsString(jsonEncode({'pid': pid, ...result}), flush: true);
+    await File('${support.path}/core-backend-probe-result.json')
+        .writeAsString(jsonEncode({'pid': pid, ...result}), flush: true);
   }
 }
 

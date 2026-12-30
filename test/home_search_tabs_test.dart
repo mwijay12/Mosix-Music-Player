@@ -1701,9 +1701,8 @@ void main() {
         find.text('Cannot load Found $kind: missing extension source'),
         findsOneWidget,
       );
-      ScaffoldMessenger.of(
-        tester.element(find.byType(HomeTab)),
-      ).removeCurrentSnackBar();
+      ScaffoldMessenger.of(tester.element(find.byType(HomeTab)))
+          .removeCurrentSnackBar();
       await tester.pumpAndSettle();
     }
     expect(find.byType(HomeTab), findsOneWidget);

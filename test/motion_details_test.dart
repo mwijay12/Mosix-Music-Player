@@ -72,9 +72,8 @@ Future<ValueNotifier<bool>> _pump(
           : AppTheme.dark(),
       home: Builder(
         builder: (context) => MediaQuery(
-          data: MediaQuery.of(
-            context,
-          ).copyWith(disableAnimations: look == _Look.reducedMotion),
+          data: MediaQuery.of(context)
+              .copyWith(disableAnimations: look == _Look.reducedMotion),
           child: Scaffold(
             body: Center(
               child: ValueListenableBuilder(
@@ -576,9 +575,8 @@ void main() {
         (on) => ValueListenableBuilder(
           valueListenable: interrupt,
           builder: (context, still, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: still && stop == 'reduced motion'),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: still && stop == 'reduced motion'),
             child: TickerMode(
               enabled: !still || stop != 'hidden',
               child: child!,

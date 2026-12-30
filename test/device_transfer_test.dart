@@ -100,32 +100,29 @@ void main() {
     },
   );
 
-  test(
-    'keeps foreign playlists and leaves the last complete export on failure or cancel',
-    () async {
-      await onPlayer('Mix.m3u8').create(recursive: true);
-      await onPlayer('Mix.m3u8').writeAsString('my playlist');
-      final initial = await send([first]);
-      expect(initial.playlist, 'Mix (2).m3u8');
-      final original = await onPlayer('Mix (2).m3u8').readAsString();
-      final partial = await send([
-        second,
-        song('network://host/file.mp3'),
-        song('/missing/file.mp3'),
-      ]);
-      expect(partial.failed, 2);
-      expect(partial.playlistFailed, isTrue);
-      var stopped = false;
-      final cancelled = await send(
-        [second, first],
-        cancelled: () => stopped,
-        progress: (n, _) => stopped = n == 2,
-      );
-      expect(cancelled.cancelled, isTrue);
-      expect(await onPlayer('Mix (2).m3u8').readAsString(), original);
-      expect(await onPlayer('Mix.m3u8').readAsString(), 'my playlist');
-    },
-  );
+  test('keeps foreign playlists and leaves the last complete export on failure or cancel', () async {
+    await onPlayer('Mix.m3u8').create(recursive: true);
+    await onPlayer('Mix.m3u8').writeAsString('my playlist');
+    final initial = await send([first]);
+    expect(initial.playlist, 'Mix (2).m3u8');
+    final original = await onPlayer('Mix (2).m3u8').readAsString();
+    final partial = await send([
+      second,
+      song('network://host/file.mp3'),
+      song('/missing/file.mp3'),
+    ]);
+    expect(partial.failed, 2);
+    expect(partial.playlistFailed, isTrue);
+    var stopped = false;
+    final cancelled = await send(
+      [second, first],
+      cancelled: () => stopped,
+      progress: (n, _) => stopped = n == 2,
+    );
+    expect(cancelled.cancelled, isTrue);
+    expect(await onPlayer('Mix (2).m3u8').readAsString(), original);
+    expect(await onPlayer('Mix.m3u8').readAsString(), 'my playlist');
+  });
 
   test('sanitizes tags, keeps UTF-8 intact and avoids Music/Music', () async {
     final music = await Directory(onPlayer('').path).create();
@@ -219,9 +216,8 @@ void main() {
     () async {
       const tree = 'content://provider/tree/card%3AMusic';
       folder = const DeviceFolder(tree, 'SD Card/Music');
-      final copy = await File(
-        first.source,
-      ).copy(p.join(root.path, 'temp.flac'));
+      final copy = await File(first.source)
+          .copy(p.join(root.path, 'temp.flac'));
       final writes = <String, String>{};
       messenger.setMockMethodCallHandler(backend, (call) async {
         if (call.method == 'safCopyToTemp') return copy.path;
@@ -368,9 +364,8 @@ void main() {
       }
       await cover.delete();
       await onPlayer('Band/Album/cover.jpg').delete();
-      final embedded = await onPlayer(
-        'Band/Album/01 - Day.flac',
-      ).copy(p.join(music.path, 'embedded.flac'));
+      final embedded = await onPlayer('Band/Album/01 - Day.flac')
+          .copy(p.join(music.path, 'embedded.flac'));
       final result = await send([
         song(embedded.path),
       ], preset: DevicePreset.fiio);

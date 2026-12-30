@@ -144,11 +144,8 @@ List<Track> homeRecommendationPool({
   List<Track> added = const [],
   List<Track> loved = const [],
 }) => filterCollectionSuggestions(
-  interleaveSuggestions([
-    mostPlayed,
-    added,
-    loved,
-  ]).where((track) => track.artistName.trim().isNotEmpty),
+  interleaveSuggestions([mostPlayed, added, loved])
+      .where((track) => track.artistName.trim().isNotEmpty),
   const [],
   limit: homeRecommendationPoolSize,
 );
@@ -238,10 +235,8 @@ class HomeRecommendationOrder {
         ],
         fits: {
           for (final entry in fits.entries)
-            if ((int.tryParse('${entry.key}'), entry.value) case (
-              final key?,
-              final num fit,
-            ) when fit.isFinite)
+            if ((int.tryParse('${entry.key}'), entry.value)
+                case (final key?, final num fit) when fit.isFinite)
               key: fit.toDouble(),
         },
       );

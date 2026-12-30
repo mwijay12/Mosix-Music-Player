@@ -158,12 +158,10 @@ void main() {
         expect(
           songs.map((song) => song.media.toJson()),
           unorderedEquals([
-            playableFromLocal(
-              LocalLibraryItem.fromJson(local.toJson()),
-            ).toJson(),
-            playableFromHistory(
-              DownloadHistoryItem.fromJson(download.toJson()),
-            ).toJson(),
+            playableFromLocal(LocalLibraryItem.fromJson(local.toJson()))
+                .toJson(),
+            playableFromHistory(DownloadHistoryItem.fromJson(download.toJson()))
+                .toJson(),
           ]),
           reason: sort,
         );
@@ -217,30 +215,33 @@ void main() {
     },
   );
 
-  test('concurrent reads own their order and leave no temporary rows', () async {
-    await _seed(1025);
-    final library = LibraryDatabase.instance;
-    await library.getQueueCounts(const QueueLibraryDbQuery());
-    final db = await library.database;
-    Future<String?> stamp() =>
-        sqlite.readWriteStamp(db, ['main', 'history_db']);
-    final before = await stamp();
-    expect(before, isNotNull);
-    Future<List<String>> read(String sort) => library.readPlaybackTracks(
-      QueueLibraryDbQuery(sortMode: sort),
-      (row) => row['id'] as String,
-    );
-    final results = await Future.wait([read('a-z'), read('z-a')]);
-    expect(results.first, hasLength(1025));
-    expect(results.last, results.first.reversed);
-    expect(await stamp(), before);
-    expect(
-      await db.rawQuery(
-        "SELECT name FROM sqlite_temp_master WHERE name LIKE 'playback_order_%'",
-      ),
-      isEmpty,
-    );
-  });
+  test(
+    'concurrent reads own their order and leave no temporary rows',
+    () async {
+      await _seed(1025);
+      final library = LibraryDatabase.instance;
+      await library.getQueueCounts(const QueueLibraryDbQuery());
+      final db = await library.database;
+      Future<String?> stamp() =>
+          sqlite.readWriteStamp(db, ['main', 'history_db']);
+      final before = await stamp();
+      expect(before, isNotNull);
+      Future<List<String>> read(String sort) => library.readPlaybackTracks(
+        QueueLibraryDbQuery(sortMode: sort),
+        (row) => row['id'] as String,
+      );
+      final results = await Future.wait([read('a-z'), read('z-a')]);
+      expect(results.first, hasLength(1025));
+      expect(results.last, results.first.reversed);
+      expect(await stamp(), before);
+      expect(
+        await db.rawQuery(
+          "SELECT name FROM sqlite_temp_master WHERE name LIKE 'playback_order_%'",
+        ),
+        isEmpty,
+      );
+    },
+  );
 
   test(
     'cancelled and failed queue reads discard partial data and release keys',

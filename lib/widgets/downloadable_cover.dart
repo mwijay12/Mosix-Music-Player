@@ -39,9 +39,8 @@ Future<void> saveCoverArt(
 }) async {
   final url = normalizeRemoteHttpUrl(coverUrl) ?? '';
   if (url.isEmpty) {
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(context.l10n.trackCoverNoSource)));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(context.l10n.trackCoverNoSource)));
     return;
   }
 

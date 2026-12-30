@@ -226,9 +226,8 @@ class DesktopInspector extends ConsumerWidget {
                 header: true,
                 child: Text(
                   title,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.w600,
-                  ),
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.w600),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),
@@ -381,9 +380,8 @@ class DesktopInspector extends ConsumerWidget {
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: Theme.of(
-                        context,
-                      ).colorScheme.shadow.withValues(alpha: 0.2),
+                      color: Theme.of(context).colorScheme.shadow
+                          .withValues(alpha: 0.2),
                       blurRadius: 24,
                       offset: towardPage,
                     ),

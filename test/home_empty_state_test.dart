@@ -236,9 +236,8 @@ void main() {
         ),
       ),
     );
-    ProviderScope.containerOf(
-      tester.element(find.byType(HomeTab)),
-    ).invalidate(homeRecentlyAddedProvider);
+    ProviderScope.containerOf(tester.element(find.byType(HomeTab)))
+        .invalidate(homeRecentlyAddedProvider);
     for (var frame = 0; frame < 5; frame++) {
       await tester.pump(const Duration(milliseconds: 16));
     }

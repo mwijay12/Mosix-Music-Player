@@ -469,9 +469,8 @@ void main() {
       () async {
         final directory = await Directory.systemTemp.createTemp('smtc-cover-');
         addTearDown(() => directory.delete(recursive: true));
-        final file = await File(
-          'assets/images/logo.png',
-        ).copy('${directory.path}/Björk cover.png');
+        final file = await File('assets/images/logo.png')
+            .copy('${directory.path}/Björk cover.png');
         await service.setMediaItem(
           SetMediaItemRequest(
             mediaItem: MediaItemMessage(

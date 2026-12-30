@@ -206,9 +206,8 @@ class _AlbumDescriptionState extends State<AlbumDescription> {
                         icon: context.isMosix
                             ? CupertinoIcons.xmark
                             : Icons.close,
-                        tooltip: MaterialLocalizations.of(
-                          context,
-                        ).closeButtonTooltip,
+                        tooltip: MaterialLocalizations.of(context)
+                            .closeButtonTooltip,
                         onPressed: () => Navigator.of(context).pop(),
                       ),
                       Expanded(

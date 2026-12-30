@@ -36,8 +36,10 @@ void setUpTabletShell() {
   setUp(() {
     schedulingStrategy = SchedulerBinding.instance.schedulingStrategy;
     // Idle tab preloads otherwise poll between frames under fake time.
-    SchedulerBinding.instance.schedulingStrategy =
-        ({required priority, required scheduler}) => true;
+    SchedulerBinding.instance.schedulingStrategy = ({
+      required priority,
+      required scheduler,
+    }) => true;
     SharedPreferences.setMockInitialValues({});
     messenger.setMockMethodCallHandler(backend, (_) async => null);
     debugDesktopPlatformOverride = false;
@@ -191,10 +193,8 @@ class _Collections extends LibraryCollectionsNotifier {
 /// Changes the library's playlists under the shell.
 void showPlaylists(WidgetTester tester, List<UserPlaylistCollection> lists) =>
     (ProviderScope.containerOf(
-              tester.element(find.byType(MainShell)),
-            ).read(libraryCollectionsProvider.notifier)
-            as _Collections)
-        .show(lists);
+      tester.element(find.byType(MainShell)),
+    ).read(libraryCollectionsProvider.notifier) as _Collections).show(lists);
 
 class _Playing extends PlayingPlaylist {
   _Playing(this.id);

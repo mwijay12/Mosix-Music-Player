@@ -573,9 +573,9 @@ class _NetworkStorageScreenState extends ConsumerState<NetworkStorageScreen> {
                                   const SizedBox(height: 8),
                                   Text(
                                     context.l10n.networkUploadDescription,
-                                    style: Theme.of(
-                                      context,
-                                    ).textTheme.bodySmall,
+                                    style: Theme.of(context)
+                                        .textTheme
+                                        .bodySmall,
                                   ),
                                   if (_selectingDestination)
                                     const AppProgressIndicator.linear(),
@@ -650,9 +650,9 @@ class _NetworkStorageScreenState extends ConsumerState<NetworkStorageScreen> {
                                             : context
                                                   .l10n
                                                   .networkLibraryDescription,
-                                        style: Theme.of(
-                                          context,
-                                        ).textTheme.bodySmall,
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .bodySmall,
                                       ),
                                       if (connection.writable) ...[
                                         const SizedBox(height: 12),
@@ -683,9 +683,9 @@ class _NetworkStorageScreenState extends ConsumerState<NetworkStorageScreen> {
                                           context
                                               .l10n
                                               .networkDownloadDescription,
-                                          style: Theme.of(
-                                            context,
-                                          ).textTheme.bodySmall,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .bodySmall,
                                         ),
                                         if (_selectingDestination)
                                           const AppProgressIndicator.linear(),
@@ -777,9 +777,9 @@ class _NetworkStorageScreenState extends ConsumerState<NetworkStorageScreen> {
                               '${_subsonic ? '' : '\n/${widget.path}'}',
                               style: Theme.of(context).textTheme.bodyMedium
                                   ?.copyWith(
-                                    color: Theme.of(
-                                      context,
-                                    ).colorScheme.onSurfaceVariant,
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .onSurfaceVariant,
                                   ),
                             ),
                           ),
@@ -1578,9 +1578,8 @@ class _NetworkConnectionFormState
             style: desktopInfoValueStyle(context),
             decoration: desktopInfoFieldDecoration(context, hintText: hint)
                 .copyWith(
-                  errorStyle: desktopInfoNoteStyle(
-                    context,
-                  ).copyWith(fontSize: 11, color: _desktopRed(context)),
+                  errorStyle: desktopInfoNoteStyle(context)
+                      .copyWith(fontSize: 11, color: _desktopRed(context)),
                 ),
             validator: validate,
             textInputAction: TextInputAction.next,
@@ -1890,9 +1889,8 @@ class _NetworkConnectionFormState
                                       ),
                                       child: Text(
                                         l10n.networkSmbEncryptDescription,
-                                        style: desktopInfoNoteStyle(
-                                          context,
-                                        ).copyWith(fontSize: 11),
+                                        style: desktopInfoNoteStyle(context)
+                                            .copyWith(fontSize: 11),
                                       ),
                                     ),
                                   ],
@@ -1933,9 +1931,8 @@ class _NetworkConnectionFormState
                                 '',
                                 Text(
                                   l10n.networkStreamQualityDescription,
-                                  style: desktopInfoNoteStyle(
-                                    context,
-                                  ).copyWith(fontSize: 11),
+                                  style: desktopInfoNoteStyle(context)
+                                      .copyWith(fontSize: 11),
                                 ),
                               ),
                             ],
@@ -1970,9 +1967,8 @@ class _NetworkConnectionFormState
                                         protocol: _protocol,
                                       ),
                                     },
-                                    style: desktopInfoNoteStyle(
-                                      context,
-                                    ).copyWith(color: colors.onSurface),
+                                    style: desktopInfoNoteStyle(context)
+                                        .copyWith(color: colors.onSurface),
                                   ),
                                 ),
                               ],
@@ -2229,9 +2225,9 @@ class _NetworkConnectionFormState
                             context.l10n.networkStorageDescription,
                             style: Theme.of(context).textTheme.bodySmall
                                 ?.copyWith(
-                                  color: Theme.of(
-                                    context,
-                                  ).colorScheme.onSurfaceVariant,
+                                  color: Theme.of(context)
+                                      .colorScheme
+                                      .onSurfaceVariant,
                                 ),
                           ),
                         ),
@@ -2297,9 +2293,9 @@ class _NetworkConnectionFormState
                                     child: Text(
                                       context.l10n.networkRemoveConnection,
                                       style: TextStyle(
-                                        color: Theme.of(
-                                          context,
-                                        ).colorScheme.error,
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .error,
                                       ),
                                     ),
                                   )
@@ -2308,9 +2304,9 @@ class _NetworkConnectionFormState
                                     onPressed: _busy ? null : _remove,
                                     icon: const Icon(Icons.link_off),
                                     style: TextButton.styleFrom(
-                                      foregroundColor: Theme.of(
-                                        context,
-                                      ).colorScheme.error,
+                                      foregroundColor: Theme.of(context)
+                                          .colorScheme
+                                          .error,
                                     ),
                                     child: Text(
                                       context.l10n.networkRemoveConnection,
@@ -2718,10 +2714,8 @@ class _NetworkMessage extends StatelessWidget {
               const SizedBox(height: 20),
               Text(
                 message,
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: scheme.onSurfaceVariant,
-                  height: 1.45,
-                ),
+                style: Theme.of(context).textTheme.bodyMedium
+                    ?.copyWith(color: scheme.onSurfaceVariant, height: 1.45),
               ),
               if (action != null) ...[const SizedBox(height: 24), action],
             ],
@@ -2814,9 +2808,8 @@ class _LinkStreamQualityPageState extends State<_LinkStreamQualityPage> {
         ),
       );
     } catch (error) {
-      AppLogger(
-        'NetworkConnection',
-      ).w('Stream quality not saved: type=${error.runtimeType}');
+      AppLogger('NetworkConnection')
+          .w('Stream quality not saved: type=${error.runtimeType}');
       if (!mounted) return;
       // The chips show what is stored.
       setState(() {

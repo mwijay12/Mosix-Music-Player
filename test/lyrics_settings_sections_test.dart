@@ -467,9 +467,8 @@ void main() {
         expect(tester.takeException(), isNull);
       }
       // Search has nothing to land on.
-      final titles = SettingsSearchCatalog(
-        _l10n,
-      ).lyrics.map((entry) => entry.title);
+      final titles = SettingsSearchCatalog(_l10n).lyrics
+          .map((entry) => entry.title);
       expect(titles, isNot(contains(_l10n.lyricsPlayerPreview)));
     });
   }

@@ -78,9 +78,8 @@ Future<TextEditingController> _host(
         child: MaterialApp(
           theme: mosix ? MosixTheme.build(Brightness.light) : AppTheme.light(),
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: reducedMotion),
             child: child!,
           ),
           home: Scaffold(

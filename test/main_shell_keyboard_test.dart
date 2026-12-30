@@ -112,9 +112,8 @@ void main() {
             theme: mosix ? MosixTheme.build(Brightness.dark) : AppTheme.dark(),
             builder: tv
                 ? (context, child) => MediaQuery(
-                    data: MediaQuery.of(
-                      context,
-                    ).copyWith(navigationMode: NavigationMode.directional),
+                    data: MediaQuery.of(context)
+                        .copyWith(navigationMode: NavigationMode.directional),
                     child: AdaptiveUiScaler(
                       child: SafeArea(
                         minimum: const EdgeInsets.symmetric(

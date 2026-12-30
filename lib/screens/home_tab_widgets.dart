@@ -61,10 +61,9 @@ const double _plainHeadingGap = 12;
 /// How far a plain heading starts inside its rows, on the page title's edge.
 const double _plainHeadingInset = 8;
 
-TextStyle? _plainHeadingStyle(BuildContext context) => Theme.of(context)
-    .textTheme
-    .titleLarge
-    ?.copyWith(color: Theme.of(context).colorScheme.onSurface);
+TextStyle? _plainHeadingStyle(BuildContext context) =>
+    Theme.of(context).textTheme.titleLarge
+        ?.copyWith(color: Theme.of(context).colorScheme.onSurface);
 
 /// A song's quality, Dolby Atmos and In Library as one quiet line of text
 /// after the artist, in place of tinted badges.
@@ -1068,9 +1067,8 @@ class _CollectionItemWidget extends StatelessWidget {
                       const SizedBox(height: 2),
                       Text(
                         subtitleOf(context, item),
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
-                        ),
+                        style: Theme.of(context).textTheme.bodySmall
+                            ?.copyWith(color: colorScheme.onSurfaceVariant),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                       ),
@@ -1349,9 +1347,8 @@ class _QuickPicksPageViewState extends State<_QuickPicksPageView> {
                   widget.section.title,
                   style: plain
                       ? _plainHeadingStyle(context)
-                      : Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.bold,
-                        ),
+                      : Theme.of(context).textTheme.titleMedium
+                            ?.copyWith(fontWeight: FontWeight.bold),
                 ),
               ),
               if (isDesktopPlatform && totalPages > 1)
@@ -1568,9 +1565,8 @@ class _QuickPicksPageViewState extends State<_QuickPicksPageView> {
                             fontWeight: FontWeight.w500,
                             color: widget.colorScheme.onSurface,
                           )
-                        : Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: widget.colorScheme.onSurface,
-                          ),
+                        : Theme.of(context).textTheme.bodyMedium
+                              ?.copyWith(color: widget.colorScheme.onSurface),
                   ),
                   if (item.artists.isNotEmpty)
                     ClickableArtistName(

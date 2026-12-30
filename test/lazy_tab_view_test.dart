@@ -297,9 +297,8 @@ void main() {
         builder: (context, child) => ValueListenableBuilder<double>(
           valueListenable: keyboard,
           builder: (context, bottom, _) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(viewInsets: EdgeInsets.only(bottom: bottom)),
+            data: MediaQuery.of(context)
+                .copyWith(viewInsets: EdgeInsets.only(bottom: bottom)),
             child: child!,
           ),
         ),

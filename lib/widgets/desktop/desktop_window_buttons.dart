@@ -53,9 +53,8 @@ class _DesktopWindowButtonsState extends State<DesktopWindowButtons> {
     final labels = {
       DesktopWindowButton.minimize: context.l10n.desktopMinimizeWindow,
       DesktopWindowButton.maximize: context.l10n.desktopZoomWindow,
-      DesktopWindowButton.close: MaterialLocalizations.of(
-        context,
-      ).closeButtonTooltip,
+      DesktopWindowButton.close: MaterialLocalizations.of(context)
+          .closeButtonTooltip,
     };
     return ListenableBuilder(
       listenable: _listenable,

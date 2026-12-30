@@ -294,9 +294,8 @@ void main() {
           ),
         ),
       );
-      final page = Navigator.of(
-        tester.element(find.byType(CollectionPress)),
-      ).context;
+      final page = Navigator.of(tester.element(find.byType(CollectionPress)))
+          .context;
       final side = CollectionHero.sideOnPage(page, HeroPictureKind.cover)!;
       final provider = coverImageProvider(
         _cover(0),

@@ -604,9 +604,8 @@ class MosixPageSheetHeader extends StatelessWidget {
                   final painter = TextPainter(
                     text: TextSpan(
                       text: title,
-                      style: DefaultTextStyle.of(
-                        context,
-                      ).style.merge(titleStyle),
+                      style: DefaultTextStyle.of(context).style
+                          .merge(titleStyle),
                     ),
                     textDirection: Directionality.of(context),
                     textScaler: MediaQuery.textScalerOf(context),

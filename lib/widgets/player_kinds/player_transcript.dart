@@ -311,9 +311,8 @@ class _TranscriptEmpty extends ConsumerWidget {
                 ? l10n.transcriptFailed
                 : l10n.transcriptEmpty,
             textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-              color: colorScheme.onSurfaceVariant,
-            ),
+            style: Theme.of(context).textTheme.bodyMedium
+                ?.copyWith(color: colorScheme.onSurfaceVariant),
           ),
           if (job != null) ...[
             const SizedBox(height: 16),

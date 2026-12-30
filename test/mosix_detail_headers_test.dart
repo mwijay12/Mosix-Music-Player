@@ -28,9 +28,8 @@ void main() {
         child: MaterialApp(
           theme: MosixTheme.build(Brightness.dark),
           builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(textScaler: const TextScaler.linear(2)),
+            data: MediaQuery.of(context)
+                .copyWith(textScaler: const TextScaler.linear(2)),
             child: child!,
           ),
           home: const Scaffold(
@@ -121,9 +120,8 @@ void main() {
           ),
         );
         await tester.pumpAndSettle();
-        final scheme = Theme.of(
-          tester.element(find.text('Artist action')),
-        ).colorScheme;
+        final scheme = Theme.of(tester.element(find.text('Artist action')))
+            .colorScheme;
         expect(scheme.primary.toARGB32(), expected.toARGB32());
         final foreground = scheme.onPrimary.computeLuminance();
         final background = scheme.primary.computeLuminance();
@@ -278,9 +276,8 @@ void main() {
         ),
       ),
     );
-    final scheme = Theme.of(
-      tester.element(find.text('Album action')),
-    ).colorScheme;
+    final scheme = Theme.of(tester.element(find.text('Album action')))
+        .colorScheme;
     expect(scheme.surface.toARGB32(), tinted.toARGB32());
     expect(scheme.surface.r, isNot(scheme.surface.b));
     await tester.pumpWidget(const SizedBox());
@@ -486,9 +483,8 @@ void main() {
                   ),
                 ),
                 builder: (context, child) => MediaQuery(
-                  data: MediaQuery.of(
-                    context,
-                  ).copyWith(disableAnimations: reduceMotion),
+                  data: MediaQuery.of(context)
+                      .copyWith(disableAnimations: reduceMotion),
                   child: child!,
                 ),
                 home: CollectionScaffold(
@@ -609,9 +605,8 @@ void main() {
               child: MaterialApp(
                 theme: MosixTheme.build(brightness),
                 builder: (context, child) => MediaQuery(
-                  data: MediaQuery.of(
-                    context,
-                  ).copyWith(textScaler: TextScaler.linear(scale)),
+                  data: MediaQuery.of(context)
+                      .copyWith(textScaler: TextScaler.linear(scale)),
                   child: child!,
                 ),
                 home: CollectionScaffold(
@@ -621,8 +616,7 @@ void main() {
                   bottomInset: 0,
                   appBar: AlbumDetailHeader(
                     immersive: true,
-                    title:
-                        'A long album title that must wrap without hiding any of its controls',
+                    title: 'A long album title that must wrap without hiding any of its controls',
                     expandedHeight: 400,
                     showTitleInAppBar: false,
                     background: const ColoredBox(
@@ -806,9 +800,8 @@ void main() {
           child: MaterialApp(
             theme: MosixTheme.build(Brightness.dark),
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(textScaler: const TextScaler.linear(2)),
+              data: MediaQuery.of(context)
+                  .copyWith(textScaler: const TextScaler.linear(2)),
               child: child!,
             ),
             home: Builder(

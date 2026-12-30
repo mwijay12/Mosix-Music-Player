@@ -160,9 +160,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
                     artistId: item.track.artistId,
                     coverUrl: item.track.coverUrl,
                     extensionId: item.track.source,
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                    style: Theme.of(context).textTheme.bodySmall
+                        ?.copyWith(color: colorScheme.onSurfaceVariant),
                   ),
                   if (item.status == DownloadStatus.downloading) ...[
                     const SizedBox(height: 5),
@@ -185,9 +184,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
                       '${context.l10n.networkUploading}${item.bytesTotal > 0 ? ' • ${(100 * item.bytesReceived / item.bytesTotal).round()}%' : ''}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                        color: colorScheme.primary,
-                      ),
+                      style: Theme.of(context).textTheme.labelSmall
+                          ?.copyWith(color: colorScheme.primary),
                     ),
                   ],
                   if (item.status == DownloadStatus.failed) ...[
@@ -537,9 +535,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
         _localizedDownloadError(context, _downloadErrorForDisplay(item)),
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
-        style: Theme.of(
-          context,
-        ).textTheme.labelSmall?.copyWith(color: colorScheme.error),
+        style: Theme.of(context).textTheme.labelSmall
+            ?.copyWith(color: colorScheme.error),
       );
     }
 
@@ -1529,9 +1526,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
         Widget artist() => ClickableArtistName(
           artistName: item.artistName,
           coverUrl: item.coverUrl,
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: textColor),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: textColor),
         );
         Widget details() => Row(
           children: [
@@ -1556,9 +1552,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
                 dateStr,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: Theme.of(
-                  context,
-                ).textTheme.labelSmall?.copyWith(color: textColor),
+                style: Theme.of(context).textTheme.labelSmall
+                    ?.copyWith(color: textColor),
               ),
             ),
             if (quality != null && quality.isNotEmpty) ...[
@@ -1610,9 +1605,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
     required String details,
     PinnedRowMeasurements? measure,
   }) {
-    final style = Theme.of(
-      context,
-    ).textTheme.bodyMedium?.copyWith(color: textColor);
+    final style = Theme.of(context).textTheme.bodyMedium
+        ?.copyWith(color: textColor);
     Widget line() => LayoutBuilder(
       builder: (context, constraints) => Row(
         children: [
@@ -1703,9 +1697,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
           return Consumer(
             builder: (context, ref, child) => RowActionReveal(
               pinned: ref.watch(
-                mediaItemPlaybackUiProvider(
-                  playbackKey,
-                ).select((playback) => playback.isCurrent),
+                mediaItemPlaybackUiProvider(playbackKey)
+                    .select((playback) => playback.isCurrent),
               ),
               child: child!,
             ),
@@ -1926,9 +1919,8 @@ extension _QueueTabItemWidgets on _QueueTabState {
         subtitle: ClickableArtistName(
           artistName: item.artistName,
           coverUrl: item.coverUrl,
-          style: Theme.of(
-            context,
-          ).textTheme.labelSmall?.copyWith(color: colorScheme.onSurfaceVariant),
+          style: Theme.of(context).textTheme.labelSmall
+              ?.copyWith(color: colorScheme.onSurfaceVariant),
         ),
       ),
     );

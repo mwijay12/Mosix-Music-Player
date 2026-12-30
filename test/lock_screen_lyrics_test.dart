@@ -235,36 +235,39 @@ void main() {
       expect(timeline.at(_seconds(8)).line, 'Light');
     });
 
-    test('splits each saved text by its own words inside the original bounds', () {
-      final lyrics = LyricsParser.parse(
-        '[00:01.00]<00:01.00>朝<00:09.00>\n'
-        '[x-romanized:1000:Asa no hikari sora ni afureru]\n'
-        '[x-romanized-words:1000:<00:01.00>Asa no hikari <00:03.00>sora ni afureru<00:06.00>]\n'
-        '[x-translated:1000:Morning light fills the sky]\n'
-        '[x-translated-words:1000:<00:01.00>Morning light <00:06.00>fills the sky<00:11.00>]',
-      );
-      for (final (choice, first, second, split) in [
-        (romanization, 'Asa no hikari', 'sora ni afureru', 3.5),
-        (translation, 'Morning light', 'fills the sky', 6.5),
-      ]) {
-        final timeline = LockScreenLyricTimeline(
-          lyrics.lines,
-          offset: _seconds(0.5),
-          preference: choice,
+    test(
+      'splits each saved text by its own words inside the original bounds',
+      () {
+        final lyrics = LyricsParser.parse(
+          '[00:01.00]<00:01.00>朝<00:09.00>\n'
+          '[x-romanized:1000:Asa no hikari sora ni afureru]\n'
+          '[x-romanized-words:1000:<00:01.00>Asa no hikari <00:03.00>sora ni afureru<00:06.00>]\n'
+          '[x-translated:1000:Morning light fills the sky]\n'
+          '[x-translated-words:1000:<00:01.00>Morning light <00:06.00>fills the sky<00:11.00>]',
         );
-        expect(timeline.at(_seconds(1)).line, isNull);
-        expect(timeline.at(_seconds(1.5)), (
-          line: first,
-          next: _seconds(split),
-        ));
-        expect(timeline.at(_seconds(split)), (
-          line: second,
-          next: _seconds(9.5),
-        ));
-        expect(timeline.at(_seconds(9.5)).line, isNull);
-      }
-      expect(lyrics.lines.single.text, '朝');
-    });
+        for (final (choice, first, second, split) in [
+          (romanization, 'Asa no hikari', 'sora ni afureru', 3.5),
+          (translation, 'Morning light', 'fills the sky', 6.5),
+        ]) {
+          final timeline = LockScreenLyricTimeline(
+            lyrics.lines,
+            offset: _seconds(0.5),
+            preference: choice,
+          );
+          expect(timeline.at(_seconds(1)).line, isNull);
+          expect(timeline.at(_seconds(1.5)), (
+            line: first,
+            next: _seconds(split),
+          ));
+          expect(timeline.at(_seconds(split)), (
+            line: second,
+            next: _seconds(9.5),
+          ));
+          expect(timeline.at(_seconds(9.5)).line, isNull);
+        }
+        expect(lyrics.lines.single.text, '朝');
+      },
+    );
 
     test(
       'untimed text uses the source word end but never its word positions',

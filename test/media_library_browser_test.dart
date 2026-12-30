@@ -491,9 +491,8 @@ void main() {
       ],
     );
     final browser = _browser(library: library);
-    final artist = (await browser.children(
-      MediaLibraryBrowser.artistsId,
-    )).single;
+    final artist = (await browser.children(MediaLibraryBrowser.artistsId))
+        .single;
     for (final parent in [MediaLibraryBrowser.albumsId, artist.id]) {
       final first = await browser.children(parent);
       expect(first.first.title, 'Album 000');
@@ -546,9 +545,8 @@ void main() {
           album: [for (var i = 0; i < 123; i++) _download('t$i', track: i + 1)],
         ),
       );
-      final album = (await browser.children(
-        MediaLibraryBrowser.albumsId,
-      )).single;
+      final album = (await browser.children(MediaLibraryBrowser.albumsId))
+          .single;
       final first = await browser.children(album.id);
       expect(first, hasLength(51));
       expect(first.last.playable, isFalse);
@@ -800,9 +798,9 @@ void main() {
         coverProvider: () async => null,
       );
       expect(
-        art(
-          await without.children(MediaLibraryBrowser.albumsId),
-        ).values.nonNulls,
+        art(await without.children(MediaLibraryBrowser.albumsId))
+            .values
+            .nonNulls,
         ['https://covers.example/w.jpg'],
       );
     });
@@ -819,9 +817,9 @@ void main() {
           return answer as BrowserCoverProvider?;
         },
       );
-      Future<String?> shown() async => (await browser.children(
-        MediaLibraryBrowser.albumsId,
-      )).single.artUri?.toString();
+      Future<String?> shown() async =>
+          (await browser.children(MediaLibraryBrowser.albumsId)).single.artUri
+              ?.toString();
 
       expect(await shown(), isNull);
       expect(await shown(), isNull);

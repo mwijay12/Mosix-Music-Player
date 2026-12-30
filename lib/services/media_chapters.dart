@@ -22,8 +22,9 @@ class MediaChapter {
   final String? link;
 }
 
-typedef MediaChapterLoader =
-    Future<List<MediaChapter>> Function(PlayableMedia media);
+typedef MediaChapterLoader = Future<List<MediaChapter>> Function(
+  PlayableMedia media,
+);
 
 /// The chapters of queue items. Each kind registers how its own are read.
 class MediaChapters {

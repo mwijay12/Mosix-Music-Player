@@ -528,9 +528,8 @@ class _LocalAlbumScreenState extends ConsumerState<LocalAlbumScreen>
     final path = _artworkLookupPath;
     if (path == null) return null;
     return ref.watch(
-      libraryAlbumArtworkForSongProvider(
-        path,
-      ).select((artwork) => artwork.value?.record?.coverFile),
+      libraryAlbumArtworkForSongProvider(path)
+          .select((artwork) => artwork.value?.record?.coverFile),
     );
   }
 
@@ -653,9 +652,9 @@ class _LocalAlbumScreenState extends ConsumerState<LocalAlbumScreen>
 
   Iterable<LocalLibraryItem> _selectedFlacEligibleItems(
     List<LocalLibraryItem> allTracks,
-  ) => selectedAlbumTracks(
-    allTracks,
-  ).where(LocalTrackRedownloadService.isFlacUpgradeEligible);
+  ) =>
+      selectedAlbumTracks(allTracks)
+          .where(LocalTrackRedownloadService.isFlacUpgradeEligible);
 
   Future<void> _queueSelectedAsFlac(List<LocalLibraryItem> allTracks) =>
       queueLocalTracksAsFlac(

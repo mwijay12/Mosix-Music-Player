@@ -399,9 +399,9 @@ void main() {
         try {
           await db.rawQuery('EXPLAIN QUERY PLAN $sql', args);
         } on DatabaseException catch (error) {
-          final table = RegExp(
-            r'no such table: ([\w.]+)',
-          ).firstMatch('$error')?.group(1);
+          final table = RegExp(r'no such table: ([\w.]+)')
+              .firstMatch('$error')
+              ?.group(1);
           expect(table, isNotNull, reason: '$error');
           transient.add(table!);
           sqls.remove(sql);
@@ -488,9 +488,8 @@ void main() {
         ),
     ]);
     recording = false;
-    final plan = (await _plans({
-      history: statements[history]!,
-    })).values.single.split('\n');
+    final plan = (await _plans({history: statements[history]!})).values.single
+        .split('\n');
     expect(plan.where((detail) => detail.startsWith('SCAN h')), isEmpty);
     expect(
       plan.where((detail) => detail.startsWith('SEARCH h USING INDEX')),
@@ -602,9 +601,8 @@ void main() {
     final native = File(
       'android/app/src/main/kotlin/com/zuancrisp/mosix/NativeHistoryStore.kt',
     ).readAsStringSync();
-    final list = RegExp(
-      r'unusedHistoryIndexes = listOf\(([^)]*)\)',
-    ).firstMatch(native);
+    final list = RegExp(r'unusedHistoryIndexes = listOf\(([^)]*)\)')
+        .firstMatch(native);
     expect(list, isNotNull);
     expect(
       RegExp(r'"(\w+)"').allMatches(list!.group(1)!).map((m) => m.group(1)),

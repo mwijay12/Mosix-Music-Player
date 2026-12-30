@@ -340,9 +340,8 @@ void main() {
             child: MaterialApp(
               theme: AppTheme.light(),
               builder: (context, child) => MediaQuery(
-                data: MediaQuery.of(
-                  context,
-                ).copyWith(disableAnimations: reducedMotion),
+                data: MediaQuery.of(context)
+                    .copyWith(disableAnimations: reducedMotion),
                 child: child!,
               ),
               home: Scaffold(
@@ -794,9 +793,8 @@ void main() {
         expect(row.bottom, lessThanOrEqualTo(bar.top));
 
         // A wheel to the end leaves the last row clear too.
-        final list = Scrollable.of(
-          tester.element(find.text('Song 59')),
-        ).position;
+        final list = Scrollable.of(tester.element(find.text('Song 59')))
+            .position;
         list.jumpTo(0);
         await tester.pumpAndSettle();
         list.jumpTo(list.maxScrollExtent);
@@ -929,9 +927,8 @@ void main() {
         if (tester.getCenter(text).dy > header) expected = i;
       }
       expect(expected, greaterThan(4));
-      FocusScope.of(
-        tester.element(find.text('Song $expected')),
-      ).requestScopeFocus();
+      FocusScope.of(tester.element(find.text('Song $expected')))
+          .requestScopeFocus();
       await tester.pump();
       await tester.sendKeyEvent(LogicalKeyboardKey.arrowUp);
       await tester.pumpAndSettle();

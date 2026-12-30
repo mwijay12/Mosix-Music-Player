@@ -95,9 +95,8 @@ Future<void> _until(
 
 Future<String> _refreshed(WidgetTester tester, String key) async {
   String? file;
-  final changes = CoverCacheManager.replacements(
-    key,
-  ).listen((path) => file = path);
+  final changes = CoverCacheManager.replacements(key)
+      .listen((path) => file = path);
   try {
     await _until(tester, () => file != null);
     return file!;

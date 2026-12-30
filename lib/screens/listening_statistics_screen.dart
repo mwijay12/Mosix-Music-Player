@@ -380,9 +380,8 @@ class _ListeningStatisticsScreenState
       for (final days in _periods)
         days == 0 ? '$_year' : context.l10n.listeningStatsDays(days),
     ];
-    final style = Theme.of(
-      context,
-    ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600);
+    final style = Theme.of(context).textTheme.bodyMedium
+        ?.copyWith(fontWeight: FontWeight.w600);
     var widest = 0.0;
     for (final label in labels) {
       final painter = TextPainter(
@@ -664,9 +663,8 @@ class _ListeningStatisticsScreenState
               children: [
                 for (final day in recentDays)
                   _DesktopActivityRow(
-                    label: DateFormat.MMMd(
-                      locale,
-                    ).format(DateTime.parse(day.key)),
+                    label: DateFormat.MMMd(locale)
+                        .format(DateTime.parse(day.key)),
                     minutes: _dayMinutes(day.value),
                     fraction: peakDay == 0 ? 0 : day.value / peakDay,
                   ),

@@ -637,9 +637,8 @@ void main() {
       const copied = 'cccccccccccccccccccccccccccccccc';
       final copy = '${dir.path}/$copied.$linkUploadCopyExtension';
       await File(copy).writeAsBytes([1]);
-      await File(
-        '${dir.path}/$fileId.$linkUploadCopyExtension',
-      ).writeAsBytes([1]);
+      await File('${dir.path}/$fileId.$linkUploadCopyExtension')
+          .writeAsBytes([1]);
       final files = await linkReceivedFiles(dir.path);
       expect(files[fileId], '${dir.path}/$fileId.flac');
       expect(files[copied], copy);
@@ -663,9 +662,8 @@ void main() {
       );
       addTearDown(arriving.close);
       await File('${dir.path}/$fileId.flac').delete();
-      await File(
-        '${dir.path}/$fileId.$linkUploadCopyExtension',
-      ).writeAsBytes([1]);
+      await File('${dir.path}/$fileId.$linkUploadCopyExtension')
+          .writeAsBytes([1]);
       LinkDesktopOps(
         player: player,
         downloads: downloads,

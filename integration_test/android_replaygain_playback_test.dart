@@ -28,9 +28,8 @@ void main() {
     final cache = await getTemporaryDirectory();
     final root = await cache.createTemp('gain-');
     addTearDown(() => root.delete(recursive: true));
-    final extensions = await Directory(
-      p.join(root.path, 'extensions'),
-    ).create();
+    final extensions = await Directory(p.join(root.path, 'extensions'))
+        .create();
     final data = await Directory(p.join(root.path, 'data')).create();
     final media = await Directory(p.join(root.path, 'media')).create();
     await PlatformBridge.initExtensionSystem(
@@ -42,9 +41,8 @@ void main() {
       allowedDirectories: [media.path],
     );
     addTearDown(PlatformBridge.cleanupExtensions);
-    final pcm = await File(
-      p.join(root.path, 'silence.pcm'),
-    ).writeAsBytes(Uint8List(44100 * 2 * 20));
+    final pcm = await File(p.join(root.path, 'silence.pcm'))
+        .writeAsBytes(Uint8List(44100 * 2 * 20));
     final flac = p.join(media.path, 'song.flac');
     final encode = await FFmpegKit.executeWithArguments([
       '-f',

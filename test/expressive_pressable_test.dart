@@ -36,9 +36,8 @@ void main() {
         theme: mosix ? MosixTheme.build(Brightness.light) : AppTheme.light(),
         home: Builder(
           builder: (context) => MediaQuery(
-            data: MediaQuery.of(
-              context,
-            ).copyWith(disableAnimations: reducedMotion),
+            data: MediaQuery.of(context)
+                .copyWith(disableAnimations: reducedMotion),
             child: Center(
               child: ExpressivePressable(
                 color: Colors.grey,

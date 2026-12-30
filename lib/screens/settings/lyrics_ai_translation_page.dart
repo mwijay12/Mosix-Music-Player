@@ -235,11 +235,14 @@ class _LyricsAiTranslationPageState
       title: l10n.lyricsAiRomanize,
       // The Romanize lyrics switch shows only with the built-in
       // player, so only then is it worth pointing at.
-      subtitle:
-          notes(l10n.lyricsAiRomanizeShort, l10n.lyricsAiRomanizeSubtitle, [
-            if (!settings.lyricsRomanize && settings.usesBuiltInPlayer)
-              l10n.lyricsAiRomanizeNeedsRomanize(l10n.lyricsRomanize),
-          ]),
+      subtitle: notes(
+        l10n.lyricsAiRomanizeShort,
+        l10n.lyricsAiRomanizeSubtitle,
+        [
+          if (!settings.lyricsRomanize && settings.usesBuiltInPlayer)
+            l10n.lyricsAiRomanizeNeedsRomanize(l10n.lyricsRomanize),
+        ],
+      ),
       value: settings.lyricsRomanize && settings.lyricsAiRomanize,
       enabled: settings.lyricsRomanize,
       onChanged: notifier.setLyricsAiRomanize,
@@ -577,9 +580,8 @@ class _NoticeRow extends StatelessWidget {
           Expanded(
             child: Text(
               message,
-              style: Theme.of(
-                context,
-              ).textTheme.bodySmall?.copyWith(color: color),
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: color),
             ),
           ),
         ],

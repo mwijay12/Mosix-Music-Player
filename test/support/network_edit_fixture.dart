@@ -87,9 +87,8 @@ class NetworkEditFixture {
   }
 
   Future<void> _handle(HttpRequest request) async {
-    final path = Uri.decodeComponent(
-      request.uri.path,
-    ).substring('/music/'.length);
+    final path = Uri.decodeComponent(request.uri.path)
+        .substring('/music/'.length);
     if (request.headers.value('authorization') !=
         'Basic ${base64Encode(utf8.encode('editor:secret'))}') {
       request.response.statusCode = 401;
@@ -113,9 +112,9 @@ class NetworkEditFixture {
           final lengthProperty = temporary && omitTemporarySize
               ? ''
               : '<d:getcontentlength>$size</d:getcontentlength>';
-          final href = Uri(
-            path: '/music/$name',
-          ).toString().replaceAll('&', '&amp;');
+          final href = Uri(path: '/music/$name')
+              .toString()
+              .replaceAll('&', '&amp;');
           request.response.write(
             '<d:response><d:href>$href</d:href><d:propstat><d:prop>'
             '<d:resourcetype/>$lengthProperty'
@@ -144,9 +143,8 @@ class NetworkEditFixture {
           request.response.statusCode = 400;
           break;
         }
-        final to = Uri.decodeComponent(
-          Uri.parse(destination).path,
-        ).substring('/music/'.length);
+        final to = Uri.decodeComponent(Uri.parse(destination).path)
+            .substring('/music/'.length);
         try {
           move(path, to);
           request.response.statusCode = 201;

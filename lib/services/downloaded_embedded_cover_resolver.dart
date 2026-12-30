@@ -958,9 +958,8 @@ class DownloadedEmbeddedCoverResolver {
     final stored = await _storedListHash(preview, cleanPath);
     final hash =
         stored ??
-        (await hashFileSha256(
-          preview,
-        ).timeout(_listCopyLimit)).substring(0, 32);
+        (await hashFileSha256(preview).timeout(_listCopyLimit))
+            .substring(0, 32);
     final target = p.join(p.dirname(preview), '$_listCopyPrefix$hash.jpg');
     final made = await (_pendingListCopies[hash] ??=
         _makeListCopy(entry, preview, target).whenComplete(() {

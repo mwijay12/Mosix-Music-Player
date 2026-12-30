@@ -804,9 +804,8 @@ class MediaKitPlaybackDeck implements PlaybackDeck, QueuedPlaybackDeck {
           PlaybackPitch(followsRate: playbackPitch.value.followsRate),
         );
         _equalizerWrite = _equalizerWrite.then(
-          (_) => _applyTempo(
-            unshifted,
-          ).catchError((Object error) => _log.w('Unshifted speed: $error')),
+          (_) => _applyTempo(unshifted)
+              .catchError((Object error) => _log.w('Unshifted speed: $error')),
         );
       }
       // mpv disabled the filter; the next change sets the chain again.
@@ -978,9 +977,8 @@ class MediaKitPlaybackDeck implements PlaybackDeck, QueuedPlaybackDeck {
     // format) tries a device that refused exclusive access again.
     _refusedOutput = null;
     unawaited(
-      _applyExclusive(
-        reload: true,
-      ).catchError((Object error) => _log.w('Exclusive output: $error')),
+      _applyExclusive(reload: true)
+          .catchError((Object error) => _log.w('Exclusive output: $error')),
     );
   }
 

@@ -566,9 +566,8 @@ void main() {
     expect(collections.toggled, ['1']);
 
     item = null;
-    ProviderScope.containerOf(
-      tester.element(find.byType(DesktopTray)),
-    ).invalidate(currentMediaItemProvider);
+    ProviderScope.containerOf(tester.element(find.byType(DesktopTray)))
+        .invalidate(currentMediaItemProvider);
     await tester.pump();
     await tester.pump();
     expect(await call('trayCard', 1), isNull);

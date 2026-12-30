@@ -75,9 +75,9 @@ void main() {
         (l) => l.tutorialReadyMessage,
       ];
       // Every tutorial string of the English source is checked.
-      final source =
-          jsonDecode(File('lib/l10n/arb/app_en.arb').readAsStringSync())
-              as Map<String, dynamic>;
+      final source = jsonDecode(
+        File('lib/l10n/arb/app_en.arb').readAsStringSync(),
+      ) as Map<String, dynamic>;
       expect(
         source.keys.where((key) => key.startsWith('tutorial')),
         hasLength(strings.length),
