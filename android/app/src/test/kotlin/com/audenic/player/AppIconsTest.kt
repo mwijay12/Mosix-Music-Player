@@ -113,14 +113,14 @@ class AppIconsTest {
             "only aliases may carry the launcher category",
             activities.none { it.categories().contains(LAUNCHER) },
         )
-        assertTrue(activities.any { it.name() == ".MosixActivity" })
+        assertTrue(activities.any { it.name() == ".AudenicActivity" })
         val aliases = manifest.getElementsByTagName("activity-alias").elements()
             .associateBy { "com.audenic.player" + it.name() }
         assertEquals(AppIcons.aliases.values.toSet(), aliases.keys)
         for ((id, alias) in AppIcons.aliases) {
             val element = aliases.getValue(alias)
             val isBrand = id == AppIcons.BRAND
-            assertEquals(".MosixActivity", element.getAttribute("android:targetActivity"))
+            assertEquals(".AudenicActivity", element.getAttribute("android:targetActivity"))
             assertTrue(element.categories().contains(LAUNCHER))
             assertEquals(isBrand, element.categories().contains(LEANBACK))
             assertEquals(isBrand, element.getAttribute("android:enabled") != "false")

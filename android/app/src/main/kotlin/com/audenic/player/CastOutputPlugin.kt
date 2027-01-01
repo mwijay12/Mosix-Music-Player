@@ -59,9 +59,9 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
     private var handoverLock: PowerManager.WakeLock? = null
     private var multicastLock: WifiManager.MulticastLock? = null
     private val mainThread = Handler(Looper.getMainLooper())
-    private val mediaWorker = Executors.newSingleThreadExecutor { Thread(it, "MosixCastMedia") }
+    private val mediaWorker = Executors.newSingleThreadExecutor { Thread(it, "AudenicCastMedia") }
     // Session calls wait for the receiver; they must not hold back media requests.
-    private val sessionWorker = Executors.newSingleThreadExecutor { Thread(it, "MosixCastSession") }
+    private val sessionWorker = Executors.newSingleThreadExecutor { Thread(it, "AudenicCastSession") }
     private val bridge = lazy { CastBridge() }
     @Volatile private var pump: Thread? = null
     /** From a Rust connect until that session ends or Google's starts. */
@@ -136,11 +136,11 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
                 "state" -> result.success(snapshot())
                 "show" -> {
                     val host = activity as? FragmentActivity
-                        ?: throw IllegalStateException("Open Mosix to choose a TV")
+                        ?: throw IllegalStateException("Open Audenic to choose a TV")
                     initialize()
                     val button = MediaRouteButton(ContextThemeWrapper(
                         host, androidx.appcompat.R.style.Theme_AppCompat_DayNight))
-                    button.dialogFactory = MosixCastDialogs
+                    button.dialogFactory = AudenicCastDialogs
                     CastButtonFactory.setUpMediaRouteButton(host, button)
                     // MediaRouteButton refuses to show a dialog until attached to a window.
                     val root = host.window.decorView as ViewGroup
@@ -310,7 +310,7 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
                     bridge.value.nextEvent(1_000UL)
                 } catch (error: Exception) {
                     // A bridge that failed to start or was closed.
-                    Log.w("MosixCast", "Cast events stopped", error)
+                    Log.w("AudenicCast", "Cast events stopped", error)
                     break
                 }
                 if (text == null) continue
@@ -320,7 +320,7 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
                 mainThread.post { receiveRust(name, payload) }
             }
             mainThread.post { if (pump === current) pump = null }
-        }, "MosixCastEvents").apply {
+        }, "AudenicCastEvents").apply {
             isDaemon = true
             start()
         }
@@ -334,16 +334,16 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
                 val line = payload["castLog"] as? Map<*, *> ?: return
                 val message = line["message"] as? String ?: return
                 when (line["level"]) {
-                    "warn" -> Log.w("MosixCast", message)
-                    "debug" -> Log.d("MosixCast", message)
-                    else -> Log.i("MosixCast", message)
+                    "warn" -> Log.w("AudenicCast", message)
+                    "debug" -> Log.d("AudenicCast", message)
+                    else -> Log.i("AudenicCast", message)
                 }
                 sink?.success(payload)
             }
             "castStatus" -> {
                 val live = payload["connected"] == true
                 if (!live && rustConnected) {
-                    Log.i("MosixCast", "Cast session ended: ${payload["reason"] ?: "no reason given"}")
+                    Log.i("AudenicCast", "Cast session ended: ${payload["reason"] ?: "no reason given"}")
                 }
                 rustConnected = live
                 updateWifiLock()
@@ -369,7 +369,7 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
             if (on) {
                 val lock = multicastLock
                     ?: (context.getSystemService(Context.WIFI_SERVICE) as WifiManager)
-                        .createMulticastLock("Mosix:CastDiscovery")
+                        .createMulticastLock("Audenic:CastDiscovery")
                         .apply { setReferenceCounted(false) }
                         .also { multicastLock = it }
                 if (!lock.isHeld) lock.acquire()
@@ -377,7 +377,7 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
                 multicastLock?.let { if (it.isHeld) it.release() }
             }
         } catch (error: RuntimeException) {
-            Log.w("MosixCast", "Could not change the multicast lock", error)
+            Log.w("AudenicCast", "Could not change the multicast lock", error)
         }
     }
 
@@ -434,12 +434,12 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
         try {
             val wifi = context.getSystemService(Context.WIFI_SERVICE) as WifiManager
             @Suppress("DEPRECATION")
-            wifiLock = wifi.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "Mosix:Cast").apply {
+            wifiLock = wifi.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "Audenic:Cast").apply {
                 setReferenceCounted(false)
                 acquire()
             }
         } catch (error: RuntimeException) {
-            Log.w("MosixCast", "Could not keep Wi-Fi active for Cast", error)
+            Log.w("AudenicCast", "Could not keep Wi-Fi active for Cast", error)
         }
     }
 
@@ -452,12 +452,12 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
         try {
             val lock = handoverLock
                 ?: (context.getSystemService(Context.POWER_SERVICE) as PowerManager)
-                    .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Mosix:CastHandover")
+                    .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Audenic:CastHandover")
                     .apply { setReferenceCounted(false) }
                     .also { handoverLock = it }
             lock.acquire(HANDOVER_WAKE_MS)
         } catch (error: RuntimeException) {
-            Log.w("MosixCast", "Could not stay awake for the next song", error)
+            Log.w("AudenicCast", "Could not stay awake for the next song", error)
         }
     }
 

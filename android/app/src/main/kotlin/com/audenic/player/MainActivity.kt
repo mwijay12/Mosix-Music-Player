@@ -395,7 +395,7 @@ open class MainActivity: DiscordRpcActivity() {
             mapOf(LARGE_JSON_RESULT_FILE_KEY to file.absolutePath)
         } catch (e: Exception) {
             android.util.Log.w(
-                "Mosix",
+                "Audenic",
                 "Failed to spill large bridge JSON result to file: ${e.message}",
             )
             payload
@@ -522,7 +522,7 @@ open class MainActivity: DiscordRpcActivity() {
         try {
             setOpeningTheme(switcher.desired())
         } catch (e: Exception) {
-            android.util.Log.w("Mosix", "Could not set the opening theme: ${e.message}")
+            android.util.Log.w("Audenic", "Could not set the opening theme: ${e.message}")
         }
     }
 
@@ -560,7 +560,7 @@ open class MainActivity: DiscordRpcActivity() {
             val attributes = window.attributes
             if (attributes.preferredDisplayModeId == best.id) return
             android.util.Log.i(
-                "Mosix",
+                "Audenic",
                 "Display at ${current.refreshRate} Hz of " +
                     "${modesAtResolutionOf(current, modes).map { it.refreshRate.toInt() }.sorted()}, " +
                     "asking for ${best.refreshRate} Hz",
@@ -568,7 +568,7 @@ open class MainActivity: DiscordRpcActivity() {
             attributes.preferredDisplayModeId = best.id
             window.attributes = attributes
         } catch (e: Exception) {
-            android.util.Log.w("Mosix", "Refresh rate request failed: ${e.message}")
+            android.util.Log.w("Audenic", "Refresh rate request failed: ${e.message}")
         }
     }
 
@@ -634,7 +634,7 @@ open class MainActivity: DiscordRpcActivity() {
     }
 
     internal fun reportLibraryScanError(path: String, operation: String, message: String) {
-        android.util.Log.e("Mosix", "Library scan: $operation [$path]: $message")
+        android.util.Log.e("Audenic", "Library scan: $operation [$path]: $message")
         recordSafScanFailure(path, message)
         val payload = mapOf(
             "path" to path,
@@ -808,7 +808,7 @@ open class MainActivity: DiscordRpcActivity() {
                             result.success(
                                 LinkConnectionService.start(
                                     this@MainActivity,
-                                    call.argument<String>("name") ?: "Mosix",
+                                    call.argument<String>("name") ?: "Audenic",
                                 ),
                             )
                         }

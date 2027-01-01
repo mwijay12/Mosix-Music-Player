@@ -263,7 +263,7 @@ object SafDownloadHandler {
                     } catch (e: Exception) {
                         document.delete()
                         android.util.Log.w(
-                            "Mosix",
+                            "Audenic",
                             "Failed to copy extension output to SAF: ${e.message}"
                         )
                         return errorJson("Failed to copy extension output to SAF: ${e.message}")
@@ -362,7 +362,7 @@ object SafDownloadHandler {
             createdTemp.absolutePath
         } catch (e: Exception) {
             try { temp?.delete() } catch (_: Exception) {}
-            android.util.Log.w("Mosix", "Failed to copy SAF URI to temp: ${e.message}")
+            android.util.Log.w("Audenic", "Failed to copy SAF URI to temp: ${e.message}")
             null
         }
     }
@@ -382,7 +382,7 @@ object SafDownloadHandler {
                     ?: return@withSafNameLock null
                 writeFileToSafLocked(context, targetDir, finalName, mimeType, srcPath)
             } catch (e: Exception) {
-                android.util.Log.w("Mosix", "Failed to write file to SAF: ${e.message}")
+                android.util.Log.w("Audenic", "Failed to write file to SAF: ${e.message}")
                 null
             }
         }
@@ -644,7 +644,7 @@ object SafDownloadHandler {
             published.uri.toString()
         } catch (e: Exception) {
             stagedDocument?.delete()
-            android.util.Log.w("Mosix", "Failed to write file to SAF: ${e.message}")
+            android.util.Log.w("Audenic", "Failed to write file to SAF: ${e.message}")
             null
         }
     }

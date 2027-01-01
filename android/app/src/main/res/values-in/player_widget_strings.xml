@@ -1,5 +1,5 @@
 <resources>
-    <string name="player_widget_name">Player Mosix</string>
+    <string name="player_widget_name">Player Audenic</string>
     <string name="player_widget_description">Musik, cover, dan kontrol playback. Ubah ukuran atau edit tampilannya.</string>
     <string name="player_widget_empty">Pilih musik di aplikasi</string>
     <string name="player_widget_play">Putar</string>
@@ -17,7 +17,7 @@
     <string name="player_widget_add">Simpan dan tambahkan widget</string>
     <string name="player_widget_save_defaults">Simpan sebagai bawaan</string>
     <string name="player_widget_new">Atur tampilan widget pemutar baru. Peluncur akan meminta konfirmasi sebelum menambahkannya.</string>
-    <string name="player_widget_manual">Untuk menambah pemutar, tekan lama area kosong di layar utama, lalu pilih Widget dan Player Mosix.</string>
+    <string name="player_widget_manual">Untuk menambah pemutar, tekan lama area kosong di layar utama, lalu pilih Widget dan Player Audenic.</string>
     <string name="player_widget_customize">Pilih tampilan widget ini di layar utama.</string>
     <string name="player_widget_style">Gaya</string>
     <string name="player_widget_layout">Tata letak</string>

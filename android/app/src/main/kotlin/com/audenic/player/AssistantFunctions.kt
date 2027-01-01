@@ -12,7 +12,7 @@ import androidx.appfunctions.AppFunctionStringValueConstraint
 import kotlinx.coroutines.TimeoutCancellationException
 
 /**
- * What an assistant such as Gemini can ask of Mosix without opening it. It
+ * What an assistant such as Gemini can ask of Audenic without opening it. It
  * chooses by the KDoc of the functions, which is packed into the app.
  */
 @RequiresApi(Build.VERSION_CODES.BAKLAVA)
@@ -22,7 +22,7 @@ import kotlinx.coroutines.TimeoutCancellationException
 )
 abstract class AssistantFunctions : AppFunctionService() {
     /**
-     * Plays a song, album, artist or playlist from the user's music library in Mosix.
+     * Plays a song, album, artist or playlist from the user's music library in Audenic.
      * If `searchQuery` is null, continues the last queue, or shuffles the library if there is none.
      *
      * @param searchQuery Words from the title and the artist, without filler words, for example
@@ -40,7 +40,7 @@ abstract class AssistantFunctions : AppFunctionService() {
         val song = try {
             AppActionBridge.ask(this, query, musicKind)
         } catch (_: TimeoutCancellationException) {
-            throw AppFunctionAppUnknownException("Mosix did not start in time.")
+            throw AppFunctionAppUnknownException("Audenic did not start in time.")
         } ?: throw AppFunctionElementNotFoundException(
             if (query.isEmpty()) "The music library is empty." else "The music library has nothing named \"$query\".",
         )

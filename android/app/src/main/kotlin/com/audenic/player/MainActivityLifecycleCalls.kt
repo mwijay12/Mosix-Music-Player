@@ -86,6 +86,6 @@ internal suspend fun MainActivity.handleReleaseMemoryUnderPressure(call: MethodC
     withContext(Dispatchers.IO) {
         coreBackend.releaseMemoryUnderPressure()
     }
-    android.util.Log.d("Mosix", "Backend memory pressure release completed")
+    android.util.Log.d("Audenic", "Backend memory pressure release completed")
     result.success(null)
 }

@@ -261,7 +261,7 @@ class PlayerWidgetProvider : AppWidgetProvider() {
         private const val DISABLED_ALPHA = 0.38f
         // One thread renders every widget update, so an older frame never lands last.
         internal val widgetExecutor = Executors.newSingleThreadExecutor { runnable ->
-            Thread(runnable, "MosixPlayerWidget").apply { isDaemon = true }
+            Thread(runnable, "AudenicPlayerWidget").apply { isDaemon = true }
         }
         fun preferences(context: Context) = context.getSharedPreferences("player_widget", Context.MODE_PRIVATE)
 

@@ -60,8 +60,8 @@ class DownloadService : Service() {
         private const val COVER_REFRESH_MS = 250L
         internal const val DOWNLOAD_RESULT_NOTIFICATION_ID = DownloadNotices.RESULT_ID
         private const val VERIFICATION_REQUIRED_NOTIFICATION_ID = 4
-        private const val WAKELOCK_TAG = "Mosix:DownloadWakeLock"
-        private const val WIFI_RETURN_WAKELOCK_TAG = "Mosix:DownloadWifiReturn"
+        private const val WAKELOCK_TAG = "Audenic:DownloadWakeLock"
+        private const val WIFI_RETURN_WAKELOCK_TAG = "Audenic:DownloadWifiReturn"
         private const val WIFI_RETURN_GRACE_MS = 60_000L
 
         const val ACTION_START = "com.audenic.player.action.START_DOWNLOAD"
@@ -1649,7 +1649,7 @@ class DownloadService : Service() {
             // resources once for the batch, preserving caches between tracks.
             coreBackend.releaseIdleResources()
         } catch (e: Exception) {
-            android.util.Log.w("Mosix", "Failed to release idle download memory: ${e.message}")
+            android.util.Log.w("Audenic", "Failed to release idle download memory: ${e.message}")
         }
     }
 

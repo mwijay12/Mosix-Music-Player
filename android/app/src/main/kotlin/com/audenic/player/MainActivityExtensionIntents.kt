@@ -35,13 +35,13 @@ internal suspend fun MainActivity.processPendingExtensionCallbacks() {
                     callbackExtensionId = it
                 }
             }
-            android.util.Log.i("Mosix", "Extension callback completed")
+            android.util.Log.i("Audenic", "Extension callback completed")
             if (callback.sessionGrant) {
                 notifySessionGrantCompleted(callbackExtensionId, true)
             }
         } catch (e: Exception) {
             if (e is kotlinx.coroutines.CancellationException) throw e
-            android.util.Log.w("Mosix", "Extension callback failed (${e.javaClass.simpleName})")
+            android.util.Log.w("Audenic", "Extension callback failed (${e.javaClass.simpleName})")
             if (callback.sessionGrant && callbackExtensionId.isNotEmpty()) {
                 notifySessionGrantCompleted(callbackExtensionId, false)
             }

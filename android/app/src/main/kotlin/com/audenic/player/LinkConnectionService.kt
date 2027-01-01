@@ -119,7 +119,7 @@ class LinkConnectionService : Service() {
     private var stopRequested = false
     private var shownName: String? = null
     private val mainThread = Handler(Looper.getMainLooper())
-    private val workLock = ForegroundWorkLock(this, "Mosix:LinkHost", TAG)
+    private val workLock = ForegroundWorkLock(this, "Audenic:LinkHost", TAG)
     private val renew = Runnable { updateWorkLock() }
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -128,7 +128,7 @@ class LinkConnectionService : Service() {
         super.onCreate()
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             getSystemService(NotificationManager::class.java).createNotificationChannel(
-                NotificationChannel(CHANNEL_ID, "Mosix Link", NotificationManager.IMPORTANCE_LOW)
+                NotificationChannel(CHANNEL_ID, "Audenic Link", NotificationManager.IMPORTANCE_LOW)
                     .apply { setShowBadge(false) },
             )
         }
@@ -141,7 +141,7 @@ class LinkConnectionService : Service() {
         stopRequested = name == null
         try {
             if (!inForeground) {
-                val notification = notification(name ?: "Mosix")
+                val notification = notification(name ?: "Audenic")
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                     startForeground(
                         NOTIFICATION_ID,
@@ -220,7 +220,7 @@ class LinkConnectionService : Service() {
 
     private fun notification(name: String): Notification =
         OutsideNotices.builder(this, CHANNEL_ID)
-            .setContentTitle("Mosix Link")
+            .setContentTitle("Audenic Link")
             .setContentText(name)
             .setLargeIcon(NoticePictures.mark(this, R.drawable.ic_notification_laptop, OutsideLook.read(this).shape))
             .setShowWhen(false)

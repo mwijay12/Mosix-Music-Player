@@ -14,7 +14,7 @@ import java.util.Locale
 internal fun MainActivity.extractCueAudioFileName(cueTempPath: String): String? = try {
     File(cueTempPath).bufferedReader().use(::extractCueAudioFileName)
 } catch (e: Exception) {
-    android.util.Log.w("Mosix", "Failed to extract audio filename from CUE: ${e.message}")
+    android.util.Log.w("Audenic", "Failed to extract audio filename from CUE: ${e.message}")
     null
 }
 

@@ -18,7 +18,7 @@
         <item quantity="other">%1$s, %2$s, dan %3$d lainnya</item>
     </plurals>
     <plurals name="download_notification_verify_hint">
-        <item quantity="other">Lakukan pemeriksaan singkat di Mosix agar %1$d lagu lanjut diunduh</item>
+        <item quantity="other">Lakukan pemeriksaan singkat di Audenic agar %1$d lagu lanjut diunduh</item>
     </plurals>
     <string name="download_notification_two">%1$s dan %2$s</string>
     <string name="download_notification_at">%1$d dari %2$d</string>
@@ -26,7 +26,7 @@
     <string name="download_notification_ready">%1$s selesai diunduh</string>
     <string name="download_notification_lost">Tidak berhasil: %1$s</string>
     <string name="download_notification_paused">Unduhan dijeda</string>
-    <string name="download_notification_open">Buka Mosix untuk melanjutkan</string>
+    <string name="download_notification_open">Buka Audenic untuk melanjutkan</string>
     <string name="download_notification_pause">Jeda</string>
     <string name="download_notification_resume">Lanjutkan</string>
     <string name="download_notification_cancel">Batal</string>

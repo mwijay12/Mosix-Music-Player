@@ -53,7 +53,7 @@ internal class SafFolderCovers(
         }
     } catch (error: Exception) {
         // The songs keep their rows; only the folder artwork is missing.
-        android.util.Log.w("Mosix", "Could not use folder image ${image.name}", error)
+        android.util.Log.w("Audenic", "Could not use folder image ${image.name}", error)
         null
     }
 }

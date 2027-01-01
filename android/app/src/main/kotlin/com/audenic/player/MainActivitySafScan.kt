@@ -884,7 +884,7 @@ internal fun MainActivity.scanSafTreeIncremental(
                     }
                 }
             } catch (e: Exception) {
-                android.util.Log.w("Mosix", "SAF incremental scan: failed to resolve audio for unchanged CUE: ${e.message}")
+                android.util.Log.w("Audenic", "SAF incremental scan: failed to resolve audio for unchanged CUE: ${e.message}")
             }
         }
 

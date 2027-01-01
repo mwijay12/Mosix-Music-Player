@@ -1,5 +1,5 @@
 <resources>
-    <string name="download_widget_name">Mosix Downloads</string>
+    <string name="download_widget_name">Audenic Downloads</string>
     <string name="download_widget_description">The songs coming in, and the ones that just did.</string>
     <string name="download_widget_downloading">Downloading…</string>
     <string name="download_widget_idle">No active downloads</string>
@@ -16,6 +16,6 @@
     <string name="download_widget_customize">Choose how the downloads widget looks on your home screen.</string>
     <string name="download_widget_select">Choose a downloads widget</string>
     <string name="download_widget_new">Choose the look for new downloads widgets. Your launcher will ask before adding one.</string>
-    <string name="download_widget_manual">To add the downloads, touch and hold an empty space on your home screen, then choose Widgets and Mosix Downloads.</string>
+    <string name="download_widget_manual">To add the downloads, touch and hold an empty space on your home screen, then choose Widgets and Audenic Downloads.</string>
     <string name="download_widget_colors_system">Wallpaper colors</string>
 </resources>

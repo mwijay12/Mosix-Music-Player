@@ -29,10 +29,10 @@ import java.nio.ByteBuffer
 internal class UsbDirectPlayback(private val context: Context, private val emit: (Map<String, Any>) -> Unit) {
     private val manager = context.getSystemService(UsbManager::class.java)
     private val main = Handler(Looper.getMainLooper())
-    private val thread = HandlerThread("Mosix-USB-source", android.os.Process.THREAD_PRIORITY_AUDIO).apply { start() }
+    private val thread = HandlerThread("Audenic-USB-source", android.os.Process.THREAD_PRIORITY_AUDIO).apply { start() }
     private val worker = Handler(thread.looper)
     private val wakeLock = context.getSystemService(PowerManager::class.java)
-        .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Mosix:UsbDirect")
+        .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Audenic:UsbDirect")
     private val permissionAction = "${context.packageName}.USB_AUDIO_PERMISSION"
     private data class Permission(val device: UsbDevice, val call: MethodCall, val revision: Int, val done: (Any?, String?) -> Unit)
     private var permission: Permission? = null

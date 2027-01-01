@@ -29,7 +29,7 @@ class DlnaService : Service() {
     private val manager by lazy { getSystemService(ConnectivityManager::class.java) }
     private var network: Network? = null
     private var multicast: WifiManager.MulticastLock? = null
-    private val workLock by lazy { ForegroundWorkLock(this, "Mosix:DLNA", "DlnaService") }
+    private val workLock by lazy { ForegroundWorkLock(this, "Audenic:DLNA", "DlnaService") }
     private val renew = object : Runnable {
         override fun run() {
             workLock.ensure()
@@ -103,7 +103,7 @@ class DlnaService : Service() {
             address = host
             manager.registerDefaultNetworkCallback(watch)
             val wifiManager = applicationContext.getSystemService(WifiManager::class.java)
-            multicast = wifiManager.createMulticastLock("Mosix:DLNA")
+            multicast = wifiManager.createMulticastLock("Audenic:DLNA")
             multicast?.acquire()
             renew.run()
             owner?.ready(host.address.hostAddress!!, host.prefixLength)

@@ -15,7 +15,7 @@ internal class NativeQueueCancelReceiver(
     private val context: Context,
     private val enqueue: (String) -> Unit,
 ) : BroadcastReceiver() {
-    private val thread = HandlerThread("Mosix-download-controls")
+    private val thread = HandlerThread("Audenic-download-controls")
 
     fun register() {
         thread.start()

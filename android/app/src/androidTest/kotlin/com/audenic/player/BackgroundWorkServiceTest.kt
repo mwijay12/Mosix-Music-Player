@@ -29,7 +29,7 @@ class BackgroundWorkServiceTest {
         val release = CountDownLatch(1)
         val entered = CountDownLatch(1)
         val worker = Thread.getAllStackTraces().keys.filterIsInstance<HandlerThread>()
-            .single { it.name == "Mosix-work-notifications" }
+            .single { it.name == "Audenic-work-notifications" }
         Handler(worker.looper).post {
             entered.countDown()
             release.await(10, TimeUnit.SECONDS)
@@ -60,7 +60,7 @@ class BackgroundWorkServiceTest {
             awaitState { !BackgroundWorkService.isActive(kind) && runningService() == null }
             // Bringing the app back to the foreground restores its allowance.
             val activity = instrumentation.startActivitySync(
-                Intent(context, MosixActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                Intent(context, AudenicActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
             )
             try {
                 assertTrue(BackgroundWorkService.start(context, kind, "Work after returning", ""))

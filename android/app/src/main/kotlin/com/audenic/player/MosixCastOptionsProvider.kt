@@ -12,7 +12,7 @@ import com.google.android.gms.cast.framework.media.CastMediaOptions
 class AudenicCastOptionsProvider : OptionsProvider {
     override fun getCastOptions(context: Context): CastOptions = CastOptions.Builder()
         .setReceiverApplicationId(CastMediaControlIntent.DEFAULT_MEDIA_RECEIVER_APPLICATION_ID)
-        // Mosix's audio_service session keeps the queue and notification controls.
+        // Audenic's audio_service session keeps the queue and notification controls.
         .setCastMediaOptions(CastMediaOptions.Builder()
             .setMediaSessionEnabled(false)
             .setNotificationOptions(null)

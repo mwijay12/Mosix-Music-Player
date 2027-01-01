@@ -13,16 +13,16 @@ import androidx.mediarouter.app.MediaRouteDynamicChooserDialog
 import androidx.mediarouter.app.MediaRouteDynamicControllerDialog
 
 /** Flutter's Activity theme lacks the opaque AppCompat colors MediaRouter requires. */
-internal object MosixCastDialogs : MediaRouteDialogFactory() {
-    override fun onCreateChooserDialogFragment() = MosixCastChooserFragment()
-    override fun onCreateControllerDialogFragment() = MosixCastControllerFragment()
+internal object AudenicCastDialogs : MediaRouteDialogFactory() {
+    override fun onCreateChooserDialogFragment() = AudenicCastChooserFragment()
+    override fun onCreateControllerDialogFragment() = AudenicCastControllerFragment()
 }
 
 private fun castDialogContext(context: Context): Context =
     ContextThemeWrapper(context, androidx.appcompat.R.style.Theme_AppCompat_DayNight)
 
 @Keep
-class MosixCastChooserFragment : MediaRouteChooserDialogFragment() {
+class AudenicCastChooserFragment : MediaRouteChooserDialogFragment() {
     override fun onCreateChooserDialog(context: Context, savedInstanceState: Bundle?): MediaRouteChooserDialog =
         MediaRouteChooserDialog(castDialogContext(context))
 
@@ -31,7 +31,7 @@ class MosixCastChooserFragment : MediaRouteChooserDialogFragment() {
 }
 
 @Keep
-class MosixCastControllerFragment : MediaRouteControllerDialogFragment() {
+class AudenicCastControllerFragment : MediaRouteControllerDialogFragment() {
     override fun onCreateControllerDialog(context: Context, savedInstanceState: Bundle?): MediaRouteControllerDialog =
         MediaRouteControllerDialog(castDialogContext(context))
 

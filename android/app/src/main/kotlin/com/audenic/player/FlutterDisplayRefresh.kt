@@ -61,7 +61,7 @@ internal class FlutterDisplayRefresh(private val activity: Activity) : DisplayMa
             ViewUtils.calculateMaximumDisplayMetrics(activity, active)
             publishedRate = rate
         } catch (error: RuntimeException) {
-            Log.w("Mosix", "Could not update Flutter display metrics", error)
+            Log.w("Audenic", "Could not update Flutter display metrics", error)
         }
     }
 }

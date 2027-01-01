@@ -384,7 +384,7 @@ object NativeDownloadFinalizer {
                     filesWritten++
                     wroteForAlbum = true
                 } catch (e: Exception) {
-                    android.util.Log.w("Mosix", "Failed to write native album ReplayGain: ${e.message}")
+                    android.util.Log.w("Audenic", "Failed to write native album ReplayGain: ${e.message}")
                 }
             }
             if (wroteForAlbum) albumsWritten++

@@ -103,7 +103,7 @@ private fun MainActivity.startDownloadProgressStream(sink: EventChannel.EventSin
                     lastDownloadProgressSeq = 0L
                     lastDownloadProgressPayload = null
                     android.util.Log.w(
-                        "Mosix",
+                        "Audenic",
                         "Download progress stream poll failed: ${e.message}",
                     )
                     delay(250L)
@@ -140,7 +140,7 @@ private fun MainActivity.startLibraryScanProgressStream(sink: EventChannel.Event
             sink.success(parsedInitial)
         } catch (e: Exception) {
             android.util.Log.w(
-                "Mosix",
+                "Audenic",
                 "Library scan progress initial poll failed: ${e.message}",
             )
         }
@@ -158,7 +158,7 @@ private fun MainActivity.startLibraryScanProgressStream(sink: EventChannel.Event
                 }
             } catch (e: Exception) {
                 android.util.Log.w(
-                    "Mosix",
+                    "Audenic",
                     "Library scan progress stream poll failed: ${e.message}",
                 )
             }

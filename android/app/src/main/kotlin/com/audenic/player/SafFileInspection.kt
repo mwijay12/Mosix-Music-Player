@@ -350,7 +350,7 @@ internal fun Context.inspectSafFiles(requestsJson: String): String {
             }
         }
     } catch (error: Exception) {
-        android.util.Log.w("Mosix", "Batch SAF inspection failed: ${error.message}")
+        android.util.Log.w("Audenic", "Batch SAF inspection failed: ${error.message}")
         for (request in requests) {
             resultsByKey.putIfAbsent(request.key, result(request.key, "unknown"))
         }

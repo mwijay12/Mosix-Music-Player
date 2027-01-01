@@ -122,7 +122,7 @@ internal object LockPlayer : FlutterEngine.EngineLifecycleListener {
             try {
                 app.startActivity(intent)
             } catch (error: RuntimeException) {
-                Log.w("Mosix", "Could not open the lock screen player", error)
+                Log.w("Audenic", "Could not open the lock screen player", error)
             }
         }
     }
@@ -176,7 +176,7 @@ internal object LockPlayer : FlutterEngine.EngineLifecycleListener {
                 context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             }
         } catch (error: RuntimeException) {
-            Log.w("Mosix", "No settings page for $page", error)
+            Log.w("Audenic", "No settings page for $page", error)
         }
     }
 
