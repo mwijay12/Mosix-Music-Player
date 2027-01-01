@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The Audenic "A" mark in the middle of the splash screen icon. Its legs are
      groups of their own, for opening_mark_playing to move, and its crossbar is
-     an audio waveform. The field and mark colours come from the opening theme
-     (openingField / openingMark) so it matches the launcher icon. -->
+     an audio waveform. Filled with the theme's openingMark colour, the same
+     mechanism as before, so the SplashScreen API inflates it on every version. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="288dp"
     android:height="288dp"
     android:viewportWidth="288"
     android:viewportHeight="288">
-    <group android:name="left">
+    <group
+        android:scaleX="0.137143"
+        android:scaleY="0.137143"
+        android:translateX="73.7829"
+        android:translateY="69.9429">
+        <group android:name="left">
+            <path
+                android:pathData="M512,190 300,890 400,890 512,470Z"
+                android:fillColor="?attr/openingMark" />
+        </group>
+        <group android:name="right">
+            <path
+                android:pathData="M512,190 724,890 624,890 512,470Z"
+                android:fillColor="?attr/openingMark" />
+        </group>
+        <!-- audio-waveform crossbar -->
         <path
-            android:pathData="M144,56 L82,232"
-            android:strokeColor="?attr/openingMark"
-            android:strokeWidth="20"
-            android:strokeLineCap="round" />
+            android:pathData="M390,640 q35,-28 71,0 t71,0 t71,0 t71,0 L674,690 q-35,28 -71,0 t-71,0 t-71,0 t-71,0 Z"
+            android:fillColor="?attr/openingMark" />
     </group>
-    <group android:name="right">
-        <path
-            android:pathData="M144,56 L206,232"
-            android:strokeColor="?attr/openingMark"
-            android:strokeWidth="20"
-            android:strokeLineCap="round" />
-    </group>
-    <!-- audio-waveform crossbar -->
-    <path
-        android:pathData="M104,176 q10,-16 20,0 t20,0 t20,0 t20,0"
-        android:strokeColor="?attr/openingMark"
-        android:strokeWidth="14"
-        android:strokeLineCap="round" />
 </vector>
