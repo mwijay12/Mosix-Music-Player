@@ -4587,7 +4587,7 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByAudenicStyle": "Tidak dipakai di gaya Audenic.",
+  "playbackNotUsedByMosixStyle": "Tidak dipakai di gaya Audenic.",
   "@playbackNotUsedByAudenicStyle": {
     "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Audenic style"
   },
@@ -11886,7 +11886,7 @@
   "desktopCloseHint": "Gunakan ikon di tray atau bilah menu untuk membuka kembali atau menutup Audenic.",
   "desktopCloseWhileActive": "Lanjutkan pemutaran atau unduhan",
   "desktopCloseAlways": "Selalu berjalan di latar belakang",
-  "desktopShowAudenic": "Tampilkan Audenic",
+  "desktopShowMosix": "Tampilkan Audenic",
   "desktopWindowed": "Berjendela",
   "desktopWindowFullscreen": "Layar penuh",
   "desktopWindowBorderless": "Tanpa bingkai",

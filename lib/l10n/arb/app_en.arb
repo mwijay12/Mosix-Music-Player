@@ -6041,7 +6041,7 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByAudenicStyle": "Not used by the Audenic style.",
+  "playbackNotUsedByMosixStyle": "Not used by the Audenic style.",
   "@playbackNotUsedByAudenicStyle": {
     "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Audenic style"
   },
@@ -16244,7 +16244,7 @@
   "@desktopCloseWhileActive": {"description": "Stay in the background only if playback or downloads are active when the window closes"},
   "desktopCloseAlways": "Always run in background",
   "@desktopCloseAlways": {"description": "Closing the window always keeps the app running"},
-  "desktopShowAudenic": "Show Audenic",
+  "desktopShowMosix": "Show Audenic",
   "@desktopShowAudenic": {"description": "Restore the main window from the tray or menu bar"},
   "desktopWindowed": "Windowed",
   "desktopWindowFullscreen": "Full screen",

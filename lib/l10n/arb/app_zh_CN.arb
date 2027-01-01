@@ -12728,7 +12728,7 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByAudenicStyle": "Audenic 风格不使用此选项。",
+  "playbackNotUsedByMosixStyle": "Audenic 风格不使用此选项。",
   "@playbackNotUsedByAudenicStyle": {
     "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Audenic style"
   },
