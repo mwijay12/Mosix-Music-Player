@@ -1,4 +1,4 @@
-id: com.zuancrisp.mosix
+id: com.audenic.player
 default-branch: stable
 runtime: org.gnome.Platform
 runtime-version: '51'

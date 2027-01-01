@@ -6,7 +6,7 @@ from pathlib import Path
 import apk_signing
 
 
-PACKAGE = "com.zuancrisp.mosix"
+PACKAGE = "com.audenic.player"
 # apksigner verify --verbose --print-certs on the official v5.5.1 APKs.
 DIGEST = "f4009db018021cbed8a2c0cc7085de43166965f64736df19a2c9e6382a535a0c"
 REPORT = f"""Verifies

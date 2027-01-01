@@ -7,7 +7,7 @@ import sys
 
 
 # Verified against both official v5.5.1 APKs. Review any key rotation explicitly.
-PACKAGE_NAME = "com.zuancrisp.mosix"
+PACKAGE_NAME = "com.audenic.player"
 CERTIFICATE_SHA256 = (
     "F4:00:9D:B0:18:02:1C:BE:D8:A2:C0:CC:70:85:DE:43:"
     "16:69:65:F6:47:36:DF:19:A2:C9:E6:38:2A:53:5A:0C"
