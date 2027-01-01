@@ -330,6 +330,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: changes
     if: needs.changes.outputs.android == 'true'
+    permissions:
+      contents: write
     env:
       MOSIX_DISCORD_SDK: "0"
 
@@ -473,3 +475,22 @@ jobs:
           path: |
             build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
             build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
+
+      # Audenic: publish ONE installable APK (arm64) as a direct-download GitHub
+      # Release asset — a single link, not a zip. Runs only on main pushes.
+      - name: Publish APK to the Audenic Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+        run: |
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk /tmp/audenic.apk
+          tag="audenic-latest"
+          body="Audenic — single signed APK (direct download). arm64-v8a, commit ${SHA}. Install on your Android phone."
+          gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" /tmp/audenic.apk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Audenic (latest)" \
+            --notes "$body" \
+            --target main \
+            --latest
