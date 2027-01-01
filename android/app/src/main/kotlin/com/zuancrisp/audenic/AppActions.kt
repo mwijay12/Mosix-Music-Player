@@ -26,7 +26,7 @@ import kotlin.time.Duration.Companion.seconds
  * buttons of progress notifications.
  */
 internal object AppActionBridge : FlutterEngine.EngineLifecycleListener {
-    const val EXTRA_ACTION = "com.zuancrisp.mosix.extra.APP_ACTION"
+    const val EXTRA_ACTION = "com.audenic.player.extra.APP_ACTION"
 
     /** Ids of AppAction in Dart, in the order the icon's menu shows them. */
     val ids = listOf("shuffle", "loved", "recognize", "search")
@@ -35,8 +35,8 @@ internal object AppActionBridge : FlutterEngine.EngineLifecycleListener {
     const val PAGE_DOWNLOADS = "downloads"
 
     /** A tapped notice: a NotificationLink in Dart, and the button if it was one. */
-    const val EXTRA_NOTICE = "com.zuancrisp.mosix.extra.NOTICE"
-    const val EXTRA_BUTTON = "com.zuancrisp.mosix.extra.BUTTON"
+    const val EXTRA_NOTICE = "com.audenic.player.extra.NOTICE"
+    const val EXTRA_BUTTON = "com.audenic.player.extra.BUTTON"
 
     private val main = Handler(Looper.getMainLooper())
     private var engine: FlutterEngine? = null
@@ -56,7 +56,7 @@ internal object AppActionBridge : FlutterEngine.EngineLifecycleListener {
             playerReady.value = false
         }
         val app = context.applicationContext
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/app_actions").also {
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/app_actions").also {
             it.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "ready" -> {
@@ -226,14 +226,14 @@ class WorkControlReceiver : BroadcastReceiver() {
     }
 
     companion object {
-        const val ACTION_PAUSE = "com.zuancrisp.mosix.action.DOWNLOADS_PAUSE"
-        const val ACTION_RESUME = "com.zuancrisp.mosix.action.DOWNLOADS_RESUME"
-        const val ACTION_CANCEL = "com.zuancrisp.mosix.action.DOWNLOADS_CANCEL"
-        const val ACTION_CANCEL_WORK = "com.zuancrisp.mosix.action.CANCEL_WORK"
+        const val ACTION_PAUSE = "com.audenic.player.action.DOWNLOADS_PAUSE"
+        const val ACTION_RESUME = "com.audenic.player.action.DOWNLOADS_RESUME"
+        const val ACTION_CANCEL = "com.audenic.player.action.DOWNLOADS_CANCEL"
+        const val ACTION_CANCEL_WORK = "com.audenic.player.action.CANCEL_WORK"
         const val EXTRA_KIND = "kind"
 
         /** A button that settles a notice without opening the app. */
-        const val ACTION_NOTICE = "com.zuancrisp.mosix.action.NOTICE_BUTTON"
+        const val ACTION_NOTICE = "com.audenic.player.action.NOTICE_BUTTON"
         const val EXTRA_ID = "id"
     }
 }
