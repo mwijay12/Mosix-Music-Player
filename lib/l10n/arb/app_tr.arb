@@ -1811,7 +1811,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": "Lütfen .mosix-ext dosyasını seçin",
+  "snackbarSelectExtFile": "Lütfen .audenic-ext dosyasını seçin",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2801,7 +2801,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "Yeni sağlayıcılar eklemek için .mosix-ext dosyalarını yükleyin",
+  "extensionsNoExtensionsSubtitle": "Yeni sağlayıcılar eklemek için .audenic-ext dosyalarını yükleyin",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

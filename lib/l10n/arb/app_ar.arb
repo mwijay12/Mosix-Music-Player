@@ -1506,7 +1506,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": "الرجاء تحديد ملف .mosix-ext",
+  "snackbarSelectExtFile": "الرجاء تحديد ملف .audenic-ext",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2489,7 +2489,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "تثبيت ملفات .mosix-ext لإضافة موفرين جدد",
+  "extensionsNoExtensionsSubtitle": "تثبيت ملفات .audenic-ext لإضافة موفرين جدد",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

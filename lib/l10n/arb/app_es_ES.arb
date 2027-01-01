@@ -1820,7 +1820,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": "Por favor, seleccione un archivo .mosix-ext",
+  "snackbarSelectExtFile": "Por favor, seleccione un archivo .audenic-ext",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2810,7 +2810,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "Instalar archivos .mosix-ext para añadir nuevos proveedores",
+  "extensionsNoExtensionsSubtitle": "Instalar archivos .audenic-ext para añadir nuevos proveedores",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

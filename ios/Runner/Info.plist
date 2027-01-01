@@ -135,7 +135,7 @@
 	<true/>
 	
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Mosix needs access to save album artwork</string>
+	<string>Audenic needs access to save album artwork</string>
 	
 	<key>CFBundleURLTypes</key>
 	<array>
@@ -143,10 +143,10 @@
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>CFBundleURLName</key>
-			<string>com.zuancrisp.mosix</string>
+			<string>com.audenic.player</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>mosix</string>
+				<string>audenic</string>
 				<string>mornye</string>
 				<string>discord-808019919231909898</string>
 			</array>

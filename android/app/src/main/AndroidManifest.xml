@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.zuancrisp.mosix">
+    package="com.audenic.player">
 
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
     <uses-feature android:name="android.software.leanback" android:required="false" />
@@ -41,7 +41,7 @@
 
     <application
         android:label="Audenic"
-        android:name=".MosixApplication"
+        android:name=".AudenicApplication"
         android:icon="@mipmap/ic_launcher"
         android:banner="@drawable/tv_banner"
         android:allowBackup="false"
@@ -53,7 +53,7 @@
         android:localeConfig="@xml/locale_config">
         <meta-data
             android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
-            android:value="com.zuancrisp.mosix.MosixCastOptionsProvider" />
+            android:value="com.audenic.player.AudenicCastOptionsProvider" />
         <!-- Outside the stable channel Flutter turns this on by itself. It moves
              every frame to another swapchain, which misses frames at 120 Hz. -->
         <meta-data
@@ -91,7 +91,7 @@
         <!-- The app's activity; its code is MainActivity. The launcher entries
              are the aliases below it, so the person can pick the icon. -->
         <activity
-            android:name=".MosixActivity"
+            android:name=".AudenicActivity"
             android:exported="true"
             android:launchMode="singleTask"
             android:theme="@style/LaunchTheme"

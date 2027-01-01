@@ -63,7 +63,7 @@ require(rustAndroidAbis.all { it in supportedRustAndroidAbis }) {
 }
 
 android {
-    namespace = "com.zuancrisp.mosix"
+    namespace = "com.audenic.player"
     compileSdk = 37
     ndkVersion = "30.0.16248370"
 
@@ -156,7 +156,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.zuancrisp.mosix"
+        applicationId = "com.audenic.player"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         minSdk = flutter.minSdkVersion
         targetSdk = 37
