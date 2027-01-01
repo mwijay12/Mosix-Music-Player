@@ -1,7 +1,7 @@
 package com.audenic.player
 
 import android.content.Context
-import com.zuancrisp.mosix.SafDownloadHandler.mimeTypeForExt
+import com.audenic.player.SafDownloadHandler.mimeTypeForExt
 import org.json.JSONObject
 import java.io.File
 

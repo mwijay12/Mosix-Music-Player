@@ -64,18 +64,18 @@ class DownloadService : Service() {
         private const val WIFI_RETURN_WAKELOCK_TAG = "Mosix:DownloadWifiReturn"
         private const val WIFI_RETURN_GRACE_MS = 60_000L
 
-        const val ACTION_START = "com.zuancrisp.mosix.action.START_DOWNLOAD"
-        const val ACTION_STOP = "com.zuancrisp.mosix.action.STOP_DOWNLOAD"
-        const val ACTION_UPDATE_PROGRESS = "com.zuancrisp.mosix.action.UPDATE_PROGRESS"
-        const val ACTION_START_NATIVE_QUEUE = "com.zuancrisp.mosix.action.START_NATIVE_QUEUE"
-        const val ACTION_APPEND_NATIVE_QUEUE = "com.zuancrisp.mosix.action.APPEND_NATIVE_QUEUE"
+        const val ACTION_START = "com.audenic.player.action.START_DOWNLOAD"
+        const val ACTION_STOP = "com.audenic.player.action.STOP_DOWNLOAD"
+        const val ACTION_UPDATE_PROGRESS = "com.audenic.player.action.UPDATE_PROGRESS"
+        const val ACTION_START_NATIVE_QUEUE = "com.audenic.player.action.START_NATIVE_QUEUE"
+        const val ACTION_APPEND_NATIVE_QUEUE = "com.audenic.player.action.APPEND_NATIVE_QUEUE"
         const val ACTION_FINISH_NATIVE_QUEUE_PREPARATION =
-            "com.zuancrisp.mosix.action.FINISH_NATIVE_QUEUE_PREPARATION"
+            "com.audenic.player.action.FINISH_NATIVE_QUEUE_PREPARATION"
         const val ACTION_ACKNOWLEDGE_NATIVE_QUEUE_ITEMS =
-            "com.zuancrisp.mosix.action.ACKNOWLEDGE_NATIVE_QUEUE_ITEMS"
-        const val ACTION_PAUSE_NATIVE_QUEUE = "com.zuancrisp.mosix.action.PAUSE_NATIVE_QUEUE"
-        const val ACTION_RESUME_NATIVE_QUEUE = "com.zuancrisp.mosix.action.RESUME_NATIVE_QUEUE"
-        const val ACTION_CANCEL_NATIVE_QUEUE = "com.zuancrisp.mosix.action.CANCEL_NATIVE_QUEUE"
+            "com.audenic.player.action.ACKNOWLEDGE_NATIVE_QUEUE_ITEMS"
+        const val ACTION_PAUSE_NATIVE_QUEUE = "com.audenic.player.action.PAUSE_NATIVE_QUEUE"
+        const val ACTION_RESUME_NATIVE_QUEUE = "com.audenic.player.action.RESUME_NATIVE_QUEUE"
+        const val ACTION_CANCEL_NATIVE_QUEUE = "com.audenic.player.action.CANCEL_NATIVE_QUEUE"
 
         const val EXTRA_TRACK_NAME = "track_name"
         const val EXTRA_ARTIST_NAME = "artist_name"

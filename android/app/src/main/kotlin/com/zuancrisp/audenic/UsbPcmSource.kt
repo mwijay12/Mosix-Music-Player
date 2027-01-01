@@ -3,7 +3,7 @@ package com.audenic.player
 import android.media.AudioFormat
 import android.media.MediaExtractor
 import android.media.MediaFormat
-import com.zuancrisp.mosix.UsbCodecStream.Companion.integer
+import com.audenic.player.UsbCodecStream.Companion.integer
 import java.io.Closeable
 import java.nio.ByteBuffer
 

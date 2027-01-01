@@ -9,16 +9,16 @@ internal object AppIcons {
 
     /** Icon id to alias class name. The brand alias keeps the old activity name. */
     val aliases: Map<String, String> = linkedMapOf(
-        BRAND to "com.zuancrisp.mosix.MainActivity",
-        "green" to "com.zuancrisp.mosix.AppIconGreen",
-        "purple" to "com.zuancrisp.mosix.AppIconPurple",
-        "blue" to "com.zuancrisp.mosix.AppIconBlue",
-        "red" to "com.zuancrisp.mosix.AppIconRed",
-        "orange" to "com.zuancrisp.mosix.AppIconOrange",
-        "pink" to "com.zuancrisp.mosix.AppIconPink",
-        "ink" to "com.zuancrisp.mosix.AppIconInk",
-        "white" to "com.zuancrisp.mosix.AppIconWhite",
-        "holiday" to "com.zuancrisp.mosix.AppIconHoliday",
+        BRAND to "com.audenic.player.MainActivity",
+        "green" to "com.audenic.player.AppIconGreen",
+        "purple" to "com.audenic.player.AppIconPurple",
+        "blue" to "com.audenic.player.AppIconBlue",
+        "red" to "com.audenic.player.AppIconRed",
+        "orange" to "com.audenic.player.AppIconOrange",
+        "pink" to "com.audenic.player.AppIconPink",
+        "ink" to "com.audenic.player.AppIconInk",
+        "white" to "com.audenic.player.AppIconWhite",
+        "holiday" to "com.audenic.player.AppIconHoliday",
     )
 
     /** Only the brand alias is enabled in the manifest. */

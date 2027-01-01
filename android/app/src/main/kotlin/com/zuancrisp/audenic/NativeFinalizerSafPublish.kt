@@ -2,9 +2,9 @@ package com.audenic.player
 
 import android.content.Context
 import android.util.Log
-import com.zuancrisp.mosix.SafDownloadHandler.mimeTypeForExt
-import com.zuancrisp.mosix.NativeFinalizationPolicy.applyQualityVariantFilenameLabel
-import com.zuancrisp.mosix.NativeFinalizationPolicy.removeQualityVariantStagingLabel
+import com.audenic.player.SafDownloadHandler.mimeTypeForExt
+import com.audenic.player.NativeFinalizationPolicy.applyQualityVariantFilenameLabel
+import com.audenic.player.NativeFinalizationPolicy.removeQualityVariantStagingLabel
 import org.json.JSONObject
 import java.io.File
 

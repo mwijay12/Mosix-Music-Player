@@ -10,7 +10,7 @@ final class CodeScannerPlugin {
     private var scanning = false
 
     init(messenger: FlutterBinaryMessenger, window: @escaping () -> UIWindow?) {
-        channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/scanner", binaryMessenger: messenger)
+        channel = FlutterMethodChannel(name: "com.audenic.player/scanner", binaryMessenger: messenger)
         self.window = window
         channel.setMethodCallHandler { [weak self] call, result in
             switch call.method {
@@ -71,7 +71,7 @@ private final class CodeScannerPage: UIViewController, AVCaptureMetadataOutputOb
     var onEnd: ((String?) -> Void)?
 
     private let session = AVCaptureSession()
-    private let sessionQueue = DispatchQueue(label: "com.zuancrisp.mosix.scanner")
+    private let sessionQueue = DispatchQueue(label: "com.audenic.player.scanner")
     private let preview: AVCaptureVideoPreviewLayer
     private let hint: String
     private let close: String

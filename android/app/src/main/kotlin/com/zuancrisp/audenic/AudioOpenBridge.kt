@@ -21,13 +21,13 @@ internal object AudioOpenBridge {
     private var channel: MethodChannel? = null
     private var ready = false
     private val pending = ArrayDeque<List<Map<String, String>>>()
-    private const val CONSUMED = "com.zuancrisp.mosix.audio_open_consumed"
+    private const val CONSUMED = "com.audenic.player.audio_open_consumed"
 
     fun attach(value: BinaryMessenger) {
         if (messenger === value) return
         messenger = value
         ready = false
-        channel = MethodChannel(value, "com.zuancrisp.mosix/open_audio").also { bridge ->
+        channel = MethodChannel(value, "com.audenic.player/open_audio").also { bridge ->
             bridge.setMethodCallHandler { call, result ->
                 if (call.method == "takePending") {
                     ready = true

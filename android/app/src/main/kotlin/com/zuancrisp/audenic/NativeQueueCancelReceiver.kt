@@ -59,7 +59,7 @@ internal class NativeQueueCancelReceiver(
     }
 
     private companion object {
-        const val ACTION = "com.zuancrisp.mosix.action.CANCEL_RUNNING_DOWNLOADS"
+        const val ACTION = "com.audenic.player.action.CANCEL_RUNNING_DOWNLOADS"
         const val SCHEME = "mosix-download-run"
     }
 }

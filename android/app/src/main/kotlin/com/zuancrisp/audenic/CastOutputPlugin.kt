@@ -108,8 +108,8 @@ internal class CastOutputPlugin : FlutterPlugin, ActivityAware, EventChannel.Str
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        methods = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/cast")
-        events = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/cast/events")
+        methods = MethodChannel(binding.binaryMessenger, "com.audenic.player/cast")
+        events = EventChannel(binding.binaryMessenger, "com.audenic.player/cast/events")
         methods.setMethodCallHandler(::handle)
         events.setStreamHandler(this)
     }

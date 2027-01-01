@@ -23,7 +23,7 @@ internal object OutsideNotices {
     /** What Dart asks for (OutsideBridge there), also while no page is open. */
     fun attach(context: Context, engine: FlutterEngine) {
         val app = context.applicationContext
-        MethodChannel(engine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/outside").setMethodCallHandler { call, result ->
+        MethodChannel(engine.dartExecutor.binaryMessenger, "com.audenic.player/outside").setMethodCallHandler { call, result ->
             val values = call.arguments as? Map<*, *>
             when (call.method) {
                 "look" -> OutsideLook.save(app, values.orEmpty())

@@ -4,9 +4,9 @@ import android.content.Context
 import android.util.Log
 import com.antonkarpenko.ffmpegkit.FFmpegKit
 import com.antonkarpenko.ffmpegkit.FFmpegSessionCompleteCallback
-import com.zuancrisp.mosix.SafDownloadHandler.mimeTypeForExt
-import com.zuancrisp.mosix.SafDownloadHandler.normalizeExt
-import com.zuancrisp.mosix.NativeFinalizationPolicy.normalizeAudioCodec
+import com.audenic.player.SafDownloadHandler.mimeTypeForExt
+import com.audenic.player.SafDownloadHandler.normalizeExt
+import com.audenic.player.NativeFinalizationPolicy.normalizeAudioCodec
 import org.json.JSONObject
 import java.io.File
 import java.util.Locale

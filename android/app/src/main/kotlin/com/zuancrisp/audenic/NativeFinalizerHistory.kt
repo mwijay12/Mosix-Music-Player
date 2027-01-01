@@ -1,7 +1,7 @@
 package com.audenic.player
 
 import android.content.ContentValues
-import com.zuancrisp.mosix.NativeFinalizationPolicy.normalizeAudioCodec
+import com.audenic.player.NativeFinalizationPolicy.normalizeAudioCodec
 import org.json.JSONObject
 
 internal fun NativeDownloadFinalizer.validateRequestContract(request: JSONObject) {

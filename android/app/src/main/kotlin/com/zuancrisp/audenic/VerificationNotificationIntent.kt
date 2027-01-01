@@ -6,7 +6,7 @@ import org.json.JSONObject
 import java.util.UUID
 
 internal object VerificationNotificationIntent {
-    const val ACTION = "com.zuancrisp.mosix.VERIFY_EXTENSION"
+    const val ACTION = "com.audenic.player.VERIFY_EXTENSION"
     const val PAYLOAD = "verification_payload"
 
     fun create(context: Context, extensionId: String, itemId: String): Intent {

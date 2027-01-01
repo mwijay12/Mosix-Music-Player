@@ -33,8 +33,8 @@ import org.json.JSONObject
 /** Bottom sheet that styles one player or downloads widget, previewing the real widget live. */
 class PlayerWidgetConfigurationActivity : Activity() {
     companion object {
-        private const val EDIT_DEFAULTS = "com.zuancrisp.mosix.EDIT_PLAYER_WIDGET_DEFAULTS"
-        private const val EDIT_DOWNLOADS_DEFAULTS = "com.zuancrisp.mosix.EDIT_DOWNLOADS_WIDGET_DEFAULTS"
+        private const val EDIT_DEFAULTS = "com.audenic.player.EDIT_PLAYER_WIDGET_DEFAULTS"
+        private const val EDIT_DOWNLOADS_DEFAULTS = "com.audenic.player.EDIT_DOWNLOADS_WIDGET_DEFAULTS"
 
         /** The tallest the preview grows, in dp; a taller widget is drawn smaller. */
         private const val PREVIEW_MAX_HEIGHT = 220

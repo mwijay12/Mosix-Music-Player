@@ -51,7 +51,7 @@ class LockPlayerActivity : FlutterActivity() {
     // Without super, which would give this engine every plugin of the app.
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         flutterEngine.plugins.add(VideoPlayerPlugin())
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/lock_page").also {
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/lock_page").also {
             it.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "ready" -> {

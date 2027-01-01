@@ -15,7 +15,7 @@ import android.os.Looper
 import io.flutter.plugin.common.EventChannel
 
 /**
- * `com.zuancrisp.mosix/usb_output`: whether a USB audio output is attached, what
+ * `com.audenic.player/usb_output`: whether a USB audio output is attached, what
  * it is called and whether this Android can pass songs on to it unchanged. On
  * listen, then again whenever one comes or goes. Main thread only.
  */

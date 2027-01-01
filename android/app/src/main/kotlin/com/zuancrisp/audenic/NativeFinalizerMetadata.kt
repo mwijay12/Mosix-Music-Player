@@ -2,10 +2,10 @@ package com.audenic.player
 
 import android.content.Context
 import android.net.Uri
-import com.zuancrisp.mosix.SafDownloadHandler.mimeTypeForExt
-import com.zuancrisp.mosix.SafDownloadHandler.normalizeExt
-import com.zuancrisp.mosix.NativeFinalizationPolicy.displayAudioQuality
-import com.zuancrisp.mosix.NativeFinalizationPolicy.normalizeAudioCodec
+import com.audenic.player.SafDownloadHandler.mimeTypeForExt
+import com.audenic.player.SafDownloadHandler.normalizeExt
+import com.audenic.player.NativeFinalizationPolicy.displayAudioQuality
+import com.audenic.player.NativeFinalizationPolicy.normalizeAudioCodec
 import org.json.JSONObject
 import java.io.File
 import java.util.Locale

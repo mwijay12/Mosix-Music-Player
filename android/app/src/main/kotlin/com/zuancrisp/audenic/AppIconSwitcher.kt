@@ -114,7 +114,7 @@ internal class AppIconSwitcher(private val context: Context) {
 
 internal fun MainActivity.registerAppIconChannel(messenger: BinaryMessenger) {
     val switcher = AppIconSwitcher(applicationContext)
-    appIconChannel = MethodChannel(messenger, "com.zuancrisp.mosix/app_icon").also { channel ->
+    appIconChannel = MethodChannel(messenger, "com.audenic.player/app_icon").also { channel ->
         channel.setMethodCallHandler { call, result ->
             when (call.method) {
                 "state" -> result.success(appIconState(switcher))

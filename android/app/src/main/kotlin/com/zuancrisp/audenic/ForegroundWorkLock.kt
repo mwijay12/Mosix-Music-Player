@@ -133,7 +133,7 @@ internal fun Context.noticeIntent(link: String, button: String = ""): PendingInt
     PendingIntent.getActivity(
         this,
         "$link $button".hashCode(),
-        Intent("com.zuancrisp.mosix.action.NOTICE")
+        Intent("com.audenic.player.action.NOTICE")
             .setClass(this, AudenicActivity::class.java)
             .putExtra(AppActionBridge.EXTRA_NOTICE, link)
             .putExtra(AppActionBridge.EXTRA_BUTTON, button)

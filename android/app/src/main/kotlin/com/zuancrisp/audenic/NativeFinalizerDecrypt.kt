@@ -3,8 +3,8 @@ package com.audenic.player
 import android.content.Context
 import android.util.Base64
 import android.util.Log
-import com.zuancrisp.mosix.NativeFinalizationPolicy.normalizeAudioCodec
-import com.zuancrisp.mosix.NativeFinalizationPolicy.resolvePreferredDecryptionExtension
+import com.audenic.player.NativeFinalizationPolicy.normalizeAudioCodec
+import com.audenic.player.NativeFinalizationPolicy.resolvePreferredDecryptionExtension
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.CancellationException

@@ -63,7 +63,7 @@ internal class DlnaHostPlugin : FlutterPlugin {
         context = binding.applicationContext
         documents = DlnaDocuments(context)
         val messenger = binding.binaryMessenger
-        channel = MethodChannel(messenger, "com.zuancrisp.mosix/dlna")
+        channel = MethodChannel(messenger, "com.audenic.player/dlna")
         channel.setMethodCallHandler { call, result ->
             when (call.method) {
                 "start" -> {
@@ -91,7 +91,7 @@ internal class DlnaHostPlugin : FlutterPlugin {
             }
         }
         files = MethodChannel(
-            messenger, "com.zuancrisp.mosix/dlna_files", StandardMethodCodec.INSTANCE,
+            messenger, "com.audenic.player/dlna_files", StandardMethodCodec.INSTANCE,
             messenger.makeBackgroundTaskQueue(),
         )
         files.setMethodCallHandler { call, result ->

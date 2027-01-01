@@ -57,7 +57,7 @@ internal object AppShortcuts {
 
 /** Opens the app and runs the action [id] there. */
 internal fun appActionIntent(context: Context, id: String): Intent =
-    Intent("com.zuancrisp.mosix.action.APP_ACTION")
+    Intent("com.audenic.player.action.APP_ACTION")
         .setClass(context, AudenicActivity::class.java)
         .putExtra(AppActionBridge.EXTRA_ACTION, id)
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

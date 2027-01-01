@@ -20,7 +20,7 @@ class DlnaService : Service() {
     companion object {
         private const val CHANNEL = "dlna_server"
         private const val ID = 0x4D4C0002
-        private const val STOP = "com.zuancrisp.mosix.STOP_DLNA"
+        private const val STOP = "com.audenic.player.STOP_DLNA"
         internal var owner: DlnaHostPlugin? = null
         internal var running: DlnaService? = null
     }

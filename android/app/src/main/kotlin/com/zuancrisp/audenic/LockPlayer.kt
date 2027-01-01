@@ -55,7 +55,7 @@ internal object LockPlayer : FlutterEngine.EngineLifecycleListener {
         }
         val app = context.applicationContext
         this.context = app
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/lock_player").also {
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/lock_player").also {
             it.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "look", "state", "lyrics", "film" -> {

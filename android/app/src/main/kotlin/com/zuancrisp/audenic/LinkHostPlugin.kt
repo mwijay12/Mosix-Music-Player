@@ -29,9 +29,9 @@ internal class LinkHostPlugin : FlutterPlugin, EventChannel.StreamHandler {
     @Volatile private var pump: Thread? = null
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
-        methods = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/link")
-        events = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/link/events")
-        hosting = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/link/hosting")
+        methods = MethodChannel(binding.binaryMessenger, "com.audenic.player/link")
+        events = EventChannel(binding.binaryMessenger, "com.audenic.player/link/events")
+        hosting = EventChannel(binding.binaryMessenger, "com.audenic.player/link/hosting")
         methods.setMethodCallHandler(::handle)
         events.setStreamHandler(this)
         val context = binding.applicationContext

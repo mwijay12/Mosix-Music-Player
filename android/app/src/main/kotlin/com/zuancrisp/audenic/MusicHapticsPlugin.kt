@@ -59,7 +59,7 @@ class MusicHapticsPlugin : FlutterPlugin {
                     .build()
             }
         }
-        channel = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/haptics")
+        channel = MethodChannel(binding.binaryMessenger, "com.audenic.player/haptics")
         channel.setMethodCallHandler { call, result ->
             if (call.method != "pulse") return@setMethodCallHandler result.notImplemented()
             runCatching {

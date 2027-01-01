@@ -160,6 +160,6 @@ class Media3PlayerPlugin : FlutterPlugin, MethodChannel.MethodCallHandler {
 
     private companion object {
         const val TAG = "Media3"
-        const val CHANNEL = "com.zuancrisp.mosix/media3_player"
+        const val CHANNEL = "com.audenic.player/media3_player"
     }
 }

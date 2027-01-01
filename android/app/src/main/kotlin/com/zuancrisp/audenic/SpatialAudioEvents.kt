@@ -12,7 +12,7 @@ import androidx.annotation.RequiresApi
 import io.flutter.plugin.common.EventChannel
 
 /**
- * `com.zuancrisp.mosix/spatial_audio`: the spatializer facts of
+ * `com.audenic.player/spatial_audio`: the spatializer facts of
  * [AudioRouteInfo.spatializer] on listen, then again whenever the
  * spatializer's state or head tracker changes (Android 12L and 13 listeners)
  * or an output device comes or goes. Read-only; main thread only.

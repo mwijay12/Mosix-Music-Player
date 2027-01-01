@@ -14,9 +14,9 @@ import org.json.JSONObject
 import org.json.JSONTokener
 
 private val DOWNLOAD_PROGRESS_STREAM_CHANNEL =
-    "com.zuancrisp.mosix/download_progress_stream"
+    "com.audenic.player/download_progress_stream"
 private val LIBRARY_SCAN_PROGRESS_STREAM_CHANNEL =
-    "com.zuancrisp.mosix/library_scan_progress_stream"
+    "com.audenic.player/library_scan_progress_stream"
 // A progress bar can't show sub-second granularity; 400ms halves the
 // disk-read wakeups during a scan vs the previous 200ms.
 private val LIBRARY_SCAN_PROGRESS_STREAM_POLLING_INTERVAL_MS = 400L

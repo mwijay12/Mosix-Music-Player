@@ -1,7 +1,7 @@
 package com.audenic.player
 
 /**
- * Pure parts of the media3 player channel (`com.zuancrisp.mosix/media3_player`):
+ * Pure parts of the media3 player channel (`com.audenic.player/media3_player`):
  * source classification, error payloads, transport state and the playlist
  * bookkeeping. Kept free of Android and media3 types for JVM tests.
  */

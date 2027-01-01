@@ -256,7 +256,7 @@ class PlayerWidgetProvider : AppWidgetProvider() {
     }
 
     companion object {
-        const val ACTION = "com.zuancrisp.mosix.PLAYER_WIDGET_ACTION"
+        const val ACTION = "com.audenic.player.PLAYER_WIDGET_ACTION"
         const val COMMAND = "player_widget_command"
         private const val DISABLED_ALPHA = 0.38f
         // One thread renders every widget update, so an older frame never lands last.
@@ -883,7 +883,7 @@ object PlayerWidgetBridge : FlutterEngine.EngineLifecycleListener {
             ready = false
         }
         val app = context.applicationContext
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/player_widget").also { bridge ->
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/player_widget").also { bridge ->
             bridge.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "ready" -> {

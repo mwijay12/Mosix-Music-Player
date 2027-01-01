@@ -7,7 +7,7 @@ import com.antonkarpenko.ffmpegkit.FFmpegKitFlutterPlugin
 import com.antonkarpenko.ffmpegkit.FFmpegSession
 import com.antonkarpenko.ffmpegkit.LogRedirectionStrategy
 import com.antonkarpenko.ffmpegkit.ReturnCode
-import com.zuancrisp.mosix.SafDownloadHandler.normalizeExt
+import com.audenic.player.SafDownloadHandler.normalizeExt
 import java.io.File
 import java.io.RandomAccessFile
 import java.util.Locale

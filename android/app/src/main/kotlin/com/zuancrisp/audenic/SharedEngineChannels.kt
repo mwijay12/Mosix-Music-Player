@@ -66,6 +66,6 @@ internal object SharedEngineChannels {
         }
     }
 
-    private const val BACKEND_CHANNEL = "com.zuancrisp.mosix/backend"
-    private const val COVERS_CHANNEL = "com.zuancrisp.mosix/covers"
+    private const val BACKEND_CHANNEL = "com.audenic.player/backend"
+    private const val COVERS_CHANNEL = "com.audenic.player/covers"
 }

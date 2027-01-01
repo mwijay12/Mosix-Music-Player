@@ -14,9 +14,9 @@ import androidx.annotation.RequiresApi
  * the song and its position; the other device plays its own copy.
  */
 internal object Handoff {
-    const val EXTRA_TITLE = "com.zuancrisp.mosix.extra.HANDOFF_TITLE"
-    const val EXTRA_ARTIST = "com.zuancrisp.mosix.extra.HANDOFF_ARTIST"
-    const val EXTRA_POSITION = "com.zuancrisp.mosix.extra.HANDOFF_POSITION"
+    const val EXTRA_TITLE = "com.audenic.player.extra.HANDOFF_TITLE"
+    const val EXTRA_ARTIST = "com.audenic.player.extra.HANDOFF_ARTIST"
+    const val EXTRA_POSITION = "com.audenic.player.extra.HANDOFF_POSITION"
 
     fun enable(activity: Activity) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.CINNAMON_BUN) return
