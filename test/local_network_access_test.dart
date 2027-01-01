@@ -8,7 +8,7 @@ import 'package:mosix/services/network_storage_service.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/local_network');
+  const channel = MethodChannel('com.zuancrisp.mosix/local_network');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   HttpOverrides.global = null;

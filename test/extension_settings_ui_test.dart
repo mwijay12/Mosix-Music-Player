@@ -113,7 +113,7 @@ class _PermissionExtensions extends _Extensions {
 }
 
 void main() {
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   setUp(() => SharedPreferences.setMockInitialValues({}));
   tearDown(() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger

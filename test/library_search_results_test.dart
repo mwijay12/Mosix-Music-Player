@@ -461,7 +461,7 @@ void main() {
           addTearDown(tester.view.reset);
           SharedPreferences.setMockInitialValues({});
           FlutterSecureStorage.setMockInitialValues({});
-          const channel = MethodChannel('com.audenic.player/backend');
+          const channel = MethodChannel('com.zuancrisp.mosix/backend');
           tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
             channel,
             (call) async => switch (call.method) {

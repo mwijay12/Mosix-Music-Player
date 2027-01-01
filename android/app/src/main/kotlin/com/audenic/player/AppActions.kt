@@ -56,7 +56,7 @@ internal object AppActionBridge : FlutterEngine.EngineLifecycleListener {
             playerReady.value = false
         }
         val app = context.applicationContext
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/app_actions").also {
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/app_actions").also {
             it.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "ready" -> {

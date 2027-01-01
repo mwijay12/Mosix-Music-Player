@@ -255,7 +255,7 @@ void main() {
   testWidgets('waits for a shown surface to draw, keeping the old colours', (
     tester,
   ) async {
-    const surface = MethodChannel('com.audenic.player/surface');
+    const surface = MethodChannel('com.zuancrisp.mosix/surface');
     final messenger = tester.binding.defaultBinaryMessenger;
     Future<void> display(bool displayed) => messenger.handlePlatformMessage(
       surface.name,

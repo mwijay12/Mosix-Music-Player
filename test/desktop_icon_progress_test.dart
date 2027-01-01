@@ -48,7 +48,7 @@ class _Queue extends DownloadQueueNotifier {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/window');
+  const channel = MethodChannel('com.zuancrisp.mosix/window');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   const downloading = DownloadStatus.downloading;

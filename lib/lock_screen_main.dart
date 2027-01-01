@@ -26,7 +26,7 @@ void runLockScreen() {
 class LockScreenApp extends StatefulWidget {
   const LockScreenApp({
     super.key,
-    this.channel = const MethodChannel('com.audenic.player/lock_page'),
+    this.channel = const MethodChannel('com.zuancrisp.mosix/lock_page'),
   });
 
   final MethodChannel channel;

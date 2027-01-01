@@ -56,11 +56,11 @@ void main() {
   final messenger =
       TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
   const channels = [
-    MethodChannel('com.audenic.player/backend'),
+    MethodChannel('com.zuancrisp.mosix/backend'),
     MethodChannel('com.tekartik.sqflite'),
     MethodChannel('plugins.flutter.io/path_provider'),
     MethodChannel('dev.fluttercommunity.plus/connectivity_status'),
-    MethodChannel('com.audenic.player/download_progress_stream'),
+    MethodChannel('com.zuancrisp.mosix/download_progress_stream'),
     MethodChannel('dexterous.com/flutter/local_notifications'),
   ];
   setUpAll(AndroidFlutterLocalNotificationsPlugin.registerWith);

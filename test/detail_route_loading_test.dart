@@ -84,7 +84,7 @@ void main() {
         var statCalls = 0;
         var followUpCalls = 0;
         final delayedStat = Completer<String>();
-        const channel = MethodChannel('com.audenic.player/backend');
+        const channel = MethodChannel('com.zuancrisp.mosix/backend');
         final messenger =
             TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
         messenger.setMockMethodCallHandler(channel, (call) async {
@@ -126,7 +126,7 @@ void main() {
       tester,
       theme: ThemeData.dark(useMaterial3: true),
     );
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
@@ -195,7 +195,7 @@ void main() {
     testWidgets('$loaded ignores metadata while sliding back', (tester) async {
       final navigator = await mount(tester);
       final metadata = Completer<String>();
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(
         channel,

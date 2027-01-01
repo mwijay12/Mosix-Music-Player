@@ -22,7 +22,7 @@ import 'package:mosix/widgets/app_icon.dart';
 import 'package:mosix/widgets/app_icon_setting.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const _channel = MethodChannel('com.audenic.player/app_icon');
+const _channel = MethodChannel('com.zuancrisp.mosix/app_icon');
 
 late AppLocalizations _l10n;
 

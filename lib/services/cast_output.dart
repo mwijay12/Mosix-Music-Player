@@ -96,7 +96,7 @@ abstract interface class CastTransport {
 
 class MethodChannelCastTransport implements CastTransport {
   const MethodChannelCastTransport({
-    this.channel = const MethodChannel('com.audenic.player/cast'),
+    this.channel = const MethodChannel('com.zuancrisp.mosix/cast'),
     this.eventStream,
   });
 
@@ -111,7 +111,7 @@ class MethodChannelCastTransport implements CastTransport {
   Stream<Object?> events() =>
       eventStream ??
       const EventChannel(
-        'com.audenic.player/cast/events',
+        'com.zuancrisp.mosix/cast/events',
       ).receiveBroadcastStream();
 }
 
@@ -130,7 +130,7 @@ class DesktopCastTransport implements CastTransport {
 /// shared engine; elsewhere it lives in the Rust backend.
 class CastOutput extends ChangeNotifier {
   CastOutput({
-    MethodChannel channel = const MethodChannel('com.audenic.player/cast'),
+    MethodChannel channel = const MethodChannel('com.zuancrisp.mosix/cast'),
     Stream<Object?>? events,
     CastTransport? transport,
     bool? nativePicker,

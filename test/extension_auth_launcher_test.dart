@@ -11,7 +11,7 @@ void main() {
   test(
     'a silent session returned by preflight needs no browser or callback',
     () async {
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(channel, (call) async {

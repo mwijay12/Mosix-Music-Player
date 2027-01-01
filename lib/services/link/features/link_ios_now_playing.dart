@@ -26,7 +26,7 @@ class IosLinkNowPlaying with WidgetsBindingObserver {
        _invoke = invoke ?? _channel.invokeMethod<Object?>,
        _binding = '${DateTime.now().microsecondsSinceEpoch}-${_nextBinding++}';
 
-  static const _channel = MethodChannel('com.audenic.player/link_now_playing');
+  static const _channel = MethodChannel('com.zuancrisp.mosix/link_now_playing');
   static int _nextBinding = 0;
 
   final RemotePlayback remote;

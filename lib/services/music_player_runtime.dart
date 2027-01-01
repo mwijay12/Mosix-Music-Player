@@ -128,7 +128,7 @@ class PlaybackDependencies {
     bool? isAndroid,
     bool? isMacOS,
     this.notificationChannel = const MethodChannel(
-      'com.audenic.player/playback_notification',
+      'com.zuancrisp.mosix/playback_notification',
     ),
   }) : _streamGateway = streamGateway,
        _progressStore = progressStore,

@@ -236,7 +236,7 @@ void startFrameBoost() {
     },
   );
   _running = boost;
-  const MethodChannel('com.audenic.player/frame_boost').setMethodCallHandler((
+  const MethodChannel('com.zuancrisp.mosix/frame_boost').setMethodCallHandler((
     call,
   ) async {
     if (call.method != 'allow') return;

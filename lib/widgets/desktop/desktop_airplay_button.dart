@@ -163,7 +163,7 @@ class DesktopAirPlayAnchor extends StatefulWidget {
 }
 
 class _DesktopAirPlayAnchorState extends State<DesktopAirPlayAnchor> {
-  static const _viewType = 'com.audenic.player/airplay';
+  static const _viewType = 'com.zuancrisp.mosix/airplay';
   MethodChannel? _channel;
   bool _presenting = false;
 

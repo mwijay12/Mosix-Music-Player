@@ -47,7 +47,7 @@ Future<ProviderContainer> _pump(
   tester.view.physicalSize = Size(computer ? 760 : 420, 1500);
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  const channel = MethodChannel('com.audenic.player/lock_player');
+  const channel = MethodChannel('com.zuancrisp.mosix/lock_player');
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(
     channel,

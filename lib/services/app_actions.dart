@@ -52,12 +52,12 @@ typedef AssistantPlay =
     );
 
 /// Carries [AppAction]s from the system to the app through
-/// `com.audenic.player/app_actions`. The native side keeps what it is asked
+/// `com.zuancrisp.mosix/app_actions`. The native side keeps what it is asked
 /// before `ready` and shows the titles it is sent, in the app's language.
 class AppActionService {
   AppActionService({MethodChannel? channel})
     : _channel =
-          channel ?? const MethodChannel('com.audenic.player/app_actions');
+          channel ?? const MethodChannel('com.zuancrisp.mosix/app_actions');
 
   static final instance = AppActionService();
   static final _log = AppLogger('AppActions');

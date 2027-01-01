@@ -11,7 +11,7 @@ import 'package:mosix/theme/mosix_theme.dart';
 import 'package:mosix/utils/desktop_platform.dart';
 
 void main() {
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
 
   testWidgets('a Mosix computer sets the form as compact rimmed fields', (
     tester,

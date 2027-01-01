@@ -14,7 +14,7 @@ import 'support/sqlite_process_database.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   const tree =
       'content://com.android.externalstorage.documents/tree/primary%3AMusic';
   const original = '$tree/document/primary%3AMusic%2FTrack.flac';

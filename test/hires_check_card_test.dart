@@ -38,7 +38,7 @@ const _limitedResult = <String, dynamic>{
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   var calls = 0;
 
   setUpAll(() async {

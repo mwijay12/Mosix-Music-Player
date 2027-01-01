@@ -33,7 +33,7 @@ class _NamedExtensions extends ExtensionNotifier {
 }
 
 void main() {
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   const browser = MethodChannel('plugins.flutter.io/url_launcher');
 
   tearDown(() {

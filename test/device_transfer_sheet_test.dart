@@ -88,7 +88,7 @@ void main() {
       addTearDown(() => root.delete(recursive: true));
       final source = File('${root.path}/song.mp3');
       await tester.runAsync(() => source.writeAsString('song'));
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       final writes = <String>[];
       messenger.setMockMethodCallHandler(channel, (call) async {

@@ -29,7 +29,7 @@ const uprightTablet = Size(800, 1280);
 
 /// Sets up the platform around [pumpTabletShell]; call it once in `main`.
 void setUpTabletShell() {
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger =
       TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
   late SchedulingStrategy schedulingStrategy;

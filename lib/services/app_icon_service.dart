@@ -41,12 +41,12 @@ class AppIconPlatformState {
   }
 }
 
-/// The launcher icon through `com.audenic.player/app_icon`: activity aliases on
+/// The launcher icon through `com.zuancrisp.mosix/app_icon`: activity aliases on
 /// Android, alternate icons on iOS. Computers and TVs have no choice.
 class AppIconService {
   AppIconService({MethodChannel? channel})
     : _channel =
-          channel ?? const MethodChannel('com.audenic.player/app_icon') {
+          channel ?? const MethodChannel('com.zuancrisp.mosix/app_icon') {
     _channel.setMethodCallHandler(_handle);
   }
 

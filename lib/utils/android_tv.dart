@@ -12,7 +12,7 @@ Future<void> initializeAndroidTv() async {
   if (!Platform.isAndroid) return;
   _isAndroidTv =
       await const MethodChannel(
-        'com.audenic.player/backend',
+        'com.zuancrisp.mosix/backend',
       ).invokeMethod<bool>('isAndroidTv') ??
       false;
 }

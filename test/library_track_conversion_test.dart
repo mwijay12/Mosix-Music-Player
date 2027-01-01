@@ -8,7 +8,7 @@ import 'package:mosix/utils/audio_conversion_utils.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

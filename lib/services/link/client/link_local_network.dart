@@ -9,7 +9,7 @@ import 'package:mosix/services/link/client/link_client_session.dart';
 /// from its internet connection. Older releases close the stream immediately.
 Stream<bool> linkTetheringChanges() => Platform.isAndroid
     ? const EventChannel(
-        'com.audenic.player/link_tethering',
+        'com.zuancrisp.mosix/link_tethering',
       ).receiveBroadcastStream().cast<bool>()
     : const Stream.empty();
 

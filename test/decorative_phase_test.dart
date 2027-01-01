@@ -81,7 +81,7 @@ void main() {
   testWidgets('Linux CPU rendering keeps bars, wave and digits still', (
     tester,
   ) async {
-    const channel = MethodChannel('com.audenic.player/window');
+    const channel = MethodChannel('com.zuancrisp.mosix/window');
     final messenger = tester.binding.defaultBinaryMessenger;
     debugDesktopPlatformOverride = true;
     addTearDown(() {

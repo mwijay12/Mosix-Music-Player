@@ -26,7 +26,7 @@ void main() {
     testWidgets('the albums and songs of an artist dissolve in '
         '(Mosix: $mosix)', (tester) async {
       SharedPreferences.setMockInitialValues({});
-      const backend = MethodChannel('com.audenic.player/backend');
+      const backend = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       final answer = Completer<String>();
       messenger.setMockMethodCallHandler(
@@ -98,7 +98,7 @@ void main() {
           ..devicePixelRatio = 1
           ..physicalSize = const Size(390, 920);
         addTearDown(tester.view.reset);
-        const backend = MethodChannel('com.audenic.player/backend');
+        const backend = MethodChannel('com.zuancrisp.mosix/backend');
         final messenger = tester.binding.defaultBinaryMessenger;
         final answer = Completer<String>();
         messenger.setMockMethodCallHandler(

@@ -12,7 +12,7 @@ final lyricsAccessibilityServiceProvider = StreamProvider.autoDispose<bool>(
 Stream<bool> _accessibilityService() {
   if (!Platform.isAndroid || isAndroidTv) return const Stream.empty();
   return const EventChannel(
-    'com.audenic.player/lyrics_accessibility',
+    'com.zuancrisp.mosix/lyrics_accessibility',
   ).receiveBroadcastStream().map((event) => event != false);
 }
 

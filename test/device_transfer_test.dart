@@ -15,7 +15,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   late Directory root;
   late Directory player;

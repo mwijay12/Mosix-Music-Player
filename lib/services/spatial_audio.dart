@@ -160,7 +160,7 @@ String spatialAudioStatusLabel(
   SpatialAudioStatus.outputOff => l10n.spatialAudioOutputOff,
 };
 
-const _events = EventChannel('com.audenic.player/spatial_audio');
+const _events = EventChannel('com.zuancrisp.mosix/spatial_audio');
 
 /// The current state on listen, then each change the platform reports
 /// (spatializer state, head tracker, output devices on Android; route and

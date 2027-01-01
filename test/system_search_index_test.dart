@@ -17,7 +17,7 @@ SystemSearchEntry _entry(String id, {String? title, String? cover}) => (
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/spotlight');
+  const channel = MethodChannel('com.zuancrisp.mosix/spotlight');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   late Directory folder;

@@ -17,7 +17,7 @@ import 'package:mosix/utils/desktop_platform.dart';
 import 'package:mosix/utils/seasonal_decoration.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const _channel = MethodChannel('com.audenic.player/app_icon');
+const _channel = MethodChannel('com.zuancrisp.mosix/app_icon');
 
 /// A fake platform side: remembers the chosen icon and every call.
 class _Platform {

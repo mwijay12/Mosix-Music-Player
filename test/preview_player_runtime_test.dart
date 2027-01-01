@@ -103,7 +103,7 @@ void main() {
   });
 
   group('deferred preview links', () {
-    const backend = MethodChannel('com.audenic.player/backend');
+    const backend = MethodChannel('com.zuancrisp.mosix/backend');
     const link = 'mosix-preview:example-provider/track%2F1';
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -251,7 +251,7 @@ void main() {
   });
 
   group('reading a preview link again', () {
-    const backend = MethodChannel('com.audenic.player/backend');
+    const backend = MethodChannel('com.zuancrisp.mosix/backend');
     const old = 'https://e.test/old.mp3';
     const song = Track(
       id: 'song-1',

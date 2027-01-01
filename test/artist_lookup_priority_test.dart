@@ -67,7 +67,7 @@ Future<List<String>> _open(
   List<String>? filters,
 }) async {
   final asked = <String>[];
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(backend, (call) async {

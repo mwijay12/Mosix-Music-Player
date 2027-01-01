@@ -285,7 +285,7 @@ Future<(ShelfRepo, ShelfInstalled)> pumpShelf(
   }
   SharedPreferences.setMockInitialValues({});
   const paths = MethodChannel('plugins.flutter.io/path_provider');
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger
     ..setMockMethodCallHandler(paths, (_) async => '/tmp/mosix-test')

@@ -278,7 +278,7 @@ void main() {
   for (final form in MenuForm.values) {
     testWidgets('Back from the links leads to the ways to share '
         '(${form.name})', (tester) async {
-      const backend = MethodChannel('com.audenic.player/backend');
+      const backend = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger = tester.binding.defaultBinaryMessenger
         ..setMockMethodCallHandler(backend, (_) async => '[]');
       addTearDown(() => messenger.setMockMethodCallHandler(backend, null));

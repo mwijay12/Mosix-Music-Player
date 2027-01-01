@@ -7,7 +7,7 @@ import 'package:mosix/services/windows_media_playback_deck.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  const channel = MethodChannel('com.audenic.player/windows_media_player');
+  const channel = MethodChannel('com.zuancrisp.mosix/windows_media_player');
 
   test('follows the default output and its volume', () async {
     debugDefaultTargetPlatformOverride = TargetPlatform.windows;

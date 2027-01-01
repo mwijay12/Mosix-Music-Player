@@ -23,7 +23,7 @@ import 'package:mosix/widgets/track_card.dart';
 import 'support/fixed_settings.dart';
 
 void main() {
-  const hapticsChannel = MethodChannel('com.audenic.player/haptics');
+  const hapticsChannel = MethodChannel('com.zuancrisp.mosix/haptics');
   late List<bool> queued;
 
   /// Intensities sent to the native pulse channel.

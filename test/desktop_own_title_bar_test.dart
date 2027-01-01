@@ -59,7 +59,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'support/tooltip_finder.dart';
 
-const _channel = MethodChannel('com.audenic.player/window');
+const _channel = MethodChannel('com.zuancrisp.mosix/window');
 final _l10n = lookupAppLocalizations(const Locale('en'));
 final _calls = <MethodCall>[];
 
@@ -312,7 +312,7 @@ void main() {
         ({required priority, required scheduler}) => true;
     SharedPreferences.setMockInitialValues({});
     messenger.setMockMethodCallHandler(
-      const MethodChannel('com.audenic.player/backend'),
+      const MethodChannel('com.zuancrisp.mosix/backend'),
       (_) async => null,
     );
     messenger.setMockMethodCallHandler(

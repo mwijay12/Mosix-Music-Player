@@ -323,7 +323,7 @@ void main() {
     final payload = utf8.encode('verified package bytes');
     final payloadSha = sha256.convert(payload).toString();
     const assetName = 'Mosix-$_version-linux-x86_64.AppImage';
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
 
     setUp(() async {
       temp = await Directory.systemTemp.createTemp('mosix-updater-test');

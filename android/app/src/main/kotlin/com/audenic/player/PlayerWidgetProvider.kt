@@ -883,7 +883,7 @@ object PlayerWidgetBridge : FlutterEngine.EngineLifecycleListener {
             ready = false
         }
         val app = context.applicationContext
-        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.audenic.player/player_widget").also { bridge ->
+        channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.zuancrisp.mosix/player_widget").also { bridge ->
             bridge.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "ready" -> {

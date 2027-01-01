@@ -17,8 +17,8 @@ import 'package:mosix/widgets/app_alert_dialog.dart';
 import 'package:mosix/widgets/settings_group.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const _route = MethodChannel('com.audenic.player/audio_route');
-const _spatial = EventChannel('com.audenic.player/spatial_audio');
+const _route = MethodChannel('com.zuancrisp.mosix/audio_route');
+const _spatial = EventChannel('com.zuancrisp.mosix/spatial_audio');
 const _dac = UsbOutput(connected: true, name: 'Example DAC');
 final _l10n = lookupAppLocalizations(const Locale('en'));
 

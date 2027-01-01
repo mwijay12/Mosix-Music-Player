@@ -410,7 +410,7 @@ class MusicHapticsAnalyzer {
 
 typedef HapticPulse = Future<void> Function(double intensity, double sharpness);
 
-const _channel = MethodChannel('com.audenic.player/haptics');
+const _channel = MethodChannel('com.zuancrisp.mosix/haptics');
 
 /// Which system setting a pulse answers to on Android. Music pulses follow
 /// media vibration; UI feedback follows touch feedback. iOS ignores it.

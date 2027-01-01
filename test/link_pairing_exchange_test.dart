@@ -6,7 +6,7 @@ import 'package:mosix/services/link/client/link_pairing_exchange.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/link');
+  const channel = MethodChannel('com.zuancrisp.mosix/link');
   const exchange = ChannelLinkPairingExchange();
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

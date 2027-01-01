@@ -27,7 +27,7 @@ internal object AudioOpenBridge {
         if (messenger === value) return
         messenger = value
         ready = false
-        channel = MethodChannel(value, "com.audenic.player/open_audio").also { bridge ->
+        channel = MethodChannel(value, "com.zuancrisp.mosix/open_audio").also { bridge ->
             bridge.setMethodCallHandler { call, result ->
                 if (call.method == "takePending") {
                     ready = true

@@ -4,7 +4,7 @@ import 'package:mosix/services/code_scanner.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/scanner');
+  const channel = MethodChannel('com.zuancrisp.mosix/scanner');
   const scanner = CodeScanner();
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

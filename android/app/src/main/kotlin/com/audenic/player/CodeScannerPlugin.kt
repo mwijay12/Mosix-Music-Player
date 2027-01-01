@@ -35,7 +35,7 @@ class CodeScannerPlugin : FlutterPlugin, ActivityAware, MethodChannel.MethodCall
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        channel = MethodChannel(binding.binaryMessenger, "com.audenic.player/scanner")
+        channel = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/scanner")
         channel.setMethodCallHandler(this)
     }
 

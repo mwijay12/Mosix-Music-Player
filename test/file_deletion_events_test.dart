@@ -127,7 +127,7 @@ void main() {
     },
   );
 
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   const uri = 'content://test.provider/document/song.flac';
   for (final (deleted, exists, expected) in [
     (true, true, true),

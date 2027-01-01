@@ -135,7 +135,7 @@ void main() {
   testWidgets('a missing Android surface prevents a synchronous snapshot', (
     tester,
   ) async {
-    const surface = MethodChannel('com.audenic.player/surface');
+    const surface = MethodChannel('com.zuancrisp.mosix/surface');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(surface, (_) async => false);
     addTearDown(() {

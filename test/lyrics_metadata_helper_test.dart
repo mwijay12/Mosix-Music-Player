@@ -64,7 +64,7 @@ void main() {
     test(
       'failed requested SAF write propagates and is not silently ignored',
       () async {
-        const channel = MethodChannel('com.audenic.player/backend');
+        const channel = MethodChannel('com.zuancrisp.mosix/backend');
         final messenger =
             TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
         var succeeds = false;

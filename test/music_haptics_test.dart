@@ -142,7 +142,7 @@ void main() {
   testWidgets('music pulses keep the media usage on the native channel', (
     tester,
   ) async {
-    const channel = MethodChannel('com.audenic.player/haptics');
+    const channel = MethodChannel('com.zuancrisp.mosix/haptics');
     final calls = <Map<Object?, Object?>>[];
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -281,7 +281,7 @@ void main() {
   );
 
   group('document analysis', () {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     late Directory temporary;

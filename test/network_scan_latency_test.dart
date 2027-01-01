@@ -34,7 +34,7 @@ void main() {
       addTearDown(() => directory.delete(recursive: true));
       final storage = _Storage(protocol);
       addTearDown(storage.dispose);
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       addTearDown(() => messenger.setMockMethodCallHandler(channel, null));

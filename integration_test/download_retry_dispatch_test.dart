@@ -140,7 +140,7 @@ registerExtension({
   testWidgets('malformed native batch does not reset any flags', (
     tester,
   ) async {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     await PlatformBridge.cancelDownload('invalid-batch');
     await expectLater(
       channel.invokeMethod<void>('resetDownloadCancels', {

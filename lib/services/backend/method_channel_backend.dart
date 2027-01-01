@@ -7,13 +7,13 @@ class MethodChannelBackend extends BackendChannel {
   const MethodChannelBackend(this.channel);
 
   static const shared = MethodChannelBackend(
-    MethodChannel('com.audenic.player/backend'),
+    MethodChannel('com.zuancrisp.mosix/backend'),
   );
   static const _downloadProgressChannel = EventChannel(
-    'com.audenic.player/download_progress_stream',
+    'com.zuancrisp.mosix/download_progress_stream',
   );
   static const _libraryScanProgressChannel = EventChannel(
-    'com.audenic.player/library_scan_progress_stream',
+    'com.zuancrisp.mosix/library_scan_progress_stream',
   );
 
   final MethodChannel channel;

@@ -501,7 +501,7 @@ void main() {
     testWidgets(
       'batch completion respects owner lifecycle during refresh: $leaveDuringRefresh',
       (tester) async {
-        const channel = MethodChannel('com.audenic.player/backend');
+        const channel = MethodChannel('com.zuancrisp.mosix/backend');
         final settings = _BatchSettings();
         final library = _BatchLibrary();
         var active = true;

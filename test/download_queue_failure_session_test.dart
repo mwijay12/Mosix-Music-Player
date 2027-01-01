@@ -104,7 +104,7 @@ void main() {
       SharedPreferences.setMockInitialValues({
         'app_state_migrated_queue_to_sqlite_v1': true,
       });
-      const backend = MethodChannel('com.audenic.player/backend');
+      const backend = MethodChannel('com.zuancrisp.mosix/backend');
       const sqlite = MethodChannel('com.tekartik.sqflite');
       const paths = MethodChannel('plugins.flutter.io/path_provider');
       const notifications = MethodChannel(
@@ -114,7 +114,7 @@ void main() {
         'dev.fluttercommunity.plus/connectivity_status',
       );
       const progress = MethodChannel(
-        'com.audenic.player/download_progress_stream',
+        'com.zuancrisp.mosix/download_progress_stream',
       );
       final summaries = <String>[];
       final attempts = <String>[];

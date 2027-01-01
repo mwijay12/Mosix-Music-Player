@@ -11,7 +11,7 @@ import 'package:mosix/widgets/desktop/desktop_inspector.dart';
 import 'package:mosix/widgets/desktop/desktop_shortcuts.dart';
 import 'package:mosix/widgets/desktop/desktop_window.dart';
 
-const _channel = MethodChannel('com.audenic.player/window');
+const _channel = MethodChannel('com.zuancrisp.mosix/window');
 
 /// Desktop destinations without Radio, with or without the Store.
 List<ShellTab> _tabs({required bool store}) =>

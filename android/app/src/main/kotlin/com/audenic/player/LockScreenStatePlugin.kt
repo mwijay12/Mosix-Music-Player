@@ -58,10 +58,10 @@ class LockScreenStatePlugin : FlutterPlugin {
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        lockScreenChannel = EventChannel(binding.binaryMessenger, "com.audenic.player/lock_screen")
+        lockScreenChannel = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/lock_screen")
         lockScreenChannel.setStreamHandler(lockScreenHandler)
         screenInteractiveChannel =
-            EventChannel(binding.binaryMessenger, "com.audenic.player/screen_interactive")
+            EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/screen_interactive")
         screenInteractiveChannel.setStreamHandler(screenInteractiveHandler)
     }
 

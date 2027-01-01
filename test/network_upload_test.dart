@@ -107,7 +107,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   // These integration tests use an authenticated in-process WebDAV server.
   HttpOverrides.global = null;
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   late _Dav dav;
   late NetworkStorageService storage;
   late NetworkDownloadStaging staging;

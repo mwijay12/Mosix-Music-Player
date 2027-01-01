@@ -21,7 +21,7 @@ class CodeScannerException implements Exception {
 /// app.
 class CodeScanner {
   const CodeScanner([
-    this._channel = const MethodChannel('com.audenic.player/scanner'),
+    this._channel = const MethodChannel('com.zuancrisp.mosix/scanner'),
   ]);
 
   final MethodChannel _channel;

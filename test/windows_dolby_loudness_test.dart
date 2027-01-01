@@ -21,7 +21,7 @@ void main() {
   });
 
   test('Windows tells for each format whether Mosix sets its level', () async {
-    const channel = MethodChannel('com.audenic.player/windows_media_player');
+    const channel = MethodChannel('com.zuancrisp.mosix/windows_media_player');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
@@ -53,7 +53,7 @@ void main() {
   });
 
   test('a Dolby loudness change reaches Windows', () async {
-    const channel = MethodChannel('com.audenic.player/windows_media_player');
+    const channel = MethodChannel('com.zuancrisp.mosix/windows_media_player');
     final calls = <MethodCall>[];
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

@@ -22,7 +22,7 @@ final desktopHolidayIconProvider = Provider<void>((ref) {
 Future<void> _show(bool holiday) async {
   try {
     await const MethodChannel(
-      'com.audenic.player/window',
+      'com.zuancrisp.mosix/window',
     ).invokeMethod<void>('setHolidayIcon', holiday);
   } on MissingPluginException {
     // A runner without the icon keeps the usual one.

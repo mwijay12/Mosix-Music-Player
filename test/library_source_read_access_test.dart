@@ -4,7 +4,7 @@ import 'package:mosix/services/platform_bridge.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   const tree = 'content://example.documents/tree/sd-card%3AMusic';
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

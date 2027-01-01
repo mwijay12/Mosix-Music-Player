@@ -12,7 +12,7 @@ void main() {
   test(
     'album video is resolved even when the track has a still cover',
     () async {
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       final resources = <String>[];
@@ -65,7 +65,7 @@ void main() {
   );
 
   test('an empty extended answer keeps the values already found', () async {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(channel, (call) async {
@@ -171,7 +171,7 @@ void main() {
 
   for (final instrumental in [false, true]) {
     test('lyrics-only enrichment handles instrumental=$instrumental', () async {
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       var synced = false;
@@ -203,7 +203,7 @@ void main() {
   }
 
   test('a chosen lyrics extension is the only provider asked', () async {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(channel, (call) async {

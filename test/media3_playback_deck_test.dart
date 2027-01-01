@@ -11,7 +11,7 @@ import 'package:mosix/services/playback_deck.dart';
 import 'package:mosix/services/playback_equalizer.dart';
 import 'package:mosix/utils/logger.dart';
 
-const _channel = MethodChannel('com.audenic.player/media3_player');
+const _channel = MethodChannel('com.zuancrisp.mosix/media3_player');
 
 TestDefaultBinaryMessenger get _messenger =>
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -57,7 +57,7 @@ class _Native {
     switch (call.method) {
       case 'create':
         _messenger.setMockStreamHandler(
-          EventChannel('com.audenic.player/media3_player/events/$id'),
+          EventChannel('com.zuancrisp.mosix/media3_player/events/$id'),
           MockStreamHandler.inline(
             onListen: (_, sink) => sinks[id] = sink,
             onCancel: (_) => cancelled.add(id),

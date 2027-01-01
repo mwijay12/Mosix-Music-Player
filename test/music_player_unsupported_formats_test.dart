@@ -182,7 +182,7 @@ void main() {
   SharedPreferences.setMockInitialValues({});
   late AudioNative native;
   late Directory folder;
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
 

@@ -7,7 +7,7 @@ import 'package:mosix/services/platform_bridge.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.audenic.player/app_actions');
+  const channel = MethodChannel('com.zuancrisp.mosix/app_actions');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   late List<MethodCall> sent;
@@ -169,7 +169,7 @@ void main() {
     );
     expect(songs, [('Song', 'Artist', const Duration(seconds: 61))]);
 
-    const backend = MethodChannel('com.audenic.player/backend');
+    const backend = MethodChannel('com.zuancrisp.mosix/backend');
     messenger.setMockMethodCallHandler(backend, (_) async => true);
     addTearDown(() => messenger.setMockMethodCallHandler(backend, null));
     var stopped = 0;

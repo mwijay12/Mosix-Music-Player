@@ -112,7 +112,7 @@ void main() {
   });
 
   test('Hi-Res checker receives the staged file, never a proxy URL', () async {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, (call) async {
           expect(call.method, 'checkHiResAuthenticity');

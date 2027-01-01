@@ -17,7 +17,7 @@ class AppDelegate: FlutterAppDelegate {
 
   func installAppActionChannel(_ messenger: FlutterBinaryMessenger) {
     let channel = FlutterMethodChannel(
-      name: "com.audenic.player/app_actions", binaryMessenger: messenger)
+      name: "com.zuancrisp.mosix/app_actions", binaryMessenger: messenger)
     appActionChannel = channel
     channel.setMethodCallHandler { [weak self] call, result in
       guard let self else { result(nil); return }
@@ -77,7 +77,7 @@ class AppDelegate: FlutterAppDelegate {
   }
 
   func installAudioOpenChannel(_ messenger: FlutterBinaryMessenger) {
-    let channel = FlutterMethodChannel(name: "com.audenic.player/open_audio", binaryMessenger: messenger)
+    let channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/open_audio", binaryMessenger: messenger)
     audioOpenChannel = channel
     channel.setMethodCallHandler { [weak self] call, result in
       guard let self else { result(nil); return }

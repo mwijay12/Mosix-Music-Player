@@ -125,7 +125,7 @@ void main() {
             ? const Size(780, 1840)
             : const Size(390, 920);
         addTearDown(tester.view.reset);
-        const backend = MethodChannel('com.audenic.player/backend');
+        const backend = MethodChannel('com.zuancrisp.mosix/backend');
         final messenger = tester.binding.defaultBinaryMessenger;
         final metadata = Completer<String>();
         messenger.setMockMethodCallHandler(

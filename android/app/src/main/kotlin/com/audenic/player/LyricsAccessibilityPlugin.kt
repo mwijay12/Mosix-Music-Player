@@ -26,7 +26,7 @@ internal class LyricsAccessibilityPlugin : FlutterPlugin, EventChannel.StreamHan
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        channel = EventChannel(binding.binaryMessenger, "com.audenic.player/lyrics_accessibility")
+        channel = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/lyrics_accessibility")
         channel.setStreamHandler(this)
     }
 

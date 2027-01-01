@@ -47,6 +47,6 @@ internal class FrameBoostSignal(private val context: Context) : BroadcastReceive
     }
 
     private companion object {
-        const val CHANNEL = "com.audenic.player/frame_boost"
+        const val CHANNEL = "com.zuancrisp.mosix/frame_boost"
     }
 }

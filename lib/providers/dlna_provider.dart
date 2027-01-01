@@ -18,7 +18,7 @@ class _Document implements DlnaInput {
   final int id;
   @override
   final int size;
-  static const _files = MethodChannel('com.audenic.player/dlna_files');
+  static const _files = MethodChannel('com.zuancrisp.mosix/dlna_files');
 
   static Future<DlnaInput> open(String source) async {
     if (!isContentUri(source)) return LocalAudioInput.open(source);
@@ -59,7 +59,7 @@ final dlnaDownloadsProvider = Provider.autoDispose<int>(
 );
 
 class DlnaController extends Notifier<DlnaState> {
-  static const _channel = MethodChannel('com.audenic.player/dlna');
+  static const _channel = MethodChannel('com.zuancrisp.mosix/dlna');
   final _log = AppLogger('Dlna');
   DlnaServer? _server;
   int _session = 0;

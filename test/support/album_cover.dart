@@ -18,7 +18,7 @@ Future<void> checkOpeningCover(
 }) async {
   const cover = 'https://images.example.test/choice.jpg';
   SharedPreferences.setMockInitialValues({});
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger = tester.binding.defaultBinaryMessenger;
   final response = Completer<String>();
   messenger.setMockMethodCallHandler(

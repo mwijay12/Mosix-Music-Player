@@ -81,7 +81,7 @@ void main() {
   testWidgets('a replacement Android surface drops the old picture', (
     tester,
   ) async {
-    const surface = MethodChannel('com.audenic.player/surface');
+    const surface = MethodChannel('com.zuancrisp.mosix/surface');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(surface, (_) async => true);
     addTearDown(() {

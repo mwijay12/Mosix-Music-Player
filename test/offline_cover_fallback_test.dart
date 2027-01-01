@@ -32,7 +32,7 @@ class _History extends DownloadHistoryNotifier {
 // test binding answers every HTTP request with an error status.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backend = MethodChannel('com.audenic.player/backend');
+  const backend = MethodChannel('com.zuancrisp.mosix/backend');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   const url = 'https://example.com/covers/album.jpg';
   final messenger =

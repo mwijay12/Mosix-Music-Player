@@ -16,8 +16,8 @@ void main() {
   setUpMusicPlayerHarness();
 
   group('USB playback transport', () {
-    const methods = MethodChannel('com.audenic.player/usb_pcm');
-    const events = MethodChannel('com.audenic.player/usb_pcm/events');
+    const methods = MethodChannel('com.zuancrisp.mosix/usb_pcm');
+    const events = MethodChannel('com.zuancrisp.mosix/usb_pcm/events');
     late AudioplayersPlaybackDeck deck;
     late List<String> usbCalls;
     late int token;

@@ -174,7 +174,7 @@ Future<void> pumpQueuePlayer(
   SleepTimerMode sleep = SleepTimerMode.off,
 }) async {
   SharedPreferences.setMockInitialValues({});
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(channel, (_) async => null);
   addTearDown(() => messenger.setMockMethodCallHandler(channel, null));

@@ -11,7 +11,7 @@ import 'support/fixed_settings.dart';
 void main() {
   final messenger =
       TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
-  const channel = MethodChannel('com.audenic.player/backend');
+  const channel = MethodChannel('com.zuancrisp.mosix/backend');
   const url = 'https://example.invalid/playlist/large';
 
   setUp(() async {

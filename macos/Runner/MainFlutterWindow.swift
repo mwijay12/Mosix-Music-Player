@@ -305,7 +305,7 @@ class MainFlutterWindow: NSWindow, NSWindowDelegate {
 
     RegisterGeneratedPlugins(registry: flutterViewController)
     FlutterMethodChannel(
-      name: "com.audenic.player/audio_route",
+      name: "com.zuancrisp.mosix/audio_route",
       binaryMessenger: flutterViewController.engine.binaryMessenger
     ).setMethodCallHandler { call, reply in
       guard call.method == "read" else { return reply(FlutterMethodNotImplemented) }
@@ -511,7 +511,7 @@ class MainFlutterWindow: NSWindow, NSWindowDelegate {
   /// Window actions for the Flutter drag areas in the title bar row.
   private func registerWindowChannel(_ messenger: FlutterBinaryMessenger) {
     let channel = FlutterMethodChannel(
-      name: "com.audenic.player/window",
+      name: "com.zuancrisp.mosix/window",
       binaryMessenger: messenger
     )
     channel.setMethodCallHandler { [weak self] call, result in

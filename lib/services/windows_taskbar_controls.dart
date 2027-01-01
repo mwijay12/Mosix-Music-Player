@@ -20,7 +20,7 @@ typedef _Toolbar = ({
 /// The Windows thumbnail toolbar, sharing the system media session's handler.
 class WindowsTaskbarControls {
   WindowsTaskbarControls({
-    MethodChannel channel = const MethodChannel('com.audenic.player/taskbar'),
+    MethodChannel channel = const MethodChannel('com.zuancrisp.mosix/taskbar'),
   }) : _channel = channel;
 
   final MethodChannel _channel;

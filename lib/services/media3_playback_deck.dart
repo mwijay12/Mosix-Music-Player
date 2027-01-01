@@ -60,7 +60,7 @@ PlaybackDeckState? _eventState(Object? state) => switch (state) {
 };
 
 /// Android: one media3 ExoPlayer in the app's own plugin
-/// (`com.audenic.player/media3_player`), always through the platform mixer with
+/// (`com.zuancrisp.mosix/media3_player`), always through the platform mixer with
 /// offload off. Gapless queues the next song on this same player.
 ///
 /// The native player is created on first use. Each source owns a token, so
@@ -78,7 +78,7 @@ class Media3PlaybackDeck extends ChannelPlaybackDeck
     playbackPitch.addListener(_parametersChanged);
   }
 
-  static const _channel = MethodChannel('com.audenic.player/media3_player');
+  static const _channel = MethodChannel('com.zuancrisp.mosix/media3_player');
 
   /// False once the native player turned out to be missing from this build.
   static bool _missing = false;

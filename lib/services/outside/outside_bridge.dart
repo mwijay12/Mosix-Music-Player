@@ -7,7 +7,7 @@ import 'package:mosix/utils/logger.dart';
 /// Android draws the app's notices and widgets itself, also while no page of
 /// the app is open (OutsideNotices there).
 abstract final class OutsideBridge {
-  static const channel = MethodChannel('com.audenic.player/outside');
+  static const channel = MethodChannel('com.zuancrisp.mosix/outside');
   static final _log = AppLogger('Outside');
 
   static bool get _draws =>

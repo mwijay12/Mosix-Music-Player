@@ -14,7 +14,7 @@ void main() {
   testWidgets('the editor opens on the cover the page already has', (
     tester,
   ) async {
-    const channel = MethodChannel('com.audenic.player/backend');
+    const channel = MethodChannel('com.zuancrisp.mosix/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     final reading = Completer<void>();
     messenger.setMockMethodCallHandler(channel, (call) async {

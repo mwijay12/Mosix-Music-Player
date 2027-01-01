@@ -81,7 +81,7 @@ internal fun MainActivity.prepareRuntimeState(extensionDataDir: String): String 
             contentResolver,
             android.provider.Settings.Secure.ANDROID_ID,
         )?.trim().orEmpty()
-        val domain = "com.audenic.player/runtime/v1:"
+        val domain = "com.zuancrisp.mosix/runtime/v1:"
         val source = if (androidID.isNotEmpty()) {
             domain + androidID
         } else {

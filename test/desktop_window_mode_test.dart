@@ -28,7 +28,7 @@ import 'package:mosix/widgets/settings_group.dart';
 import 'support/app_icon_finder.dart';
 import 'support/tooltip_finder.dart';
 
-const _channel = MethodChannel('com.audenic.player/window');
+const _channel = MethodChannel('com.zuancrisp.mosix/window');
 
 class _Player implements MusicPlayerController {
   @override

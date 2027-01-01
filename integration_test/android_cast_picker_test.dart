@@ -23,7 +23,7 @@ void main() {
     // The native picker stays above Flutter until the user chooses or cancels.
     output.dispose();
     await const MethodChannel(
-      'com.audenic.player/cast',
+      'com.zuancrisp.mosix/cast',
     ).invokeMethod<void>('disconnect');
   });
 }

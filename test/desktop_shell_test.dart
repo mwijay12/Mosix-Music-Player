@@ -302,7 +302,7 @@ void main() {
   /// The colors asked of a native title bar, as on Windows.
   List<int> titleBarColors(WidgetTester tester) {
     final sent = <int>[];
-    const channel = MethodChannel('com.audenic.player/window');
+    const channel = MethodChannel('com.zuancrisp.mosix/window');
     final messenger = tester.binding.defaultBinaryMessenger;
     debugDesktopNativeTitleBarColoredOverride = true;
     DesktopTitleBarColor.debugReset();
@@ -1133,7 +1133,7 @@ void main() {
       await tester.pumpAndSettle();
       final picker = find.byType(AppKitView);
       final view = tester.widget<AppKitView>(picker);
-      expect(view.viewType, 'com.audenic.player/airplay');
+      expect(view.viewType, 'com.zuancrisp.mosix/airplay');
       expect(view.creationParams, containsPair('playerId', 'current-deck'));
       final volume = mosix
           ? find.byKey(const ValueKey('desktop-player-volume'))
@@ -3361,7 +3361,7 @@ void main() {
           artist: 'A long artist name with a second artist and an ensemble',
           album: 'Live',
         );
-        const channel = MethodChannel('com.audenic.player/window');
+        const channel = MethodChannel('com.zuancrisp.mosix/window');
         final messenger = tester.binding.defaultBinaryMessenger;
         var software = true;
         messenger.setMockMethodCallHandler(channel, (call) async {
@@ -4316,7 +4316,7 @@ void main() {
       'custom and global controls share the player and reject conflicts',
       (tester) async {
         debugDefaultTargetPlatformOverride = TargetPlatform.windows;
-        const channel = MethodChannel('com.audenic.player/window');
+        const channel = MethodChannel('com.zuancrisp.mosix/window');
         final codes = <int>[];
         final messenger = tester.binding.defaultBinaryMessenger;
         messenger.setMockMethodCallHandler(channel, (call) async {

@@ -11,7 +11,7 @@ import 'package:mosix/widgets/cached_cover_image.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backendChannel = MethodChannel('com.audenic.player/backend');
+  const backendChannel = MethodChannel('com.zuancrisp.mosix/backend');
   final sourcePaths = <String>[];
   final tempDirectories = <Directory>[];
 

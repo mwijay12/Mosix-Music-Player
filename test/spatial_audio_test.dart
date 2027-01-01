@@ -19,7 +19,7 @@ import 'package:mosix/utils/settings_search_catalog.dart';
 import 'package:mosix/widgets/settings_group.dart';
 
 const _title = 'Spatial audio';
-const _events = EventChannel('com.audenic.player/spatial_audio');
+const _events = EventChannel('com.zuancrisp.mosix/spatial_audio');
 
 final _l10n = lookupAppLocalizations(const Locale('en'));
 

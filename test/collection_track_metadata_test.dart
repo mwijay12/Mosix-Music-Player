@@ -74,7 +74,7 @@ void main() {
         'audio_quality': '24-bit/96000Hz',
         'audio_modes': 'STEREO',
       };
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       var requested = false;
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
           .setMockMethodCallHandler(channel, (call) async {

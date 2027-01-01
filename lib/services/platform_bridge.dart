@@ -1108,7 +1108,7 @@ class PlatformBridge {
   ) async {
     final fields = payload.toJson();
     if (isDesktopPlatform && payload.downloadAction != null) {
-      const window = MethodChannel('com.audenic.player/window');
+      const window = MethodChannel('com.zuancrisp.mosix/window');
       try {
         final conserve = await window
             .invokeMethod<bool>('conservePower')

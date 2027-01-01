@@ -2096,7 +2096,7 @@ void main() {
   testWidgets(
     'a recent opens once while file details are pending and can close early',
     (tester) async {
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       final modified = Completer<String>();
       var reads = 0;

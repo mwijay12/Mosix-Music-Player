@@ -204,7 +204,7 @@ void main() {
       testWidgets(
         'empty/failed preview stays visible before selection returns ($mosix/$fails)',
         (tester) async {
-          const channel = MethodChannel('com.audenic.player/backend');
+          const channel = MethodChannel('com.zuancrisp.mosix/backend');
           tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
             channel,
             (call) async {

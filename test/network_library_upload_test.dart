@@ -151,7 +151,7 @@ void main() {
     });
 
     test('a custom template expands from the tags', () async {
-      const backend = MethodChannel('com.audenic.player/backend');
+      const backend = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(backend, (call) async {

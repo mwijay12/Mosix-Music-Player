@@ -126,7 +126,7 @@ void main() {
       );
       addTearDown(() => root.delete(recursive: true));
       await File('${root.path}/Song.flac').writeAsBytes([1]);
-      const channel = MethodChannel('com.audenic.player/backend');
+      const channel = MethodChannel('com.zuancrisp.mosix/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(

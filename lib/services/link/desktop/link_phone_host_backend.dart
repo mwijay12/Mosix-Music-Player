@@ -67,12 +67,12 @@ Future<Map<String, String>> _devicePaths() async => {
 };
 
 /// [LinkDesktopBackend] on a phone ("Share with other phones"): the desktop's
-/// Rust server through `LinkHostPlugin` (`com.audenic.player/link`), announced
+/// Rust server through `LinkHostPlugin` (`com.zuancrisp.mosix/link`), announced
 /// by a [LinkHostAdvertiser] instead of the server's own mDNS.
 class ChannelLinkHostBackend implements LinkDesktopBackend {
   ChannelLinkHostBackend({
-    MethodChannel channel = const MethodChannel('com.audenic.player/link'),
-    EventChannel events = const EventChannel('com.audenic.player/link/events'),
+    MethodChannel channel = const MethodChannel('com.zuancrisp.mosix/link'),
+    EventChannel events = const EventChannel('com.zuancrisp.mosix/link/events'),
     Future<Map<String, String>> Function()? paths,
     LinkHostAdvertiser? advertiser,
   }) : _channel = channel,

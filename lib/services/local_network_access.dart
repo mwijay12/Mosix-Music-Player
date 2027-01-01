@@ -14,7 +14,7 @@ class LocalNetworkAccess {
   LocalNetworkAccess({
     bool? isAndroid,
     MethodChannel channel = const MethodChannel(
-      'com.audenic.player/local_network',
+      'com.zuancrisp.mosix/local_network',
     ),
     Future<List<InternetAddress>> Function(String)? lookup,
   }) : _isAndroid = isAndroid ?? Platform.isAndroid,

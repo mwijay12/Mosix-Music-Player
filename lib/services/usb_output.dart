@@ -53,7 +53,7 @@ StreamSubscription<Object?>? _watch;
 /// Starts to follow [usbOutput], once for as long as the app runs.
 void watchUsbOutput() {
   if (_watch != null || !Platform.isAndroid) return;
-  _watch = const EventChannel('com.audenic.player/usb_output')
+  _watch = const EventChannel('com.zuancrisp.mosix/usb_output')
       .receiveBroadcastStream()
       .listen(
         (event) {
