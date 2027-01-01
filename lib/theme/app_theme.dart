@@ -107,6 +107,11 @@ class AppTheme {
       dividerTheme: _dividerTheme(scheme),
       tooltipTheme: _tooltipTheme(scheme, family),
       scrollbarTheme: _scrollbarTheme(scheme),
+      textSelectionTheme: TextSelectionThemeData(
+        cursorColor: scheme.primary,
+        selectionColor: scheme.primary.withValues(alpha: 0.28),
+        selectionHandleColor: scheme.primary,
+      ),
       extensions: <ThemeExtension<dynamic>>[
         isDesktopPlatform ? AppTokens.desktop : AppTokens.standard,
       ],
