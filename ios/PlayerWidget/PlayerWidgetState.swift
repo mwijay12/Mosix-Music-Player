@@ -5,7 +5,7 @@ struct PlayerWidgetGroup {
     private let identifiers: [String]
 
     init(info: [String: Any]) {
-        let configured = info["PlayerWidgetAppGroup"] as? String ?? "group.com.zuancrisp.mosix"
+        let configured = info["PlayerWidgetAppGroup"] as? String ?? "group.com.audenic.player"
         guard configured.hasPrefix("group."), configured != "group." else {
             identifiers = []
             return

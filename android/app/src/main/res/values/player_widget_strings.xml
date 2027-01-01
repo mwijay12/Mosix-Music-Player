@@ -1,5 +1,5 @@
 <resources>
-    <string name="player_widget_name">Mosix Player</string>
+    <string name="player_widget_name">Audenic Player</string>
     <string name="player_widget_description">Your music, artwork, and playback controls. Resize or edit to customize.</string>
     <string name="player_widget_empty">Choose music in the app</string>
     <string name="player_widget_play">Play</string>
@@ -17,7 +17,7 @@
     <string name="player_widget_add">Save and add widget</string>
     <string name="player_widget_save_defaults">Save as default</string>
     <string name="player_widget_new">Choose the look for new player widgets. Your launcher will ask before adding one.</string>
-    <string name="player_widget_manual">To add the player, touch and hold an empty space on your home screen, then choose Widgets and Mosix Player.</string>
+    <string name="player_widget_manual">To add the player, touch and hold an empty space on your home screen, then choose Widgets and Audenic Player.</string>
     <string name="player_widget_customize">Choose how this widget looks on your home screen.</string>
     <string name="player_widget_style">Style</string>
     <string name="player_widget_layout">Layout</string>

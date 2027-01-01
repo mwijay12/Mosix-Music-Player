@@ -6,7 +6,7 @@ import UIKit
 @MainActor
 final class AppActionsBridge {
     static let shared = AppActionsBridge()
-    private static let itemType = "com.zuancrisp.mosix.action."
+    private static let itemType = "com.audenic.player.action."
     // The first one is the closest to the icon.
     private static let symbols = [
         ("shuffle", "shuffle"), ("loved", "heart.fill"), ("recognize", "waveform"), ("search", "magnifyingglass"),
@@ -15,7 +15,7 @@ final class AppActionsBridge {
     private var channel: FlutterMethodChannel?
 
     func attach(_ messenger: FlutterBinaryMessenger) {
-        let channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/app_actions", binaryMessenger: messenger)
+        let channel = FlutterMethodChannel(name: "com.audenic.player/app_actions", binaryMessenger: messenger)
         self.channel = channel
         channel.setMethodCallHandler { [weak self] call, result in
             switch call.method {

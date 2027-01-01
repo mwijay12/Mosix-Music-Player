@@ -4,13 +4,13 @@ import Flutter
 /// Renders one music pulse at a time; Dart owns timing against playback.
 final class MusicHapticsBridge {
     private let channel: FlutterMethodChannel
-    private let queue = DispatchQueue(label: "com.zuancrisp.mosix.haptics", qos: .userInteractive)
+    private let queue = DispatchQueue(label: "com.audenic.player.haptics", qos: .userInteractive)
     private var engine: CHHapticEngine?
     private var isEngineRunning = false
     private let supported = CHHapticEngine.capabilitiesForHardware().supportsHaptics
 
     init(messenger: FlutterBinaryMessenger) {
-        channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/haptics", binaryMessenger: messenger)
+        channel = FlutterMethodChannel(name: "com.audenic.player/haptics", binaryMessenger: messenger)
         channel.setMethodCallHandler { [weak self] call, result in
             guard call.method == "pulse" else {
                 result(FlutterMethodNotImplemented)

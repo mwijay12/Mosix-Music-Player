@@ -1820,7 +1820,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": "Vui lòng chọn một tệp .mosix-ext",
+  "snackbarSelectExtFile": "Vui lòng chọn một tệp .audenic-ext",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2810,7 +2810,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "Cài đặt các tệp .mosix-ext để thêm nhà cung cấp nguồn mới",
+  "extensionsNoExtensionsSubtitle": "Cài đặt các tệp .audenic-ext để thêm nhà cung cấp nguồn mới",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

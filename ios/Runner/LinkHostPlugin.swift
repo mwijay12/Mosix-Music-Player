@@ -11,7 +11,7 @@ final class LinkHostPlugin: NSObject, FlutterStreamHandler {
     // Concurrent, so a slow catalog load or server start does not hold back
     // the replies other phones are waiting for.
     private let queue = DispatchQueue(
-        label: "com.zuancrisp.mosix.link",
+        label: "com.audenic.player.link",
         qos: .userInitiated,
         attributes: .concurrent
     )
@@ -22,8 +22,8 @@ final class LinkHostPlugin: NSObject, FlutterStreamHandler {
     private var sink: FlutterEventSink?
 
     init(messenger: FlutterBinaryMessenger) {
-        methods = FlutterMethodChannel(name: "com.zuancrisp.mosix/link", binaryMessenger: messenger)
-        events = FlutterEventChannel(name: "com.zuancrisp.mosix/link/events", binaryMessenger: messenger)
+        methods = FlutterMethodChannel(name: "com.audenic.player/link", binaryMessenger: messenger)
+        events = FlutterEventChannel(name: "com.audenic.player/link/events", binaryMessenger: messenger)
         super.init()
         methods.setMethodCallHandler { [weak self] call, result in
             self?.handle(call, result: result)

@@ -1509,7 +1509,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": ".mosix-ext ファイルを選択してください",
+  "snackbarSelectExtFile": ".audenic-ext ファイルを選択してください",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2499,7 +2499,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "新しいプロバイダーを追加するには .mosix-ext ファイルをインストールします",
+  "extensionsNoExtensionsSubtitle": "新しいプロバイダーを追加するには .audenic-ext ファイルをインストールします",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

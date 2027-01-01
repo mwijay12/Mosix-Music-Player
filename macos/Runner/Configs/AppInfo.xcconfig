@@ -1,6 +1,6 @@
 PRODUCT_NAME = Audenic
 
-PRODUCT_BUNDLE_IDENTIFIER = com.zuancrisp.mosix
+PRODUCT_BUNDLE_IDENTIFIER = com.audenic.player
 
 SWIFT_OBJC_BRIDGING_HEADER = Runner/MosixFlutterViewController.h
 SYSTEM_HEADER_SEARCH_PATHS = $(inherited) "$(FLUTTER_ROOT)/engine/src/flutter/shell/platform/embedder"

@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.zuancrisp.mosix">
+    package="com.audenic.player">
 
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
     <uses-feature android:name="android.software.leanback" android:required="false" />
@@ -17,7 +17,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
-    <!-- Mosix Link finds the desktop app over mDNS (multicast lock). -->
+    <!-- Audenic Link finds the desktop app over mDNS (multicast lock). -->
     <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
         android:maxSdkVersion="29" />
@@ -41,7 +41,7 @@
 
     <application
         android:label="Audenic"
-        android:name=".MosixApplication"
+        android:name=".AudenicApplication"
         android:icon="@mipmap/ic_launcher"
         android:banner="@drawable/tv_banner"
         android:allowBackup="false"
@@ -53,7 +53,7 @@
         android:localeConfig="@xml/locale_config">
         <meta-data
             android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
-            android:value="com.zuancrisp.mosix.MosixCastOptionsProvider" />
+            android:value="com.audenic.player.AudenicCastOptionsProvider" />
         <!-- Outside the stable channel Flutter turns this on by itself. It moves
              every frame to another swapchain, which misses frames at 120 Hz. -->
         <meta-data
@@ -91,7 +91,7 @@
         <!-- The app's activity; its code is MainActivity. The launcher entries
              are the aliases below it, so the person can pick the icon. -->
         <activity
-            android:name=".MosixActivity"
+            android:name=".AudenicActivity"
             android:exported="true"
             android:launchMode="singleTask"
             android:theme="@style/LaunchTheme"
@@ -203,7 +203,7 @@
              entry keeps the name home screens saved before icons could change. -->
         <activity-alias
             android:name=".MainActivity"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:exported="true">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -216,7 +216,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconGreen"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_green"
             android:enabled="false"
             android:exported="true">
@@ -230,7 +230,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconPurple"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_purple"
             android:enabled="false"
             android:exported="true">
@@ -244,7 +244,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconBlue"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_blue"
             android:enabled="false"
             android:exported="true">
@@ -258,7 +258,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconRed"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_red"
             android:enabled="false"
             android:exported="true">
@@ -272,7 +272,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconOrange"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_orange"
             android:enabled="false"
             android:exported="true">
@@ -286,7 +286,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconPink"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_pink"
             android:enabled="false"
             android:exported="true">
@@ -300,7 +300,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconInk"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_ink"
             android:enabled="false"
             android:exported="true">
@@ -314,7 +314,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconWhite"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_white"
             android:enabled="false"
             android:exported="true">
@@ -328,7 +328,7 @@
         </activity-alias>
         <activity-alias
             android:name=".AppIconHoliday"
-            android:targetActivity=".MosixActivity"
+            android:targetActivity=".AudenicActivity"
             android:icon="@mipmap/app_icon_holiday"
             android:enabled="false"
             android:exported="true">

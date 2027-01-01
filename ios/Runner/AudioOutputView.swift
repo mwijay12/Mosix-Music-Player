@@ -10,7 +10,7 @@ final class PlaybackNotificationBridge {
     private var target: Any?
 
     init(messenger: FlutterBinaryMessenger) {
-        channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/playback_notification", binaryMessenger: messenger)
+        channel = FlutterMethodChannel(name: "com.audenic.player/playback_notification", binaryMessenger: messenger)
         let command = MPRemoteCommandCenter.shared().likeCommand
         target = command.addTarget { [weak self] _ in
             guard let self else { return .commandFailed }
@@ -41,7 +41,7 @@ final class AudioRouteInfoBridge {
     private let channel: FlutterMethodChannel
 
     init(messenger: FlutterBinaryMessenger) {
-        channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/audio_route", binaryMessenger: messenger)
+        channel = FlutterMethodChannel(name: "com.audenic.player/audio_route", binaryMessenger: messenger)
         channel.setMethodCallHandler { call, result in
             guard call.method == "read" else {
                 result(FlutterMethodNotImplemented)
@@ -124,7 +124,7 @@ final class AudioRouteInfoBridge {
     }
 }
 
-/// `com.zuancrisp.mosix/spatial_audio`: whether the current output port has
+/// `com.audenic.player/spatial_audio`: whether the current output port has
 /// spatial audio enabled, on listen and on every route or spatial capability
 /// change (spatial audio turned on or off in Control Center). Read-only.
 final class SpatialAudioBridge: NSObject, FlutterStreamHandler {
@@ -133,7 +133,7 @@ final class SpatialAudioBridge: NSObject, FlutterStreamHandler {
     private var observers: [NSObjectProtocol] = []
 
     init(messenger: FlutterBinaryMessenger) {
-        channel = FlutterEventChannel(name: "com.zuancrisp.mosix/spatial_audio", binaryMessenger: messenger)
+        channel = FlutterEventChannel(name: "com.audenic.player/spatial_audio", binaryMessenger: messenger)
         super.init()
         channel.setStreamHandler(self)
     }
@@ -183,7 +183,7 @@ final class AudioOutputBridge: NSObject, AVRoutePickerViewDelegate {
     private var pending: FlutterResult?
 
     init(messenger: FlutterBinaryMessenger, window: @escaping () -> UIWindow?) {
-        channel = FlutterMethodChannel(name: "com.zuancrisp.mosix/audio_output", binaryMessenger: messenger)
+        channel = FlutterMethodChannel(name: "com.audenic.player/audio_output", binaryMessenger: messenger)
         self.window = window
         super.init()
         channel.setMethodCallHandler { [weak self] call, result in

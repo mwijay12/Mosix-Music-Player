@@ -57,7 +57,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>CFBundleURLName</key>
-			<string>com.zuancrisp.mosix</string>
+			<string>com.audenic.player</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>mosix</string>

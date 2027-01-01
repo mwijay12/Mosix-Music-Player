@@ -24,8 +24,8 @@
         <item quantity="other">%1$s, %2$s and %3$d more</item>
     </plurals>
     <plurals name="download_notification_verify_hint">
-        <item quantity="one">Do a quick check in Mosix and %1$d song goes on</item>
-        <item quantity="other">Do a quick check in Mosix and %1$d songs go on</item>
+        <item quantity="one">Do a quick check in Audenic and %1$d song goes on</item>
+        <item quantity="other">Do a quick check in Audenic and %1$d songs go on</item>
     </plurals>
     <string name="download_notification_two">%1$s and %2$s</string>
     <string name="download_notification_at">%1$d of %2$d</string>
@@ -33,7 +33,7 @@
     <string name="download_notification_ready">%1$s is downloaded</string>
     <string name="download_notification_lost">Did not come through: %1$s</string>
     <string name="download_notification_paused">Downloads paused</string>
-    <string name="download_notification_open">Open Mosix to go on</string>
+    <string name="download_notification_open">Open Audenic to go on</string>
     <string name="download_notification_pause">Pause</string>
     <string name="download_notification_resume">Resume</string>
     <string name="download_notification_cancel">Cancel</string>

@@ -1652,7 +1652,7 @@
   "@snackbarFileNotFound": {
     "description": "Snackbar - file doesn't exist"
   },
-  "snackbarSelectExtFile": "请选择 .mosix-ext 文件",
+  "snackbarSelectExtFile": "请选择 .audenic-ext 文件",
   "@snackbarSelectExtFile": {
     "description": "Snackbar - wrong file type selected"
   },
@@ -2642,7 +2642,7 @@
   "@extensionsNoExtensions": {
     "description": "Empty state - no extensions"
   },
-  "extensionsNoExtensionsSubtitle": "安装 .mosix-ext 文件以添加新的提供商",
+  "extensionsNoExtensionsSubtitle": "安装 .audenic-ext 文件以添加新的提供商",
   "@extensionsNoExtensionsSubtitle": {
     "description": "Empty state subtitle"
   },

@@ -1,12 +1,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
         <provider
-            android:name="com.zuancrisp.mosix.LookupTestControlProvider"
+            android:name="com.audenic.player.LookupTestControlProvider"
             android:authorities="com.mosix.test.documents.lookup.control"
             android:exported="true" />
         <!-- This fixture exists only in the instrumentation APK. -->
         <provider
-            android:name="com.zuancrisp.mosix.LookupTestDocumentsProvider"
+            android:name="com.audenic.player.LookupTestDocumentsProvider"
             android:authorities="com.mosix.test.documents.lookup"
             android:exported="true"
             android:permission="android.permission.MANAGE_DOCUMENTS"

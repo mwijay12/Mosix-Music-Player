@@ -25,7 +25,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 PACKAGING_DIR="$PROJECT_DIR/linux/packaging"
-APP_ID="com.zuancrisp.mosix"
+APP_ID="com.audenic.player"
 BINARY_NAME="mosix"
 
 # Pinned packaging tools (AppImage/appimagetool 1.9.1, type2-runtime 20251108).

@@ -13,7 +13,7 @@ import MosixBackend
 final class CastOutputPlugin: NSObject, FlutterStreamHandler {
     private let methods: FlutterMethodChannel
     private let events: FlutterEventChannel
-    private let queue = DispatchQueue(label: "com.zuancrisp.mosix.cast", qos: .userInitiated)
+    private let queue = DispatchQueue(label: "com.audenic.player.cast", qos: .userInitiated)
     private let lock = NSLock()
     private var bridge: CastBridge?
     private var polling = false
@@ -22,8 +22,8 @@ final class CastOutputPlugin: NSObject, FlutterStreamHandler {
     private var keepAlive: AVAudioPlayer?
 
     init(messenger: FlutterBinaryMessenger) {
-        methods = FlutterMethodChannel(name: "com.zuancrisp.mosix/cast", binaryMessenger: messenger)
-        events = FlutterEventChannel(name: "com.zuancrisp.mosix/cast/events", binaryMessenger: messenger)
+        methods = FlutterMethodChannel(name: "com.audenic.player/cast", binaryMessenger: messenger)
+        events = FlutterEventChannel(name: "com.audenic.player/cast/events", binaryMessenger: messenger)
         super.init()
         methods.setMethodCallHandler { [weak self] call, result in
             self?.handle(call, result: result)
