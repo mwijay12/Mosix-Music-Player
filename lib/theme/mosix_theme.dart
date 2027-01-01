@@ -102,7 +102,10 @@ class MosixTheme extends ThemeExtension<MosixTheme> {
       MosixAccent.blue => CupertinoColors.systemBlue,
       MosixAccent.purple => CupertinoColors.systemPurple,
       MosixAccent.pink => CupertinoColors.systemPink,
+      MosixAccent.audenic => CupertinoColors.systemTeal,
     };
+    // Audenic's signature teal — the brand accent, readable on light and dark.
+    if (accent == MosixAccent.audenic) return const Color(0xff2BB3A3);
     // Accents also label links and small controls on white surfaces.
     if (!dark && accent == MosixAccent.green) return const Color(0xff24863d);
     // The system high contrast blue reads navy; this one still clears 4.5:1.

@@ -87,6 +87,7 @@ AppIconVariant appIconForAccent(MosixAccent accent) => switch (accent) {
   MosixAccent.blue => AppIconVariant.blue,
   MosixAccent.purple => AppIconVariant.purple,
   MosixAccent.pink => AppIconVariant.pink,
+  MosixAccent.audenic => AppIconVariant.brand,
 };
 
 /// The icon for the app's color: the Mosix accent, else the wallpaper's

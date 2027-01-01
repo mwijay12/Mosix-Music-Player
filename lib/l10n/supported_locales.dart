@@ -23,6 +23,7 @@ const List<Locale> filteredSupportedLocales = <Locale>[
   Locale('pt', 'PT'),
   Locale('ja'),
   Locale('vi'),
+  Locale('sw'),
   Locale('zh', 'CN'),
   Locale('zh', 'TW'),
 ];
@@ -42,6 +43,7 @@ const Set<String> filteredLocaleCodes = <String>{
   'pt_PT',
   'ja',
   'vi',
+  'sw',
   'zh_CN',
   'zh_TW',
 };

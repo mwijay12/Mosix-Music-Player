@@ -22,6 +22,7 @@ const appLanguageChoices = [
   ('tr', 'Türkçe', Icons.language),
   ('uk', 'Українська', Icons.language),
   ('vi', 'Tiếng Việt', Icons.language),
+  ('sw', 'Kiswahili', Icons.language),
   ('zh_CN', '简体中文', Icons.language),
   ('zh_TW', '繁體中文', Icons.language),
 ];

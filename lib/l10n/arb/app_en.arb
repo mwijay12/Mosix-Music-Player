@@ -925,6 +925,7 @@
   "appearanceAccentBlue": "Blue",
   "appearanceAccentPurple": "Purple",
   "appearanceAccentPink": "Pink",
+  "appearanceAccentAudenic": "Audenic",
   "appearanceGlassClarity": "Glass clarity",
   "appearanceFullLiquidGlass": "Full Liquid Glass",
   "appearanceFullLiquidGlassSubtitle": "Refract the backdrop behind the navigation bar and mini player on supported renderers.",
