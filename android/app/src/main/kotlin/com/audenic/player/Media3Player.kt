@@ -245,7 +245,7 @@ internal fun media3AudioAttributes(spatialAudio: Boolean): AudioAttributes =
         .build()
 
 /**
- * One media3 player of the `com.audenic.player/media3_player` channel. Every
+ * One media3 player of the `com.zuancrisp.mosix/media3_player` channel. Every
  * method runs on the plugin's playback looper, which also owns the player.
  * [emit] delivers events to Dart; [MethodChannel.Result] calls are expected
  * to reach the main thread on their own.

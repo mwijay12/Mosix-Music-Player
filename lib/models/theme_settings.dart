@@ -46,7 +46,7 @@ double normalizeMosixGlassClarity(num? value) => value != null && value.isFinite
 
 enum AppThemeStyle { material, mosix }
 
-enum MosixAccent { red, orange, green, teal, blue, purple, pink }
+enum MosixAccent { red, orange, green, teal, blue, purple, pink, audenic }
 
 MosixAccent mosixAccentFromString(String? value) =>
     MosixAccent.values.firstWhere(

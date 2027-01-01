@@ -10,7 +10,7 @@ Future<void> main() async {
   final env = Platform.environment;
   final serial = env['ANDROID_SERIAL'] ?? '';
   final avd = env['MOSIX_TEST_AVD'] ?? '';
-  final package = env['MOSIX_TEST_PACKAGE'] ?? 'com.zuancrisp.mosix';
+  final package = env['MOSIX_TEST_PACKAGE'] ?? 'com.audenic.player';
   Future<String> adb(List<String> arguments) async {
     final result = await Process.run(env['ADB_PATH'] ?? 'adb', [
       '-s',
@@ -36,7 +36,7 @@ Future<void> main() async {
       'am',
       'start',
       '-n',
-      '$package/com.zuancrisp.mosix.MainActivity',
+      '$package/com.audenic.player.MainActivity',
     ]);
   }
 
@@ -44,7 +44,7 @@ Future<void> main() async {
     'dumpsys',
     'activity',
     'services',
-    '$package/com.zuancrisp.mosix.LinkConnectionService',
+    '$package/com.audenic.player.LinkConnectionService',
   ])).contains('isForeground=true');
   // dumpsys also includes a history of already released locks.
   bool locked(String power) =>

@@ -147,7 +147,7 @@ void main() {
     test('Flatpak wins over everything else', () {
       expect(
         UpdateHost.detectLinuxPackage(
-          environment: {'FLATPAK_ID': 'com.zuancrisp.mosix'},
+          environment: {'FLATPAK_ID': 'com.audenic.player'},
           resolvedExecutable: '/app/lib/mosix/mosix',
         ),
         LinuxPackageKind.flatpak,

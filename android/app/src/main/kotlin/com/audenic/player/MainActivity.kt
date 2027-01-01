@@ -108,7 +108,7 @@ open class MainActivity: DiscordRpcActivity() {
         }
     }
 
-    private val CHANNEL = "com.audenic.player/backend"
+    private val CHANNEL = "com.zuancrisp.mosix/backend"
     private val LARGE_JSON_RESULT_FILE_KEY = "__json_file"
     private val LARGE_JSON_RESULT_FILE_THRESHOLD_BYTES = 256 * 1024
     private var keyboardDismissalPending = false

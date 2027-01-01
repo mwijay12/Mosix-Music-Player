@@ -29,9 +29,9 @@ class LocalNetworkPlugin : FlutterPlugin, ActivityAware, MethodChannel.MethodCal
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        channel = MethodChannel(binding.binaryMessenger, "com.audenic.player/local_network")
+        channel = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/local_network")
         channel.setMethodCallHandler(this)
-        tethering = EventChannel(binding.binaryMessenger, "com.audenic.player/link_tethering")
+        tethering = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/link_tethering")
         tethering.setStreamHandler(object : EventChannel.StreamHandler {
             override fun onListen(arguments: Any?, events: EventChannel.EventSink) {
                 stopWatcher()

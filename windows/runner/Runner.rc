@@ -93,7 +93,7 @@ BEGIN
             VALUE "CompanyName", "ZuanCrisp" "\0"
             VALUE "FileDescription", "Mosix" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "com.zuancrisp.mosix" "\0"
+            VALUE "InternalName", "com.audenic.player" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 ZuanCrisp. All rights reserved." "\0"
             VALUE "OriginalFilename", "mosix.exe" "\0"
             VALUE "ProductName", "Mosix" "\0"

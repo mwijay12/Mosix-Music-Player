@@ -40,12 +40,12 @@ class UsbBitPerfectPlugin : FlutterPlugin, MethodChannel.MethodCallHandler, Even
     private val main = Handler(Looper.getMainLooper())
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
-        methods = MethodChannel(binding.binaryMessenger, "com.audenic.player/usb_pcm")
-        events = EventChannel(binding.binaryMessenger, "com.audenic.player/usb_pcm/events")
+        methods = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/usb_pcm")
+        events = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/usb_pcm/events")
         methods.setMethodCallHandler(this)
         events.setStreamHandler(this)
         appContext = binding.applicationContext
-        route = MethodChannel(binding.binaryMessenger, "com.audenic.player/audio_route")
+        route = MethodChannel(binding.binaryMessenger, "com.zuancrisp.mosix/audio_route")
         route.setMethodCallHandler { call, result ->
             if (call.method != "read") return@setMethodCallHandler result.notImplemented()
             val path = call.argument<String>("path")
@@ -58,9 +58,9 @@ class UsbBitPerfectPlugin : FlutterPlugin, MethodChannel.MethodCallHandler, Even
                 }
             }.start()
         }
-        spatialAudio = EventChannel(binding.binaryMessenger, "com.audenic.player/spatial_audio")
+        spatialAudio = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/spatial_audio")
         spatialAudio.setStreamHandler(SpatialAudioEvents(appContext).also { spatialAudioEvents = it })
-        usbOutput = EventChannel(binding.binaryMessenger, "com.audenic.player/usb_output")
+        usbOutput = EventChannel(binding.binaryMessenger, "com.zuancrisp.mosix/usb_output")
         usbOutput.setStreamHandler(UsbOutputEvents(appContext).also { usbOutputEvents = it })
     }
 

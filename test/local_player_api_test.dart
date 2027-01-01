@@ -32,7 +32,7 @@ Future<String> _request(String route, String token) async {
 Future<void> _exercisePlugin(String token, List<String> ops) async {
   final host = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
   final process = await Process.start('node', [
-    'tools/streamdeck/com.zuancrisp.mosix.sdPlugin/plugin.js',
+    'tools/streamdeck/com.audenic.player.sdPlugin/plugin.js',
     '-port',
     host.port.toString(),
     '-pluginUUID',

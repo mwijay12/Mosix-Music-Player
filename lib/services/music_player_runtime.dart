@@ -402,7 +402,7 @@ class PlaybackDependencies {
         // change of the settings jumps by the new amount under the old label.
         fastForwardInterval: skips.forward,
         rewindInterval: skips.back,
-        androidNotificationChannelId: 'com.zuancrisp.mosix.playback',
+        androidNotificationChannelId: 'com.audenic.player.playback',
         androidNotificationChannelName: 'Playback',
         // The notification mark omits the adaptive launcher's safe-zone padding.
         androidNotificationIcon: 'drawable/ic_notification_mosix',

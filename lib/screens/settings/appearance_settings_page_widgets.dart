@@ -511,6 +511,7 @@ class _MosixAccentPicker extends StatelessWidget {
       MosixAccent.blue: l10n.appearanceAccentBlue,
       MosixAccent.purple: l10n.appearanceAccentPurple,
       MosixAccent.pink: l10n.appearanceAccentPink,
+      MosixAccent.audenic: l10n.appearanceAccentAudenic,
     };
     // A desktop form's accent row: small swatches, a dot on the chosen one.
     if (MosixSettingsForm.of(context)) {
@@ -530,7 +531,7 @@ class _MosixAccentPicker extends StatelessWidget {
       padding: settingsRowPadding(context, const EdgeInsets.all(16)),
       child: LayoutBuilder(
         builder: (context, constraints) {
-          const count = 7;
+          const count = 8;
           assert(MosixAccent.values.length == count);
           final width = constraints.maxWidth;
           if (MosixSettingsTheme.desktopList(context)) {
