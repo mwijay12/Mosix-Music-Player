@@ -352,7 +352,7 @@ class _RewindShareCardState extends State<RewindShareCard> {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Image.asset(
-                      'assets/images/logo-transparent.png',
+                      'assets/brand/logo/png/audenic-mark-white@2x.png',
                       width: 20,
                       height: 20,
                       cacheWidth: 60,
