@@ -38,7 +38,7 @@ LocalLibraryItem _song(
   scannedAt: DateTime(2026),
 );
 
-const _channel = MethodChannel('com.zuancrisp.mosix/backend');
+const _channel = MethodChannel('com.audenic.player/backend');
 
 void _backend(
   WidgetTester? tester,

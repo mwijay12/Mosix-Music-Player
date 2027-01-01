@@ -8,7 +8,7 @@ Future<void> main() async {
   final adb = Platform.environment['ADB_PATH'] ?? 'adb';
   final serial = Platform.environment['ANDROID_SERIAL'];
   final package =
-      Platform.environment['MOSIX_TEST_PACKAGE'] ?? 'com.zuancrisp.mosix.debug';
+      Platform.environment['MOSIX_TEST_PACKAGE'] ?? 'com.audenic.player.debug';
   Future<String> runAdb(List<String> args) async {
     final result = await Process.run(adb, [
       if (serial != null) ...['-s', serial],
@@ -68,7 +68,7 @@ Future<void> main() async {
         'am',
         'start',
         '-n',
-        '$package/com.zuancrisp.mosix.MainActivity',
+        '$package/com.audenic.player.MainActivity',
       ]);
       final coordinates = (await waitForMarker(
         'KEYBOARD_RESUME_TAP_$cycle',

@@ -119,7 +119,7 @@ void main() {
     });
 
     testWidgets('the widgets open their own editors ($style)', (tester) async {
-      const backend = MethodChannel('com.zuancrisp.mosix/backend');
+      const backend = MethodChannel('com.audenic.player/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       final opened = <Object?>[];
       messenger.setMockMethodCallHandler(backend, (call) async {

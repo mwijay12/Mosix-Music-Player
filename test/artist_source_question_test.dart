@@ -86,7 +86,7 @@ Future<List<String>> _open(
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   final asked = <String>[];
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
+  const backend = MethodChannel('com.audenic.player/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(backend, (call) async {

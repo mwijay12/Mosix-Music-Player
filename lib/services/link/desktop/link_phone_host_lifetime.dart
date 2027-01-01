@@ -11,8 +11,8 @@ class AndroidLinkHostService {
   const AndroidLinkHostService(this.label);
 
   final String label;
-  static const _hosting = EventChannel('com.zuancrisp.mosix/link/hosting');
-  static const _link = MethodChannel('com.zuancrisp.mosix/link');
+  static const _hosting = EventChannel('com.audenic.player/link/hosting');
+  static const _link = MethodChannel('com.audenic.player/link');
 
   Stream<bool> start() => _hosting.receiveBroadcastStream(label).cast<bool>();
 

@@ -6,7 +6,7 @@ import 'package:mosix/services/platform_bridge.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backendChannel = MethodChannel('com.zuancrisp.mosix/backend');
+  const backendChannel = MethodChannel('com.audenic.player/backend');
 
   tearDown(() async {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger

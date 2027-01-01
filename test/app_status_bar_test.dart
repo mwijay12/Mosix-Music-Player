@@ -18,7 +18,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-  const bars = MethodChannel('com.zuancrisp.mosix/system_bars');
+  const bars = MethodChannel('com.audenic.player/system_bars');
 
   setUp(AppStatusBar.reset);
   tearDown(() {

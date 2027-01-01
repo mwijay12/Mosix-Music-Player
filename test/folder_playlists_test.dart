@@ -16,7 +16,7 @@ void main() {
     () async {
       final messenger =
           TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
-      const bridge = MethodChannel('com.zuancrisp.mosix/backend');
+      const bridge = MethodChannel('com.audenic.player/backend');
       const paths = MethodChannel('plugins.flutter.io/path_provider');
       final dir = await Directory.systemTemp.createTemp('folder-playlist-db-');
       sqfliteFfiInit();

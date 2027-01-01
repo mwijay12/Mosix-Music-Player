@@ -140,7 +140,7 @@ double desktopTitleBarHeightFor(BuildContext context) =>
 double desktopWindowControlsWidthFor(BuildContext context) =>
     desktopWindowControlsWidth / AdaptiveUiScale.of(context);
 
-const _windowChannel = MethodChannel('com.zuancrisp.mosix/window');
+const _windowChannel = MethodChannel('com.audenic.player/window');
 
 void Function(int)? onDesktopHotKey;
 Future<void> Function(String)? onDesktopTrayAction;

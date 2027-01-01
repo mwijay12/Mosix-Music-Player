@@ -88,7 +88,7 @@ Future<void> _pump(
   addTearDown(tester.view.reset);
   SharedPreferences.setMockInitialValues({});
   const paths = MethodChannel('plugins.flutter.io/path_provider');
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
+  const backend = MethodChannel('com.audenic.player/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(paths, (_) async => '/tmp/mosix-test');

@@ -27,7 +27,7 @@ class _Extensions extends ExtensionNotifier {
 
 /// The steps of a song's actions in the sheet of its More menu.
 void main() {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   const path = 'content://library/document/song.flac';
   final messenger =

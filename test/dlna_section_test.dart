@@ -17,7 +17,7 @@ void main() {
         tester.view.physicalSize = const Size(360, 740);
         tester.view.devicePixelRatio = 1;
         addTearDown(tester.view.reset);
-        const channel = MethodChannel('com.zuancrisp.mosix/dlna');
+        const channel = MethodChannel('com.audenic.player/dlna');
         final messenger = tester.binding.defaultBinaryMessenger;
         final calls = <String>[];
         messenger.setMockMethodCallHandler(channel, (call) async {

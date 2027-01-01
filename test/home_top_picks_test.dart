@@ -180,7 +180,7 @@ void main() {
     });
 
     test('feed normalization preserves absent and explicit layouts', () async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(channel, (call) async {

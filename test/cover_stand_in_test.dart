@@ -203,7 +203,7 @@ void main() {
           ..devicePixelRatio = 1
           ..physicalSize = const Size(390, 920);
         addTearDown(tester.view.reset);
-        const backend = MethodChannel('com.zuancrisp.mosix/backend');
+        const backend = MethodChannel('com.audenic.player/backend');
         final messenger = tester.binding.defaultBinaryMessenger;
         final metadata = Completer<String>();
         messenger.setMockMethodCallHandler(
@@ -299,7 +299,7 @@ void main() {
       testWidgets('${album ? 'an album' : 'a playlist'} that fails dissolves '
           'over its loading page, and back (Mosix: $mosix)', (tester) async {
         SharedPreferences.setMockInitialValues({});
-        const backend = MethodChannel('com.zuancrisp.mosix/backend');
+        const backend = MethodChannel('com.audenic.player/backend');
         final messenger = tester.binding.defaultBinaryMessenger;
         var answer = Completer<String>();
         messenger.setMockMethodCallHandler(

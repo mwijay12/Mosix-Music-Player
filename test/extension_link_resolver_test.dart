@@ -9,7 +9,7 @@ import 'package:mosix/utils/service_track_link.dart';
 void main() {
   final messenger =
       TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
 
   setUp(() async {
     SharedPreferences.setMockInitialValues({});

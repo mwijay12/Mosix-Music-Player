@@ -1108,7 +1108,7 @@ void main() {
   test(
     'a ReplayGain edit replaces only the affected AutoMix preparation',
     () async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final original = musicPlayerRuntime.settings;
       addTearDown(() {
         native.messenger.setMockMethodCallHandler(channel, null);

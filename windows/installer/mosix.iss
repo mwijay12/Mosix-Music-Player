@@ -35,7 +35,7 @@
 
 #define AppName "Mosix"
 #define AppExe "mosix.exe"
-#define AppUserModelId "com.zuancrisp.mosix"
+#define AppUserModelId "com.audenic.player"
 #define AppUrl "https://github.com/ZuanCrisp/Mosix-Music-Player"
 
 #if Arch == "arm64"

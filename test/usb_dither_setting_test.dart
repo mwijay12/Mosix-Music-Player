@@ -12,7 +12,7 @@ import 'package:mosix/widgets/dither_type_choice.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const _title = 'Dither type';
-const _spatial = EventChannel('com.zuancrisp.mosix/spatial_audio');
+const _spatial = EventChannel('com.audenic.player/spatial_audio');
 final _l10n = lookupAppLocalizations(const Locale('en'));
 
 Future<ProviderContainer> _pumpPage(

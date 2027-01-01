@@ -917,13 +917,13 @@ void main() {
       addTearDown(tester.view.resetDevicePixelRatio);
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
           .setMockMethodCallHandler(
-            const MethodChannel('com.zuancrisp.mosix/backend'),
+            const MethodChannel('com.audenic.player/backend'),
             (_) async => null,
           );
       addTearDown(
         () => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
             .setMockMethodCallHandler(
-              const MethodChannel('com.zuancrisp.mosix/backend'),
+              const MethodChannel('com.audenic.player/backend'),
               null,
             ),
       );

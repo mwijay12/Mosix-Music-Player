@@ -16,7 +16,7 @@
 namespace {
 
 // Per user session, so two signed-in users each get their own instance.
-constexpr wchar_t kSingleInstanceMutex[] = L"Local\\com.zuancrisp.mosix.instance";
+constexpr wchar_t kSingleInstanceMutex[] = L"Local\\com.audenic.player.instance";
 
 HWND FindInstanceWindow() {
   HWND window = nullptr;

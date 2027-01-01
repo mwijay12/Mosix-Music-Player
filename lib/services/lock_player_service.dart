@@ -19,7 +19,7 @@ typedef LockPlayerPermission = ({bool allowed, bool maker});
 class LockPlayerService {
   LockPlayerService({
     MethodChannel channel = const MethodChannel(
-      'com.zuancrisp.mosix/lock_player',
+      'com.audenic.player/lock_player',
     ),
     LockPlayerFeed? feed,
     bool? android,

@@ -12,7 +12,7 @@ import 'package:mosix/services/source_metadata_events.dart';
 import 'package:mosix/utils/desktop_platform.dart';
 import 'package:mosix/utils/lyrics_parser.dart';
 
-const _channel = MethodChannel('com.zuancrisp.mosix/backend');
+const _channel = MethodChannel('com.audenic.player/backend');
 const _listings = {'readSafSidecar', 'findSafSibling', 'findSafSiblings'};
 
 String _encoded(String text) => base64.encode(utf8.encode(text));

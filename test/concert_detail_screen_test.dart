@@ -21,8 +21,8 @@ import 'support/tooltip_finder.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
-  const calendar = MethodChannel('com.zuancrisp.mosix/concert_calendar');
+  const backend = MethodChannel('com.audenic.player/backend');
+  const calendar = MethodChannel('com.audenic.player/concert_calendar');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
 

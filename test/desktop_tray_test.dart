@@ -327,7 +327,7 @@ void main() {
   testWidgets('the Dock menu controls the player without the menu bar item', (
     tester,
   ) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/window');
+    const channel = MethodChannel('com.audenic.player/window');
     final messenger = tester.binding.defaultBinaryMessenger;
     final sent = <MethodCall>[];
     final player = _Player();
@@ -399,7 +399,7 @@ void main() {
   testWidgets('native menu controls the current player and opens Downloads', (
     tester,
   ) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/window');
+    const channel = MethodChannel('com.audenic.player/window');
     final messenger = tester.binding.defaultBinaryMessenger;
     final menus = <Map<Object?, Object?>>[];
     final player = _Player();
@@ -473,7 +473,7 @@ void main() {
   testWidgets('the menu gets a drawn card, whose buttons reach the player', (
     tester,
   ) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/window');
+    const channel = MethodChannel('com.audenic.player/window');
     const codec = StandardMethodCodec();
     final messenger = tester.binding.defaultBinaryMessenger;
     SharedPreferences.setMockInitialValues({});

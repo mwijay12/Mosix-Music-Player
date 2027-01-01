@@ -20,7 +20,7 @@ void main() {
   });
 
   test('the icon follows the season and its switch', () async {
-    const channel = MethodChannel('com.zuancrisp.mosix/window');
+    const channel = MethodChannel('com.audenic.player/window');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     final shown = <Object?>[];

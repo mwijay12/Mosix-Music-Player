@@ -71,7 +71,7 @@ void main() {
         shouldValidateIosOutputDir(
           isIOS: false,
           isSafMode: false,
-          outputDir: '/data/user/0/com.zuancrisp.mosix/files/Mosix',
+          outputDir: '/data/user/0/com.audenic.player/files/Mosix',
           downloadDirectoryBookmark: '',
         ),
         isFalse,

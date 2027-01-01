@@ -34,7 +34,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   HttpOverrides.global = null;
   late Directory directory;
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   setUp(() async {
     directory = await Directory.systemTemp.createTemp('cover-store-test-');
   });

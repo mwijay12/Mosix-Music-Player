@@ -19,7 +19,7 @@ class _NoExtensions extends ExtensionNotifier {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
+  const backend = MethodChannel('com.audenic.player/backend');
   const share = MethodChannel('dev.fluttercommunity.plus/share');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

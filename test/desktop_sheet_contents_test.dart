@@ -483,7 +483,7 @@ void main() {
       testWidgets('Mosix=$mosix lists the same facts', (tester) async {
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
             .setMockMethodCallHandler(
-              const MethodChannel('com.zuancrisp.mosix/audio_route'),
+              const MethodChannel('com.audenic.player/audio_route'),
               (call) async => null,
             );
         addTearDown(
@@ -491,7 +491,7 @@ void main() {
               .instance
               .defaultBinaryMessenger
               .setMockMethodCallHandler(
-                const MethodChannel('com.zuancrisp.mosix/audio_route'),
+                const MethodChannel('com.audenic.player/audio_route'),
                 null,
               ),
         );
@@ -563,7 +563,7 @@ void main() {
   });
 
   group('open on', () {
-    const backend = MethodChannel('com.zuancrisp.mosix/backend');
+    const backend = MethodChannel('com.audenic.player/backend');
     for (final failed in [false, true]) {
       testWidgets('Mosix lists links as plain rows (failed=$failed)', (
         tester,

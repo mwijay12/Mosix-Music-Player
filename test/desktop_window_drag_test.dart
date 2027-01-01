@@ -8,7 +8,7 @@ import 'package:mosix/utils/desktop_platform.dart';
 import 'package:mosix/widgets/app_search_field.dart';
 import 'package:mosix/widgets/desktop/desktop_window.dart';
 
-const _channel = MethodChannel('com.zuancrisp.mosix/window');
+const _channel = MethodChannel('com.audenic.player/window');
 
 void main() {
   final calls = <String>[];

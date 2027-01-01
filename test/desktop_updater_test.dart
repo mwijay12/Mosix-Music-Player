@@ -147,7 +147,7 @@ void main() {
     test('Flatpak wins over everything else', () {
       expect(
         UpdateHost.detectLinuxPackage(
-          environment: {'FLATPAK_ID': 'com.zuancrisp.mosix'},
+          environment: {'FLATPAK_ID': 'com.audenic.player'},
           resolvedExecutable: '/app/lib/mosix/mosix',
         ),
         LinuxPackageKind.flatpak,
@@ -323,7 +323,7 @@ void main() {
     final payload = utf8.encode('verified package bytes');
     final payloadSha = sha256.convert(payload).toString();
     const assetName = 'Mosix-$_version-linux-x86_64.AppImage';
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
 
     setUp(() async {
       temp = await Directory.systemTemp.createTemp('mosix-updater-test');

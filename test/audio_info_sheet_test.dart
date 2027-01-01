@@ -18,7 +18,7 @@ import 'package:mosix/theme/mosix_theme.dart';
 import 'package:mosix/widgets/audio_info_sheet.dart';
 import 'package:mosix/widgets/motion/glyph_swap.dart';
 
-const _route = MethodChannel('com.zuancrisp.mosix/audio_route');
+const _route = MethodChannel('com.audenic.player/audio_route');
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -699,7 +699,7 @@ void main() {
             .setMockMethodCallHandler(_route, (call) async => null);
         // The song has no .lrc file. An unanswered platform call never
         // completes under fake time and would keep the tags loading.
-        const backend = MethodChannel('com.zuancrisp.mosix/backend');
+        const backend = MethodChannel('com.audenic.player/backend');
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
             .setMockMethodCallHandler(backend, (call) async => null);
         addTearDown(

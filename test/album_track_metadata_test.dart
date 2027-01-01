@@ -27,7 +27,7 @@ import 'support/tooltip_finder.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const backendChannel = MethodChannel('com.zuancrisp.mosix/backend');
+  const backendChannel = MethodChannel('com.audenic.player/backend');
   final backendMessenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   setUp(() async {
@@ -148,7 +148,7 @@ void main() {
           SharedPreferences.setMockInitialValues({});
           await tester.binding.setSurfaceSize(const Size(430, 1200));
           addTearDown(() => tester.binding.setSurfaceSize(null));
-          const channel = MethodChannel('com.zuancrisp.mosix/backend');
+          const channel = MethodChannel('com.audenic.player/backend');
           final messenger = tester.binding.defaultBinaryMessenger;
           var requests = 0;
           messenger.setMockMethodCallHandler(channel, (call) async {
@@ -225,7 +225,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await tester.binding.setSurfaceSize(const Size(430, 1200));
     addTearDown(() => tester.binding.setSurfaceSize(null));
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     var requests = 0;
     messenger.setMockMethodCallHandler(channel, (call) async {
@@ -269,7 +269,7 @@ void main() {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(channel, (call) async {
       if (call.method != 'getProviderMetadata') return null;
@@ -309,7 +309,7 @@ void main() {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     // No answer at all: the extension's own message must not come first.
     messenger.setMockMethodCallHandler(channel, (call) async => null);
@@ -570,7 +570,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await tester.binding.setSurfaceSize(const Size(430, 1200));
     addTearDown(() => tester.binding.setSurfaceSize(null));
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     const payload = <String, dynamic>{
       'id': 'song-1',
       'spotify_id': 'song-1',

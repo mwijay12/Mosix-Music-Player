@@ -265,7 +265,7 @@ PlaybackDeckState? _eventState(Object? state) => switch (state) {
 
 /// Windows: one Media Foundation media engine in the runner
 /// (`windows/runner/dolby_media_player.cpp`, channel
-/// `com.zuancrisp.mosix/windows_media_player`). Windows decodes the song with
+/// `com.audenic.player/windows_media_player`). Windows decodes the song with
 /// its own Dolby decoders and renders Dolby Atmos through the spatial sound
 /// format chosen in the sound settings (Dolby Atmos for headphones, for
 /// speakers, or for home theater).
@@ -282,7 +282,7 @@ class WindowsMediaPlaybackDeck extends ChannelPlaybackDeck {
   }
 
   static const _channel = MethodChannel(
-    'com.zuancrisp.mosix/windows_media_player',
+    'com.audenic.player/windows_media_player',
   );
 
   /// False once the native player turned out to be missing or unusable.

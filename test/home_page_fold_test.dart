@@ -438,7 +438,7 @@ void main() {
       final lifecycle = binding.handleAppLifecycleStateChanged;
       lifecycle(AppLifecycleState.resumed);
       addTearDown(() => lifecycle(AppLifecycleState.resumed));
-      const channel = MethodChannel('com.zuancrisp.mosix/surface');
+      const channel = MethodChannel('com.audenic.player/surface');
       final messenger = binding.defaultBinaryMessenger;
       if (surface) {
         messenger.setMockMethodCallHandler(channel, (_) async => true);

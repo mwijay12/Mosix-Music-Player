@@ -32,8 +32,8 @@ struct IAudioEndpointVolumeCallback;
 // to plain channels and drops the Atmos objects.
 //
 // Answers lib/services/windows_media_playback_deck.dart on
-// `com.zuancrisp.mosix/windows_media_player`; each player reports to
-// `com.zuancrisp.mosix/windows_media_player/events/<playerId>`.
+// `com.audenic.player/windows_media_player`; each player reports to
+// `com.audenic.player/windows_media_player/events/<playerId>`.
 class DolbyMediaPlayers {
  public:
   explicit DolbyMediaPlayers(flutter::BinaryMessenger* messenger);

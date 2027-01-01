@@ -201,7 +201,7 @@ void main() {
   test(
     'PlatformBridge.runNativeDataJob forwards operation hint cleanly',
     () async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       Map<Object?, Object?>? seenArgs;

@@ -1921,7 +1921,7 @@ void main() {
   });
 
   test('Android volume buttons and slider use the active DAC range', () async {
-    const channel = MethodChannel('com.zuancrisp.mosix/usb_pcm');
+    const channel = MethodChannel('com.audenic.player/usb_pcm');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     final levels = <double>[];
@@ -2288,7 +2288,7 @@ void main() {
       const lyrics = '[00:01.00]Found online';
       final edits = <String>[];
       final deck = _QueuedDeck();
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(channel, (call) async {
@@ -2826,7 +2826,7 @@ void main() {
     await handler.setQueueAndPlay([_track]);
     addTearDown(AppIconService.debugReset);
     AppIconService();
-    const channel = MethodChannel('com.zuancrisp.mosix/app_icon');
+    const channel = MethodChannel('com.audenic.player/app_icon');
     await TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .handlePlatformMessage(
           channel.name,
@@ -3742,7 +3742,7 @@ void main() {
     });
 
     group('with the USB output on', () {
-      const usb = MethodChannel('com.zuancrisp.mosix/usb_pcm');
+      const usb = MethodChannel('com.audenic.player/usb_pcm');
       const settings = AppSettings(pauseOnMute: false, usbBitPerfect: true);
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -4558,7 +4558,7 @@ void main() {
       usbBitPerfect: true,
       usbDirect: true,
     );
-    const usb = MethodChannel('com.zuancrisp.mosix/usb_pcm');
+    const usb = MethodChannel('com.audenic.player/usb_pcm');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     final calls = <String>[];
@@ -5868,7 +5868,7 @@ void main() {
       final cached = await File(
         '${directory.path}/copy.flac',
       ).writeAsString('audio');
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(
@@ -5913,7 +5913,7 @@ void main() {
       var document = plain;
       final copyTags = <String, String>{};
       final copies = <File>[];
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(channel, (call) async {
@@ -6039,7 +6039,7 @@ void main() {
       ).writeAsString('new');
       final copying = Completer<void>();
       final release = Completer<String>();
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       var copies = 0;

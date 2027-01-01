@@ -38,7 +38,7 @@ class _PlayerUi extends Notifier<bool> {
 
 final _playerUi = NotifierProvider<_PlayerUi, bool>(_PlayerUi.new);
 
-const _window = MethodChannel('com.zuancrisp.mosix/window');
+const _window = MethodChannel('com.audenic.player/window');
 
 final _macOS = TargetPlatformVariant.only(TargetPlatform.macOS);
 

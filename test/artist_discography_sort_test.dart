@@ -89,7 +89,7 @@ Future<void> _pumpArtist(
     ..physicalSize = desktop ? const Size(1200, 1600) : const Size(430, 932)
     ..devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(channel, backend ?? (_) async => null);

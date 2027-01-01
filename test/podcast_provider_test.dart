@@ -205,7 +205,7 @@ void main() {
       const externalOnly = 'https://example.org/show/2';
       const overlap = 'https://example.org/old-handler/rss';
       feeds[overlap] = _feed(['original']);
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(channel, (call) async {
@@ -263,7 +263,7 @@ void main() {
 
   Future<PodcastFeed> openEpisode(String key, String name, {String? date}) {
     final page = 'https://example.org/episode/$key';
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger =
         TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(channel, (call) async {

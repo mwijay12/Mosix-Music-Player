@@ -93,7 +93,7 @@ void main() {
   test(
     'desktop power saving skips only the optional download action',
     () async {
-      const channel = MethodChannel('com.zuancrisp.mosix/window');
+      const channel = MethodChannel('com.audenic.player/window');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       addTearDown(() {

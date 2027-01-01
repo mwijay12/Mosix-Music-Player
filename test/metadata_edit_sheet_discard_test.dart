@@ -67,7 +67,7 @@ void main() {
   testWidgets(
     'lyrics lookup sends the song credits instead of the album artist',
     (tester) async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger = tester.binding.defaultBinaryMessenger;
       final requests = <Object?>[];
       messenger.setMockMethodCallHandler(channel, (call) async {

@@ -50,7 +50,7 @@ const _ttml =
     '<span begin="12s" end="14s">words</span></p>'
     '</div></body></tt>';
 
-const _channel = MethodChannel('com.zuancrisp.mosix/window');
+const _channel = MethodChannel('com.audenic.player/window');
 
 class _Player extends MusicPlayerController {
   int toggles = 0;

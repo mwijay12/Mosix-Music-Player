@@ -150,7 +150,7 @@ class MprisPlayerObject extends DBusObject {
     'CanRaise': DBusBoolean(false),
     'HasTrackList': DBusBoolean(false),
     'Identity': DBusString('Mosix'),
-    'DesktopEntry': DBusString('com.zuancrisp.mosix'),
+    'DesktopEntry': DBusString('com.audenic.player'),
     'SupportedUriSchemes': DBusArray(DBusSignature('s')),
     'SupportedMimeTypes': DBusArray(DBusSignature('s')),
   };

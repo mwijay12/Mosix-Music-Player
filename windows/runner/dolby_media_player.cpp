@@ -50,7 +50,7 @@ constexpr UINT_PTR kOutputSettleTimer = 0x4D44;
 // Bluetooth headphones can change the default output more than once as
 // they connect; the Dolby songs reload once it has been quiet this long.
 constexpr UINT kOutputSettleMs = 1000;
-constexpr char kChannel[] = "com.zuancrisp.mosix/windows_media_player";
+constexpr char kChannel[] = "com.audenic.player/windows_media_player";
 
 static_assert(sizeof(LPARAM) == 8 && sizeof(WPARAM) == 8,
               "Engine events are packed for 64-bit Windows.");

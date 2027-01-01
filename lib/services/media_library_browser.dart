@@ -60,7 +60,7 @@ class BrowserCoverProvider {
   /// `/data/data/<package>`, and stored cover paths use either.
   final Map<String, List<String>> aliases;
 
-  static const _channel = MethodChannel('com.zuancrisp.mosix/covers');
+  static const _channel = MethodChannel('com.audenic.player/covers');
 
   /// This app's cover provider, or null where there is none or it could
   /// not be reached.

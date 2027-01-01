@@ -3,7 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mosix/utils/raster_snapshots.dart';
 
-const _surface = MethodChannel('com.zuancrisp.mosix/surface');
+const _surface = MethodChannel('com.audenic.player/surface');
 
 void main() {
   final binding = TestWidgetsFlutterBinding.ensureInitialized();

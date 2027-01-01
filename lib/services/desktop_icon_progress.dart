@@ -89,7 +89,7 @@ class _IconProgress {
   static Future<void> _send(DesktopIconProgress progress) async {
     try {
       await const MethodChannel(
-        'com.zuancrisp.mosix/window',
+        'com.audenic.player/window',
       ).invokeMethod<void>('setDownloadProgress', {
         'state': progress.state.name,
         'percent': progress.percent,

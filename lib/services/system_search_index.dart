@@ -51,7 +51,7 @@ String systemSearchFingerprint(SystemSearchEntry entry) {
 class SystemSearchIndex {
   SystemSearchIndex({
     MethodChannel channel = const MethodChannel(
-      'com.zuancrisp.mosix/spotlight',
+      'com.audenic.player/spotlight',
     ),
     Future<Directory> Function()? directory,
     Future<String?> Function(String url)? storedCover,

@@ -17,7 +17,7 @@ import 'package:mosix/services/platform_bridge.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   late Directory root;
   late Directory output;
   late Directory sources;

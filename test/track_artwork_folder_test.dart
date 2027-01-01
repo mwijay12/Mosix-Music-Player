@@ -108,7 +108,7 @@ void main() {
   );
 
   test('iOS opens the bookmarked folder for indexing and reading', () async {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final calls = <String>[];
     binding.defaultBinaryMessenger.setMockMethodCallHandler(channel, (
       call,
@@ -153,7 +153,7 @@ void main() {
   test(
     'SAF matches an opaque song by filename and handles unknown image size',
     () async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       const tree = 'content://example/tree/42';
       const document = '$tree/document/70';
       const song = 'content://example/document/123';

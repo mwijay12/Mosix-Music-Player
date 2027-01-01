@@ -51,7 +51,7 @@ final _queue = [
 ];
 
 void main() {
-  const hapticsChannel = MethodChannel('com.zuancrisp.mosix/haptics');
+  const hapticsChannel = MethodChannel('com.audenic.player/haptics');
   late List<double> haptics;
 
   setUp(() {

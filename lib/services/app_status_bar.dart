@@ -7,7 +7,7 @@ import 'package:flutter/services.dart';
 /// neither brings it back while the other still wants it hidden.
 abstract final class AppStatusBar {
   static const _channel = OptionalMethodChannel(
-    'com.zuancrisp.mosix/system_bars',
+    'com.audenic.player/system_bars',
   );
 
   static bool _always = false;

@@ -15,7 +15,7 @@ void main() {
             ).readAsStringSync(),
           )
           as Map<String, dynamic>;
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
 

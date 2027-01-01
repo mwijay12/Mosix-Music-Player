@@ -47,7 +47,7 @@ Future<void> _tapVisible(WidgetTester tester, Finder finder) async {
 }
 
 void _mockMetadataFile(WidgetTester tester) {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(
     channel,

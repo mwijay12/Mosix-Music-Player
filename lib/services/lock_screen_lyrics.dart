@@ -336,7 +336,7 @@ bool _afterPunctuation(List<int> runes, int index) {
 Stream<bool> lockScreenShowing() {
   if (defaultTargetPlatform == TargetPlatform.android) {
     return const EventChannel(
-      'com.zuancrisp.mosix/lock_screen',
+      'com.audenic.player/lock_screen',
     ).receiveBroadcastStream().map((showing) => showing == true);
   }
   return _inBackground();
@@ -347,7 +347,7 @@ Stream<bool> lockScreenShowing() {
 Stream<bool> screenInteractive() {
   if (defaultTargetPlatform == TargetPlatform.android) {
     return const EventChannel(
-      'com.zuancrisp.mosix/screen_interactive',
+      'com.audenic.player/screen_interactive',
     ).receiveBroadcastStream().map((interactive) => interactive != false);
   }
   return Stream<bool>.value(true);

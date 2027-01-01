@@ -105,7 +105,7 @@ void main() {
   });
 
   group('downloads in a picked folder', () {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     const oldTree = 'content://example.documents/tree/card%3AMusic';
     const newTree = 'content://example.documents/tree/phone%3AMusic';
     String oldUri(String name) => '$oldTree/document/card%3AMusic%2F$name';

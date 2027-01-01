@@ -301,7 +301,7 @@ void main() {
       final fixture = await tester.runAsync(
         () => _IconFixture.create(const Size(1024, 256), network: false),
       );
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(

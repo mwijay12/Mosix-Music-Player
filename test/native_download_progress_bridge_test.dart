@@ -7,8 +7,8 @@ import 'package:mosix/services/platform_bridge.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
-  const events = MethodChannel('com.zuancrisp.mosix/download_progress_stream');
+  const channel = MethodChannel('com.audenic.player/backend');
+  const events = MethodChannel('com.audenic.player/download_progress_stream');
   const codec = StandardMethodCodec();
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

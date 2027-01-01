@@ -70,7 +70,7 @@ class DesktopDiscordChannel extends MethodChannel {
     Stream<String>? statuses,
   }) : _invoke = invoke ?? PlatformBridge.invokeDiscordPresence<Object?>,
        _statuses = statuses,
-       super('com.zuancrisp.mosix/discord');
+       super('com.audenic.player/discord');
 
   static const _methods = {
     'initialize': 'discordPresenceInitialize',
@@ -125,7 +125,7 @@ class DiscordPresenceService {
            channel ??
            (isDesktopPlatform
                ? DesktopDiscordChannel()
-               : const MethodChannel('com.zuancrisp.mosix/discord')),
+               : const MethodChannel('com.audenic.player/discord')),
        // Desktop IPC needs no OAuth: like Android, no account link.
        requiresLink = requiresLink ?? Platform.isIOS,
        _readRefreshToken = readRefreshToken ?? _readToken,

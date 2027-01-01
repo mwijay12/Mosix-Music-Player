@@ -14,7 +14,7 @@ import 'package:mosix/widgets/settings_group.dart' show SettingsChoiceMark;
 import 'support/fixed_settings.dart';
 
 void main() {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   tearDown(
     () => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, null),

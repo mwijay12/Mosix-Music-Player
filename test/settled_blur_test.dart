@@ -202,7 +202,7 @@ void main() {
   );
 
   testWidgets('blurs live until a frame shows on the surface', (tester) async {
-    const surface = MethodChannel('com.zuancrisp.mosix/surface');
+    const surface = MethodChannel('com.audenic.player/surface');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(surface, (_) async => false);
     addTearDown(() {

@@ -368,7 +368,7 @@ bool FlutterWindow::OnCreate() {
       flutter_controller_->engine()->messenger());
   audio_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
-          flutter_controller_->engine()->messenger(), "com.zuancrisp.mosix/open_audio",
+          flutter_controller_->engine()->messenger(), "com.audenic.player/open_audio",
           &flutter::StandardMethodCodec::GetInstance());
   audio_channel_->SetMethodCallHandler(
       [this](const auto& call, auto result) {
@@ -382,7 +382,7 @@ bool FlutterWindow::OnCreate() {
       });
   window_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
-          flutter_controller_->engine()->messenger(), "com.zuancrisp.mosix/window",
+          flutter_controller_->engine()->messenger(), "com.audenic.player/window",
           &flutter::StandardMethodCodec::GetInstance());
   window_channel_->SetMethodCallHandler(
       [this](const flutter::MethodCall<flutter::EncodableValue>& call,
@@ -390,7 +390,7 @@ bool FlutterWindow::OnCreate() {
                  result) { HandleWindowCall(call, std::move(result)); });
   taskbar_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
-          flutter_controller_->engine()->messenger(), "com.zuancrisp.mosix/taskbar",
+          flutter_controller_->engine()->messenger(), "com.audenic.player/taskbar",
           &flutter::StandardMethodCodec::GetInstance());
   taskbar_controls_ = std::make_unique<TaskbarControls>(
       GetHandle(), [this](const char* action) {
@@ -420,7 +420,7 @@ bool FlutterWindow::OnCreate() {
   app_action_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
           flutter_controller_->engine()->messenger(),
-          "com.zuancrisp.mosix/app_actions",
+          "com.audenic.player/app_actions",
           &flutter::StandardMethodCodec::GetInstance());
   app_action_channel_->SetMethodCallHandler(
       [this](const auto& call, auto result) {

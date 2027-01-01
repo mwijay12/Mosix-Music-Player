@@ -212,7 +212,7 @@ void main() {
     });
 
     test('custom folders hold an album when its name ends them', () async {
-      const backend = MethodChannel('com.zuancrisp.mosix/backend');
+      const backend = MethodChannel('com.audenic.player/backend');
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(backend, (call) async {

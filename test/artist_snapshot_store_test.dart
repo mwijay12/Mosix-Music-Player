@@ -90,7 +90,7 @@ void main() {
 
   testWidgets('a saved copy says so and shows the page', (tester) async {
     SharedPreferences.setMockInitialValues({});
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(channel, (_) async => null);

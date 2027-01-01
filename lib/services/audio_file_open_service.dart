@@ -63,7 +63,7 @@ class OpenAudioFile {
 class AudioFileOpenService {
   AudioFileOpenService({MethodChannel? channel})
     : _channel =
-          channel ?? const MethodChannel('com.zuancrisp.mosix/open_audio');
+          channel ?? const MethodChannel('com.audenic.player/open_audio');
 
   static final instance = AudioFileOpenService();
   final MethodChannel _channel;

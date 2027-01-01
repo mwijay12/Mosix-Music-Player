@@ -77,7 +77,7 @@ class _ComputerBackend implements NativeBackendTransport {
 /// Answers the lookups and writes of a re-enrich, each once it is let go.
 class _Backend {
   _Backend(WidgetTester tester) {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
       channel,

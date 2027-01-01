@@ -283,7 +283,7 @@ List<Map<String, dynamic>> _answerFeed(
   WidgetTester tester,
   Map<String, dynamic> Function(String? section) answer,
 ) {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   final sent = <Map<String, dynamic>>[];
   final messenger = tester.binding.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(channel, (call) async {

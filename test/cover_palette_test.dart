@@ -381,7 +381,7 @@ void main() {
         0xffe91e62,
       ),
     };
-    const backend = MethodChannel('com.zuancrisp.mosix/backend');
+    const backend = MethodChannel('com.audenic.player/backend');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     var paletteJobs = 0;

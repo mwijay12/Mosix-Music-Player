@@ -9,7 +9,7 @@ import 'package:mosix/services/hires_check_service.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   late Directory directory;
   late File original;
   setUp(() async {

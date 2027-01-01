@@ -35,7 +35,7 @@ Future<void> _settleFileIo(WidgetTester tester) async {
 }
 
 void main() {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   late Directory cache;
   setUpAll(() async {

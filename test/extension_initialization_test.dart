@@ -98,7 +98,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   const secure = MethodChannel('plugins.it_nomads.com/flutter_secure_storage');
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
+  const backend = MethodChannel('com.audenic.player/backend');
   late Directory root;
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

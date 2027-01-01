@@ -18,7 +18,7 @@ class _Settings extends SettingsNotifier {
 
 void main() {
   final binding = TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
   late List<bool> requests;
 
   setUp(() {

@@ -6,7 +6,7 @@ import 'package:mosix/models/lock_player_look.dart';
 import 'package:mosix/models/lock_player_state.dart';
 import 'package:mosix/widgets/lock_player/lock_player_view.dart';
 
-const _channel = MethodChannel('com.zuancrisp.mosix/lock_page');
+const _channel = MethodChannel('com.audenic.player/lock_page');
 
 LockPlayerState _song(String title) => LockPlayerState(
   song: LockPlayerSong(id: title, title: title, artist: 'Artist'),

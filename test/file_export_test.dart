@@ -7,7 +7,7 @@ import 'package:mosix/services/file_export.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  const channel = MethodChannel('com.zuancrisp.mosix/window');
+  const channel = MethodChannel('com.audenic.player/window');
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
 

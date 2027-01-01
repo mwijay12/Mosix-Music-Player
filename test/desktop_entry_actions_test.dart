@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mosix/l10n/app_localizations_en.dart';
 import 'package:mosix/services/app_actions.dart';
 
-const _entry = 'linux/packaging/com.zuancrisp.mosix.desktop';
+const _entry = 'linux/packaging/com.audenic.player.desktop';
 
 /// The keys of each group, in order.
 Map<String, Map<String, String>> _groups(String text) {

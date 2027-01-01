@@ -20,7 +20,7 @@ import 'package:mosix/widgets/track_card.dart';
 
 import 'support/pump_frames.dart';
 
-const _channel = MethodChannel('com.zuancrisp.mosix/backend');
+const _channel = MethodChannel('com.audenic.player/backend');
 
 class _Queue extends DownloadQueueNotifier {
   final playlists = <String?>[];

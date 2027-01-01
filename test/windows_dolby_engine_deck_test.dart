@@ -531,7 +531,7 @@ void main() {
   });
 
   group('WindowsMediaPlaybackDeck output', () {
-    const channel = MethodChannel('com.zuancrisp.mosix/windows_media_player');
+    const channel = MethodChannel('com.audenic.player/windows_media_player');
     final events = EventChannel('${channel.name}/events/test');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;

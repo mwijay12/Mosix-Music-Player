@@ -338,8 +338,8 @@ class AudioplayersPlaybackDeck implements PlaybackDeck {
   @visibleForTesting
   static bool? debugChainsPlayers;
 
-  static const _channel = MethodChannel('com.zuancrisp.mosix/usb_pcm');
-  static const _events = EventChannel('com.zuancrisp.mosix/usb_pcm/events');
+  static const _channel = MethodChannel('com.audenic.player/usb_pcm');
+  static const _events = EventChannel('com.audenic.player/usb_pcm/events');
 
   /// Lets the next Direct USB song ask for USB access again after the user
   /// declined it this session.

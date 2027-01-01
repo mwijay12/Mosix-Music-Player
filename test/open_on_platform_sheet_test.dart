@@ -12,7 +12,7 @@ void main() {
   testWidgets(
     'theme rebuild retains completed lookup; identifiers replace it',
     (tester) async {
-      const channel = MethodChannel('com.zuancrisp.mosix/backend');
+      const channel = MethodChannel('com.audenic.player/backend');
       final calls = <MethodCall>[];
       final pending = Completer<Map<String, dynamic>>();
       tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(channel, (
@@ -61,7 +61,7 @@ void main() {
   );
 
   testWidgets('a failed lookup says so and retries', (tester) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     var calls = 0;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(channel, (
       call,
@@ -95,7 +95,7 @@ void main() {
   });
 
   testWidgets('a link that does not open says so in the sheet', (tester) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     const launcher = MethodChannel('plugins.flutter.io/url_launcher');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
@@ -128,7 +128,7 @@ void main() {
   testWidgets('a Material phone keeps the sheet colour behind the links', (
     tester,
   ) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
       channel,
@@ -170,7 +170,7 @@ void main() {
   testWidgets('a Material tablet sheet keeps to its loading and failed rows', (
     tester,
   ) async {
-    const channel = MethodChannel('com.zuancrisp.mosix/backend');
+    const channel = MethodChannel('com.audenic.player/backend');
     final messenger = tester.binding.defaultBinaryMessenger;
     final answer = Completer<Object?>();
     messenger.setMockMethodCallHandler(channel, (_) => answer.future);

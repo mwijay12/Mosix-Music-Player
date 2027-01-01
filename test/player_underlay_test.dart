@@ -92,7 +92,7 @@ void main() {
   testWidgets(
     'a player picture follows the surface and releases on memory pressure',
     (tester) async {
-      const surface = MethodChannel('com.zuancrisp.mosix/surface');
+      const surface = MethodChannel('com.audenic.player/surface');
       final messenger = tester.binding.defaultBinaryMessenger;
       messenger.setMockMethodCallHandler(surface, (_) async => true);
       tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);

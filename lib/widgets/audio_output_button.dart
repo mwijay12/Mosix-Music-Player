@@ -70,7 +70,7 @@ class AudioOutputButton extends StatefulWidget {
 
 class _AudioOutputButtonState extends State<AudioOutputButton> {
   static const _systemChannel = MethodChannel(
-    'com.zuancrisp.mosix/audio_output',
+    'com.audenic.player/audio_output',
   );
   bool _opening = false;
 

@@ -25,7 +25,7 @@ void main() {
     for (final name in [
       'xyz.luan/audioplayers.global',
       'xyz.luan/audioplayers.global/events',
-      'com.zuancrisp.mosix/usb_pcm/events',
+      'com.audenic.player/usb_pcm/events',
     ]) {
       messenger.setMockMethodCallHandler(
         MethodChannel(name),
@@ -33,7 +33,7 @@ void main() {
       );
     }
     messenger.setMockMethodCallHandler(
-      const MethodChannel('com.zuancrisp.mosix/usb_pcm'),
+      const MethodChannel('com.audenic.player/usb_pcm'),
       (call) async => call.method == 'prepare'
           ? {
               'ready': true,

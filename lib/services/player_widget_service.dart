@@ -49,7 +49,7 @@ String playerWidgetQuality(MediaItem item) {
 class PlayerWidgetService {
   PlayerWidgetService({
     MethodChannel channel = const MethodChannel(
-      'com.zuancrisp.mosix/player_widget',
+      'com.audenic.player/player_widget',
     ),
     Future<PlayerWidgetArtwork?> Function(Uri?)? loadArtwork,
     Future<String?> Function(String source)? extractCover,

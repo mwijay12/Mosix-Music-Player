@@ -74,7 +74,7 @@ class _Queue extends DownloadQueueNotifier {
 void main() {
   final messenger =
       TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
-  const backend = MethodChannel('com.zuancrisp.mosix/backend');
+  const backend = MethodChannel('com.audenic.player/backend');
   const sqlite = MethodChannel('com.tekartik.sqflite');
   const paths = MethodChannel('plugins.flutter.io/path_provider');
   const notifications = MethodChannel(
@@ -84,7 +84,7 @@ void main() {
     'dev.fluttercommunity.plus/connectivity_status',
   );
   const progress = MethodChannel(
-    'com.zuancrisp.mosix/download_progress_stream',
+    'com.audenic.player/download_progress_stream',
   );
   final previousFactory = databaseFactoryOrNull;
   setUpAll(() {

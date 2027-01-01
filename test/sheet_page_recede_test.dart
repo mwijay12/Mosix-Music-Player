@@ -187,7 +187,7 @@ void main() {
   testWidgets('under a sheet from the full player the player recedes', (
     tester,
   ) async {
-    const backend = MethodChannel('com.zuancrisp.mosix/backend');
+    const backend = MethodChannel('com.audenic.player/backend');
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       backend,
       (_) async => null,

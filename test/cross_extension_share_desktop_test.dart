@@ -15,7 +15,7 @@ import 'package:mosix/widgets/desktop/desktop_page_controls.dart';
 import 'package:mosix/widgets/error_card.dart' show EmptyState;
 
 void main() {
-  const channel = MethodChannel('com.zuancrisp.mosix/backend');
+  const channel = MethodChannel('com.audenic.player/backend');
 
   Future<void> pump(WidgetTester tester, {required bool desktop}) async {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
