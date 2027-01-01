@@ -189,7 +189,7 @@ class DeskLookStep extends LookStep with DeskStep {
       )
       ..box(const Rect.fromLTWH(23, 46, 26, 26), 9, scheme.primary)
       ..text(
-        'Mosix',
+        'Audenic',
         const Offset(58, 59),
         size: 15,
         color: scheme.onSurface,

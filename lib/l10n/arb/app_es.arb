@@ -1,7 +1,7 @@
 {
   "@@locale": "es",
   "@@last_modified": "2026-01-16",
-  "appName": "Mosix",
+  "appName": "Audenic",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -423,7 +423,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mosix needs storage permission to save your downloaded music files.",
+  "setupStorageDescription": "Audenic needs storage permission to save your downloaded music files.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -2298,13 +2298,13 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mosix needs storage access to scan your music library. Please grant permission in settings.",
+  "libraryStorageAccessMessage": "Audenic needs storage access to scan your music library. Please grant permission in settings.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
   "librarySourceDownloaded": "Downloaded",
   "@librarySourceDownloaded": {
-    "description": "Badge for tracks downloaded via Mosix"
+    "description": "Badge for tracks downloaded via Audenic"
   },
   "librarySourceLocal": "Local",
   "@librarySourceLocal": {
@@ -2432,7 +2432,7 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "¡Te damos la bienvenida a Mosix!",
+  "tutorialWelcomeTitle": "¡Te damos la bienvenida a Audenic!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
@@ -3302,7 +3302,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mosix now uses Android Storage Access Framework (SAF) for downloads. This fixes \"permission denied\" errors on Android 10+.",
+  "safMigrationMessage1": "Audenic now uses Android Storage Access Framework (SAF) for downloads. This fixes \"permission denied\" errors on Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -3972,7 +3972,7 @@
   "@notifLibraryScanStopped": {
     "description": "Notification body when library scan is cancelled"
   },
-  "notifDownloadingUpdate": "Downloading Mosix v{version}",
+  "notifDownloadingUpdate": "Downloading Audenic v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -4000,7 +4000,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mosix v{version} downloaded. Tap to install.",
+  "notifUpdateReadyBody": "Audenic v{version} downloaded. Tap to install.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {

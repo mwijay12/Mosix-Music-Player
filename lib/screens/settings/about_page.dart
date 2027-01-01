@@ -327,10 +327,10 @@ class _AppHeaderCard extends StatelessWidget {
                   color: colorScheme.primary,
                   shape: BoxShape.circle,
                 ),
-                // The asset is the bare mark, so inset it within the disc.
+                // The Audenic silver mark, inset within the disc.
                 padding: EdgeInsets.all(logoSize * 0.24),
                 child: Image.asset(
-                  'assets/images/logo-transparent.png',
+                  'assets/brand/logo/png/audenic-mark-white@2x.png',
                   cacheWidth:
                       (logoSize * MediaQuery.devicePixelRatioOf(context))
                           .ceil()

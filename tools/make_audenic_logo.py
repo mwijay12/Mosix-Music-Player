@@ -16,22 +16,22 @@ S = V * SS                  # supersampled canvas
 
 DARK = (11, 11, 18)
 SILVER_STOPS = [
-    (0.0, (253, 253, 255)),
-    (0.28, (220, 221, 230)),
-    (0.5, (167, 168, 181)),
-    (0.68, (239, 241, 247)),
-    (1.0, (138, 139, 151)),
+    (0.0, (252, 252, 255)),
+    (0.3, (220, 222, 230)),
+    (0.5, (176, 178, 190)),
+    (0.7, (238, 240, 245)),
+    (1.0, (146, 148, 160)),
 ]
 
-# geometry (in 512 space)
-APEX = (256, 84)
-LFOOT = (150, 446)
-RFOOT = (362, 446)
-WAVE_X0, WAVE_X1, WAVE_Y, WAVE_AMP, WAVE_HUMP = 184, 328, 308, 20, 24
-LEG_IN, LEG_OUT = 50, 64
-WAVE_IN, WAVE_OUT = 22, 36
-APEX_IN, APEX_OUT = 25, 33
-FOOT_IN, FOOT_OUT = 25, 32
+# geometry (in 512 space) — a wider, cleaner, better-balanced "A"
+APEX = (256, 92)
+LFOOT = (136, 452)
+RFOOT = (376, 452)
+WAVE_X0, WAVE_X1, WAVE_Y, WAVE_AMP, WAVE_HUMP = 172, 340, 318, 12, 34
+LEG_IN, LEG_OUT = 52, 60
+WAVE_IN, WAVE_OUT = 22, 30
+APEX_IN, APEX_OUT = 20, 26
+FOOT_IN, FOOT_OUT = 26, 30
 
 
 def lerp(a, b, t):
@@ -97,8 +97,8 @@ def build_logo():
 
     sheen = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     ImageDraw.Draw(sheen).line(
-        [(250 * SS, 116 * SS), (172 * SS, 420 * SS)],
-        fill=(255, 255, 255, 115), width=int(10 * SS))
+        [(248 * SS, 128 * SS), (150 * SS, 424 * SS)],
+        fill=(255, 255, 255, 100), width=int(8 * SS))
     base = Image.alpha_composite(base, sheen)
     logo = base.resize((V, V), RES)
 
