@@ -1807,10 +1807,10 @@ class ShareCardBrand extends StatelessWidget {
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        // The asset is the bare mark, so it only needs the card's text
-        // color.
+        // The Audenic silver mark; the bare silhouette takes the card's text
+        // colour so it stays legible on every background.
         Image.asset(
-          'assets/images/logo-transparent.png',
+          'assets/brand/logo/png/audenic-mark-white@2x.png',
           width: 26,
           height: 26,
           color: foreground,
