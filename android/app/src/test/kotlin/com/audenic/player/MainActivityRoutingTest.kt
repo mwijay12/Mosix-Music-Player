@@ -75,7 +75,7 @@ class MainActivityRoutingTest {
     }
 
     private fun mainActivitySource(): String {
-        val relative = "src/main/kotlin/com/zuancrisp/mosix/MainActivity.kt"
+        val relative = "src/main/kotlin/com/audenic/player/MainActivity.kt"
         val candidates = listOf(
             File(relative),
             File("app/$relative"),
