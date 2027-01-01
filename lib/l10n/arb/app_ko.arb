@@ -100,7 +100,7 @@
   "queueAutoMix": "자동믹스",
   "homeRecentlyPlayed": "최근 재생",
   "@homeRecentlyPlayed": {
-    "description": "Mosix Home: heading of the shelf of what was played lately"
+    "description": "Audenic Home: heading of the shelf of what was played lately"
   },
   "searchResults": "검색 결과",
   "@searchResults": {
@@ -108,17 +108,17 @@
   },
   "homeTopPicks": "나만을 위한 인기 급상승 곡",
   "@homeTopPicks": {
-    "description": "Mosix Home: heading of the first shelf, the day's mixes shown as banners"
+    "description": "Audenic Home: heading of the first shelf, the day's mixes shown as banners"
   },
   "homeMadeForYou": "나만을 위한 재생 목록",
   "@homeMadeForYou": {
-    "description": "Mosix Home: small label on a mix banner"
+    "description": "Audenic Home: small label on a mix banner"
   },
   "audioInfoBitPerfectUnverified": "확인되지 않음",
   "audioInfoBitPerfectProcessed": "아님, 오디오 처리가 활성화됨",
   "audioInfoBluetoothUnavailable": "이 앱에서 사용할 수 없음",
   "audioAnalysisFileBitrate": "평균 파일 비트레이트",
-  "lastfmAuthorizationPending": "액세스가 아직 승인되지 않았습니다. 브라우저에서 Mosix 승인을 완료하세요",
+  "lastfmAuthorizationPending": "액세스가 아직 승인되지 않았습니다. 브라우저에서 Audenic 승인을 완료하세요",
   "lyricsEditNoTime": "시간 없음",
   "@lyricsEditNoTime": {
     "description": "Shown for a lyric line that has no time yet"
@@ -187,7 +187,7 @@
   "@linkFileJobsView": {
     "description": "Snackbar action that opens the file changes list to see which songs failed"
   },
-  "linkFileJobsUnsupported": "이 휴대폰에서 컴퓨터의 음악 파일을 관리하려면 컴퓨터의 Mosix를 업데이트하세요.",
+  "linkFileJobsUnsupported": "이 휴대폰에서 컴퓨터의 음악 파일을 관리하려면 컴퓨터의 Audenic를 업데이트하세요.",
   "linkFileSelectionOneDevice": "한 번에 페어링된 컴퓨터 한 대의 노래만 선택할 수 있습니다(최대 100곡).",
   "linkFileJobProgress": "{total}곡 중 {finished}곡",
   "@linkFileJobProgress": {
@@ -302,7 +302,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "로컬 네트워크에 접근할 수 없습니다. Android 앱 설정에서 Mosix의 주변 기기 접근 권한을 허용한 다음 다시 시도하세요",
+  "networkErrorLocalPermission": "로컬 네트워크에 접근할 수 없습니다. Android 앱 설정에서 Audenic의 주변 기기 접근 권한을 허용한 다음 다시 시도하세요",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -411,7 +411,7 @@
   "usbBitPerfectDescription": "지원되는 출력에서는 소스의 정밀도를 그대로 유지합니다. 아래에서 다이렉트 USB 또는 AAudio 전용 출력을 선택하세요. 그 외의 경우 Android USB 출력은 Android 14 이상에서만 사용할 수 있습니다. 이 설정은 다음 트랙부터 적용되며, AutoMix 또는 볼륨 정규화가 적용되지 않은 상태에서 작동합니다. 다이렉트 USB 출력에서는 휴대전화의 시스템 볼륨 조절이 작동하지 않을 수 있습니다",
   "usbHardwareVolume": "DAC 하드웨어 볼륨",
   "usbVolumeWarningTitle": "청취 볼륨을 확인하세요",
-  "usbVolumeWarning": "다이렉트 USB 오디오는 일반 재생보다 훨씬 크게 출력될 수 있으며, 휴대전화의 볼륨 버튼으로 음량이 조절되지 않을 수 있습니다. 시작하기 전에 DAC 또는 앰프의 볼륨을 낮추세요. 지원되는 경우 Mosix는 연결 시 DAC의 볼륨을 최대 −40 dB로 설정합니다. 하지만 이것이 모든 앰프나 헤드폰에서 안전한 청취 음량을 보장하는 것은 아닙니다",
+  "usbVolumeWarning": "다이렉트 USB 오디오는 일반 재생보다 훨씬 크게 출력될 수 있으며, 휴대전화의 볼륨 버튼으로 음량이 조절되지 않을 수 있습니다. 시작하기 전에 DAC 또는 앰프의 볼륨을 낮추세요. 지원되는 경우 Audenic는 연결 시 DAC의 볼륨을 최대 −40 dB로 설정합니다. 하지만 이것이 모든 앰프나 헤드폰에서 안전한 청취 음량을 보장하는 것은 아닙니다",
   "usbVolumeAccept": "이해했습니다",
   "usbVolumeUnavailable": "이 DAC에는 검증된 하드웨어 볼륨 조절 기능이 없기 때문에 재생이 일시 중지되었습니다. DAC 또는 앰프의 볼륨을 낮춘 다음, 필요하다면 고정 볼륨 출력을 활성화하고 트랙을 다시 선택하세요",
   "usbFixedVolume": "고정 볼륨 USB 출력 허용",
@@ -423,12 +423,12 @@
   "exclusiveOutputWindows": "WASAPI 독점 모드",
   "exclusiveOutputMacos": "독점 액세스 (호그 모드)",
   "exclusiveOutputLinux": "ALSA 직접 출력",
-  "exclusiveOutputDescriptionWindows": "Bypass the Windows mixer so the output follows each track's sample rate and bit depth. Other apps cannot play sound while Mosix holds the device. The Windows volume still works: where the mixer would set it, Mosix does. AutoMix and previews are off in this mode. For bit-perfect output, keep Mosix's and Windows' volume at 100% with the equalizer and normalization off.",
-  "exclusiveOutputDescriptionMacos": "Hold the output device for Mosix alone and switch it to each track's sample rate and bit depth, so Core Audio does not resample. Other apps cannot play sound while Mosix holds the device. AutoMix and previews are off in this mode. For bit-perfect output, keep the volume at 100% with the equalizer and normalization off.",
+  "exclusiveOutputDescriptionWindows": "Bypass the Windows mixer so the output follows each track's sample rate and bit depth. Other apps cannot play sound while Audenic holds the device. The Windows volume still works: where the mixer would set it, Audenic does. AutoMix and previews are off in this mode. For bit-perfect output, keep Audenic's and Windows' volume at 100% with the equalizer and normalization off.",
+  "exclusiveOutputDescriptionMacos": "Hold the output device for Audenic alone and switch it to each track's sample rate and bit depth, so Core Audio does not resample. Other apps cannot play sound while Audenic holds the device. AutoMix and previews are off in this mode. For bit-perfect output, keep the volume at 100% with the equalizer and normalization off.",
   "exclusiveOutputDescriptionLinux": "Play straight to an ALSA hardware device, bypassing PipeWire or PulseAudio, so the output follows each track's sample rate and bit depth. The device must be free: the sound server releases an idle card after a few seconds, or set its profile to Off. AutoMix and previews are off in this mode.",
   "exclusiveOutputPending": "트랙이 재생될 때 이 기기를 사용합니다",
   "exclusiveOutputActive": "독점 모드에서 재생 중",
-  "exclusiveOutputUnavailableWindows": "This device refused exclusive access or played nothing in it, so songs play through the Windows mixer on it. Mosix tries again when another output device takes over. Bluetooth headphones may refuse it; for other devices, close apps using the device, allow exclusive control in its Windows sound properties, or turn off its spatial audio.",
+  "exclusiveOutputUnavailableWindows": "This device refused exclusive access or played nothing in it, so songs play through the Windows mixer on it. Audenic tries again when another output device takes over. Bluetooth headphones may refuse it; for other devices, close apps using the device, allow exclusive control in its Windows sound properties, or turn off its spatial audio.",
   "exclusiveOutputUnavailableMacos": "Another app holds the output device, so this track plays through the system mixer.",
   "exclusiveOutputUnavailableLinux": "The ALSA device is busy, usually held by the sound server, so this track plays through it. Set the card's profile to Off in the sound settings, or choose another device.",
   "exclusiveOutputDevice": "출력 기기",
@@ -449,7 +449,7 @@
   "cacheMotionArtworkDesc": "앨범 동영상은 다운로드할 때 함께 저장됩니다. 동영상을 삭제해도 음악 파일과 정적 앨범 커버는 그대로 유지됩니다",
   "nowPlayingVolume": "볼륨",
   "@nowPlayingVolume": {
-    "description": "System volume control label in the Mosix player"
+    "description": "System volume control label in the Audenic player"
   },
   "appearanceStyle": "앱 스타일",
   "appearanceAccentRed": "빨간색 (기본값)",
@@ -461,14 +461,14 @@
   "appearanceAccentPink": "분홍색",
   "appearanceGlassClarity": "글래스 투명도",
   "appearanceGlassOutlines": "글래스 윤곽선",
-  "appearanceGlassOutlinesSubtitle": "Mosix 글래스 주변에 장식적인 테두리를 표시합니다. 이 기능을 비활성화하면 블러 효과와 굴절 효과는 유지됩니다",
-  "appearanceGlassClaritySubtitle": "Mosix 메뉴와 하단바의 투명도를 조절할 수 있습니다. 텍스트 대비는 유지됩니다",
+  "appearanceGlassOutlinesSubtitle": "Audenic 글래스 주변에 장식적인 테두리를 표시합니다. 이 기능을 비활성화하면 블러 효과와 굴절 효과는 유지됩니다",
+  "appearanceGlassClaritySubtitle": "Audenic 메뉴와 하단바의 투명도를 조절할 수 있습니다. 텍스트 대비는 유지됩니다",
   "appearanceGlassTinted": "색조",
   "appearanceGlassClear": "투명",
   "appearanceGlassClearPerformance": "매우 투명한 글래스 효과는 전력을 더 많이 사용할 수 있으며, 오래된 기기에서는 화면이 덜 부드럽게 느껴질 수 있습니다. 필요하다면 투명도 수준을 낮추세요",
   "appearanceGlassClarityBlurOff": "이 기기에서 글래스 효과가 불투명하게 표시됩니다. 투명도를 조절하려면 '{setting}'을 켜세요",
   "@appearanceGlassClarityBlurOff": {
-    "description": "Shown under the disabled glass clarity slider when the device renders Mosix glass without blur. The placeholder is the name of the force-blur toggle.",
+    "description": "Shown under the disabled glass clarity slider when the device renders Audenic glass without blur. The placeholder is the name of the force-blur toggle.",
     "placeholders": {
       "setting": {
         "type": "String"
@@ -491,7 +491,7 @@
   },
   "@@locale": "ko",
   "@@last_modified": "2026-04-28",
-  "appName": "Mosix",
+  "appName": "Audenic",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -1002,7 +1002,7 @@
   },
   "aboutServiceStatus": "서비스 상태",
   "@aboutServiceStatus": {
-    "description": "Link to the status page of the Mosix online services"
+    "description": "Link to the status page of the Audenic online services"
   },
   "aboutReportIssue": "문제 신고",
   "@aboutReportIssue": {
@@ -1213,7 +1213,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mosix는 다운로드된 음악 파일을 저장하기 위해 저장소 접근 권한이 필요합니다",
+  "setupStorageDescription": "Audenic는 다운로드된 음악 파일을 저장하기 위해 저장소 접근 권한이 필요합니다",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -1256,7 +1256,7 @@
   "@setupNearbyEnable": {
     "description": "Setup step title and button for the Android Nearby devices permission; Nearby devices is the Android permission name"
   },
-  "setupNearbyDescription": "Mosix Link uses it to find your other devices on the same network, and network storage needs it to reach a server at home.",
+  "setupNearbyDescription": "Audenic Link uses it to find your other devices on the same network, and network storage needs it to reach a server at home.",
   "@setupNearbyDescription": {
     "description": "Setup step explaining why Android's Nearby devices permission is needed"
   },
@@ -1280,17 +1280,17 @@
   "@whatsNewNearbyTitle": {
     "description": "Title of the What's New page that asks for Android's Nearby devices permission; use Android's name for this permission"
   },
-  "whatsNewNearbyDesc": "Android now asks before an app can reach other devices on your network. Mosix needs this for:",
+  "whatsNewNearbyDesc": "Android now asks before an app can reach other devices on your network. Audenic needs this for:",
   "@whatsNewNearbyDesc": {
     "description": "Description on the Nearby devices page of the What's New tour, followed by a list of uses"
   },
   "whatsNewNearbyLinkTitle": "Finding your computer",
   "@whatsNewNearbyLinkTitle": {
-    "description": "Use of the Nearby devices permission: Mosix Link finds the computer"
+    "description": "Use of the Nearby devices permission: Audenic Link finds the computer"
   },
-  "whatsNewNearbyLinkBody": "Mosix Link looks for your computer on the same Wi-Fi and stays connected to it.",
+  "whatsNewNearbyLinkBody": "Audenic Link looks for your computer on the same Wi-Fi and stays connected to it.",
   "@whatsNewNearbyLinkBody": {
-    "description": "Explains how Mosix Link uses the Nearby devices permission"
+    "description": "Explains how Audenic Link uses the Nearby devices permission"
   },
   "whatsNewNearbyStorageTitle": "Network storage",
   "@whatsNewNearbyStorageTitle": {
@@ -1304,11 +1304,11 @@
   "@whatsNewNearbyPrivateTitle": {
     "description": "Reassurance on the Nearby devices page of the What's New tour"
   },
-  "whatsNewNearbyPrivateBody": "Mosix uses it only to reach devices on your network, never to find where you are.",
+  "whatsNewNearbyPrivateBody": "Audenic uses it only to reach devices on your network, never to find where you are.",
   "@whatsNewNearbyPrivateBody": {
     "description": "Explains that the Nearby devices permission is not used for location"
   },
-  "whatsNewNearbyRefused": "Not allowed. Mosix Link and network storage stay off until you allow Nearby devices for Mosix in Android settings.",
+  "whatsNewNearbyRefused": "Not allowed. Audenic Link and network storage stay off until you allow Nearby devices for Audenic in Android settings.",
   "@whatsNewNearbyRefused": {
     "description": "Shown on the Nearby devices page of the What's New tour after the permission is refused"
   },
@@ -1960,15 +1960,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "디스크 이미지가 Finder에서 열려 있습니다. Mosix를 종료한 다음, 디스크 이미지에서 Mosix를 응용 프로그램으로 드래그하여 이전 복사본을 대체하세요",
+  "updateMacInstallHint": "디스크 이미지가 Finder에서 열려 있습니다. Audenic를 종료한 다음, 디스크 이미지에서 Audenic를 응용 프로그램으로 드래그하여 이전 복사본을 대체하세요",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Mosix 종료",
+  "updateQuitApp": "Audenic 종료",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "업데이트가 설치되었습니다. 사용하려면 Mosix를 다시 시작하세요",
+  "updateReadyToRestart": "업데이트가 설치되었습니다. 사용하려면 Audenic를 다시 시작하세요",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3263,7 +3263,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Mosix에서 이 폴더와 색인된 트랙을 제거하시겠습니까? 저장소의 오디오 파일은 삭제되지 않습니다",
+  "libraryRemoveFolderMessage": "Audenic에서 이 폴더와 색인된 트랙을 제거하시겠습니까? 저장소의 오디오 파일은 삭제되지 않습니다",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -3453,13 +3453,13 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mosix는 음악 라이브러리를 스캔하기 위해 저장소 접근 권한이 필요합니다. 설정에서 권한을 부여해 주세요",
+  "libraryStorageAccessMessage": "Audenic는 음악 라이브러리를 스캔하기 위해 저장소 접근 권한이 필요합니다. 설정에서 권한을 부여해 주세요",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
   "librarySourceDownloaded": "다운로드됨",
   "@librarySourceDownloaded": {
-    "description": "Badge for tracks downloaded via Mosix"
+    "description": "Badge for tracks downloaded via Audenic"
   },
   "librarySourceLocal": "로컬",
   "@librarySourceLocal": {
@@ -3611,11 +3611,11 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Mosix에 오신 것을 환영합니다!",
+  "tutorialWelcomeTitle": "Audenic에 오신 것을 환영합니다!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
-  "tutorialWelcomeDesc": "Mosix에서 확장 기능을 사용하여 음악을 찾고, 원하는 음질을 선택하고, 다운로드를 관리하는 방법을 알아보세요",
+  "tutorialWelcomeDesc": "Audenic에서 확장 기능을 사용하여 음악을 찾고, 원하는 음질을 선택하고, 다운로드를 관리하는 방법을 알아보세요",
   "@tutorialWelcomeDesc": {
     "description": "Tutorial welcome page description"
   },
@@ -3711,7 +3711,7 @@
   "@tutorialReadyMessage": {
     "description": "Tutorial completion message"
   },
-  "whatsNewIntroTitle": "Mosix {version} is here",
+  "whatsNewIntroTitle": "Audenic {version} is here",
   "@whatsNewIntroTitle": {
     "description": "First page of the tour shown once after updating; version is like 5.3",
     "placeholders": {
@@ -3721,8 +3721,8 @@
     }
   },
   "whatsNewIntroDesc": "Our biggest update yet. Here's a quick look at what's new.",
-  "whatsNewLinkTitle": "Mosix Link",
-  "whatsNewLinkDesc": "Pair your phone and computer on the same network. Mosix Link is in beta.",
+  "whatsNewLinkTitle": "Audenic Link",
+  "whatsNewLinkDesc": "Pair your phone and computer on the same network. Audenic Link is in beta.",
   "whatsNewLinkPlayTitle": "Play across devices",
   "whatsNewLinkPlayBody": "Browse your computer's library on your phone, control what it plays, and hand playback over without losing your place.",
   "whatsNewLinkTransferTitle": "Move songs both ways",
@@ -3736,7 +3736,7 @@
   "whatsNewHomeAutoplayTitle": "Smarter autoplay",
   "whatsNewHomeAutoplayBody": "Autoplay follows your listening session and learns from your favorites, playlists and replays.",
   "whatsNewHomeAnalysisTitle": "Song analysis",
-  "whatsNewHomeAnalysisBody": "Mosix can analyze how your songs sound for closer picks. It stays off until you turn it on in Settings.",
+  "whatsNewHomeAnalysisBody": "Audenic can analyze how your songs sound for closer picks. It stays off until you turn it on in Settings.",
   "whatsNewPlayerTitle": "Player and lyrics",
   "whatsNewPlayerDesc": "Smoother playback, and lyrics in any language.",
   "whatsNewPlayerGaplessTitle": "Gapless playback",
@@ -4822,7 +4822,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mosix는 이제 다운로드에 Android 저장소 접근 프레임워크(SAF)를 사용합니다. 이로써 Android 10 이상에서 '권한 거부' 오류가 해결됩니다",
+  "safMigrationMessage1": "Audenic는 이제 다운로드에 Android 저장소 접근 프레임워크(SAF)를 사용합니다. 이로써 Android 10 이상에서 '권한 거부' 오류가 해결됩니다",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -4902,7 +4902,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "이 파일은 유효한 Mosix 백업이 아닙니다",
+  "backupInvalidFile": "이 파일은 유효한 Audenic 백업이 아닙니다",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -5086,9 +5086,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "자동 폴더",
-  "storageAutomaticDownloadFolder": "쓰기 가능하면 Download/Mosix을 사용하고, 그렇지 않으면 앱 저장소를 사용합니다",
+  "storageAutomaticDownloadFolder": "쓰기 가능하면 Download/Audenic을 사용하고, 그렇지 않으면 앱 저장소를 사용합니다",
   "storageSafRecommended": "폴더 선택 (추천)",
-  "storageDownloadFolderHint": "안드로이드 폴더 선택기에서 Download 폴더를 열고 Mosix을 선택하세요.\n해당 폴더가 없다면 '새 폴더'를 사용해 만든 다음, '이 폴더 사용'을 탭하여 접근 권한을 허용하세요",
+  "storageDownloadFolderHint": "안드로이드 폴더 선택기에서 Download 폴더를 열고 Audenic을 선택하세요.\n해당 폴더가 없다면 '새 폴더'를 사용해 만든 다음, '이 폴더 사용'을 탭하여 접근 권한을 허용하세요",
   "downloadFolderAccessLostTitle": "다운로드 폴더 접근 손실",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -6053,7 +6053,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Mosix v{version}을 다운로드 중",
+  "notifDownloadingUpdate": "Audenic v{version}을 다운로드 중",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -6081,7 +6081,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mosix v{version} 다운로드 완료. 설치하려면 탭하세요",
+  "notifUpdateReadyBody": "Audenic v{version} 다운로드 완료. 설치하려면 탭하세요",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -6849,7 +6849,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "이 사이트의 링크를 Mosix로 공유하면 이 확장 기능이 처리합니다",
+  "extensionCustomUrlHandlingShareHint": "이 사이트의 링크를 Audenic로 공유하면 이 확장 기능이 처리합니다",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -7059,7 +7059,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Mosix에서 바로 음악을 재생합니다",
+  "libraryBuiltInPreviewPlayerSubtitle": "Audenic에서 바로 음악을 재생합니다",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -7536,27 +7536,27 @@
   },
   "linkDevicesTitle": "기기",
   "@linkDevicesTitle": {
-    "description": "Mosix Link: title and button tooltip of the phone sheet that controls the paired desktop app"
+    "description": "Audenic Link: title and button tooltip of the phone sheet that controls the paired desktop app"
   },
   "linkConnectionConnected": "연결됨",
   "@linkConnectionConnected": {
-    "description": "Mosix Link: the phone is connected to the paired desktop"
+    "description": "Audenic Link: the phone is connected to the paired desktop"
   },
   "linkConnectionConnecting": "연결하는 중",
   "@linkConnectionConnecting": {
-    "description": "Mosix Link: the phone is connecting to the paired desktop"
+    "description": "Audenic Link: the phone is connecting to the paired desktop"
   },
   "linkConnectionDisconnected": "연결되지 않음",
   "@linkConnectionDisconnected": {
-    "description": "Mosix Link: the paired desktop cannot be reached"
+    "description": "Audenic Link: the paired desktop cannot be reached"
   },
   "linkThisPhone": "이 휴대폰",
   "@linkThisPhone": {
-    "description": "Mosix Link: the phone's own row in the Devices sheet; choosing it plays music here again"
+    "description": "Audenic Link: the phone's own row in the Devices sheet; choosing it plays music here again"
   },
   "linkPlayingOn": "{name}에서 재생 중",
   "@linkPlayingOn": {
-    "description": "Mosix Link: shown in the player while the paired desktop plays in the phone's place",
+    "description": "Audenic Link: shown in the player while the paired desktop plays in the phone's place",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7565,7 +7565,7 @@
   },
   "linkDesktopDownloads": "{name}의 다운로드",
   "@linkDesktopDownloads": {
-    "description": "Mosix Link: heading of the paired desktop's download queue",
+    "description": "Audenic Link: heading of the paired desktop's download queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7574,7 +7574,7 @@
   },
   "linkHandoffStarted": "{name}에서 재생 중",
   "@linkHandoffStarted": {
-    "description": "Mosix Link: the paired desktop took over the phone's queue",
+    "description": "Audenic Link: the paired desktop took over the phone's queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7583,7 +7583,7 @@
   },
   "linkHandoffSending": "{name}에 이 노래 전송 중...",
   "@linkHandoffSending": {
-    "description": "Mosix Link: the phone uploads the current song, which the paired desktop lacks, before it plays there",
+    "description": "Audenic Link: the phone uploads the current song, which the paired desktop lacks, before it plays there",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7592,7 +7592,7 @@
   },
   "linkHandoffMissing": "{name}에서 재생 중입니다. 찾을 수 없음: {titles}",
   "@linkHandoffMissing": {
-    "description": "Mosix Link: the paired desktop took over the phone's queue but lacks some tracks, listed by title",
+    "description": "Audenic Link: the paired desktop took over the phone's queue but lacks some tracks, listed by title",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7604,7 +7604,7 @@
   },
   "linkHandoffNotFound": "이 노래들은 {name}에 없습니다",
   "@linkHandoffNotFound": {
-    "description": "Mosix Link: the paired desktop has none of the tracks in the phone's queue",
+    "description": "Audenic Link: the paired desktop has none of the tracks in the phone's queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7613,11 +7613,11 @@
   },
   "linkHandoffNothingPlaying": "이 휴대폰에서 재생 중인 음악이 없습니다",
   "@linkHandoffNothingPlaying": {
-    "description": "Mosix Link: Play on desktop needs a track playing on the phone"
+    "description": "Audenic Link: Play on desktop needs a track playing on the phone"
   },
   "linkContinueSkipped": "이 휴대폰에 없음: {titles}",
   "@linkContinueSkipped": {
-    "description": "Mosix Link: tracks of the desktop queue the phone could not play, listed by title",
+    "description": "Audenic Link: tracks of the desktop queue the phone could not play, listed by title",
     "placeholders": {
       "titles": {
         "type": "String"
@@ -7626,11 +7626,11 @@
   },
   "linkContinueNotFound": "이 노래들은 이 휴대폰에 없습니다",
   "@linkContinueNotFound": {
-    "description": "Mosix Link: the phone has none of the tracks of the desktop queue"
+    "description": "Audenic Link: the phone has none of the tracks of the desktop queue"
   },
   "linkRequestFailed": "{name}에 연결할 수 없음",
   "@linkRequestFailed": {
-    "description": "Mosix Link: a request to the paired desktop failed",
+    "description": "Audenic Link: a request to the paired desktop failed",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7639,7 +7639,7 @@
   },
   "linkDownloadOnDesktop": "{name}에서 다운로드",
   "@linkDownloadOnDesktop": {
-    "description": "Mosix Link: queues a track, album or link for download in the paired desktop app",
+    "description": "Audenic Link: queues a track, album or link for download in the paired desktop app",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7648,7 +7648,7 @@
   },
   "linkDownloadQueuedOnDesktop": "{name}의 다운로드 목록에 {count}곡 추가됨",
   "@linkDownloadQueuedOnDesktop": {
-    "description": "Mosix Link: the paired desktop queued downloads",
+    "description": "Audenic Link: the paired desktop queued downloads",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7660,7 +7660,7 @@
   },
   "linkOpenOnDesktop": "{name}에서 열기",
   "@linkOpenOnDesktop": {
-    "description": "Mosix Link: opens a shared link in the paired desktop app",
+    "description": "Audenic Link: opens a shared link in the paired desktop app",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7669,7 +7669,7 @@
   },
   "linkOpenedOnDesktop": "{name}에서 열림",
   "@linkOpenedOnDesktop": {
-    "description": "Mosix Link: the paired desktop opened the link",
+    "description": "Audenic Link: the paired desktop opened the link",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7678,7 +7678,7 @@
   },
   "linkSendToDesktop": "{name}(으)로 보내기",
   "@linkSendToDesktop": {
-    "description": "Mosix Link: action on a shared link that offers to open or download it on the paired desktop",
+    "description": "Audenic Link: action on a shared link that offers to open or download it on the paired desktop",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7687,15 +7687,15 @@
   },
   "linkSaveToPhone": "이 휴대폰에 저장",
   "@linkSaveToPhone": {
-    "description": "Mosix Link: downloads songs of the paired desktop's library into the phone's download folder"
+    "description": "Audenic Link: downloads songs of the paired desktop's library into the phone's download folder"
   },
   "linkSavingToPhone": "이 휴대폰에 저장하는 중",
   "@linkSavingToPhone": {
-    "description": "Mosix Link: title of the progress dialog while desktop songs are saved to the phone"
+    "description": "Audenic Link: title of the progress dialog while desktop songs are saved to the phone"
   },
   "linkSavedToPhone": "{count, plural, =1{이 휴대폰에 1 개의 노래가 저장됨} other{이 휴대폰에 {count} 개의 노래가 저장됨}}",
   "@linkSavedToPhone": {
-    "description": "Mosix Link: desktop songs were saved to the phone",
+    "description": "Audenic Link: desktop songs were saved to the phone",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7704,7 +7704,7 @@
   },
   "linkSaveToPhoneFailed": "{count, plural, =1{1 개의 노래를 저장할 수 없습니다} other{{count} 개의 노래를 저장할 수 없습니다}}",
   "@linkSaveToPhoneFailed": {
-    "description": "Mosix Link: some desktop songs could not be saved to the phone",
+    "description": "Audenic Link: some desktop songs could not be saved to the phone",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7713,11 +7713,11 @@
   },
   "linkSaveToPhoneCancelled": "저장 중지됨",
   "@linkSaveToPhoneCancelled": {
-    "description": "Mosix Link: the listener cancelled saving desktop songs to the phone"
+    "description": "Audenic Link: the listener cancelled saving desktop songs to the phone"
   },
   "linkTransferPhoneReceiving": "{count, plural, =1{{name}에서 '{title}' 저장 중} other{{name}에서 {count}곡 저장 중}}",
   "@linkTransferPhoneReceiving": {
-    "description": "Mosix Link: snackbar and notification when the phone starts copying songs from the paired computer into its download folder; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar and notification when the phone starts copying songs from the paired computer into its download folder; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7732,7 +7732,7 @@
   },
   "linkTransferPhoneOffered": "{count, plural, =1{{name}에서 이 휴대폰으로 '{title}' 전송 중} other{{name}에서 이 휴대폰으로 {count}곡 전송 중}}",
   "@linkTransferPhoneOffered": {
-    "description": "Mosix Link: snackbar when the paired computer starts sending songs to the phone; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar when the paired computer starts sending songs to the phone; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7747,11 +7747,11 @@
   },
   "linkTransferPhoneView": "보기",
   "@linkTransferPhoneView": {
-    "description": "Mosix Link: snackbar action that opens the list of song transfers"
+    "description": "Audenic Link: snackbar action that opens the list of song transfers"
   },
   "linkTransferPhoneWith": "{name} 기기와 전송",
   "@linkTransferPhoneWith": {
-    "description": "Mosix Link: tooltip and sheet title of a playlist's button that sends its songs to the paired computer or saves the computer's songs to the phone",
+    "description": "Audenic Link: tooltip and sheet title of a playlist's button that sends its songs to the paired computer or saves the computer's songs to the phone",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7760,7 +7760,7 @@
   },
   "linkTransferPhoneNothing": "이 노래들은 {name}에 없습니다",
   "@linkTransferPhoneNothing": {
-    "description": "Mosix Link: Save to this phone found none of the chosen songs in the paired computer's library",
+    "description": "Audenic Link: Save to this phone found none of the chosen songs in the paired computer's library",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7769,7 +7769,7 @@
   },
   "linkSendSending": "{count, plural, =1{{name}에 '{title}' 전송 중} other{{name}에 {count}곡 전송 중}}",
   "@linkSendSending": {
-    "description": "Mosix Link: snackbar and notification when the phone starts copying its own songs to the paired computer; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar and notification when the phone starts copying its own songs to the paired computer; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7784,7 +7784,7 @@
   },
   "linkSendNothing": "이 노래들은 {name}(으)로 보낼 수 없습니다",
   "@linkSendNothing": {
-    "description": "Mosix Link: none of the chosen songs is a file on this phone in a format the paired computer takes",
+    "description": "Audenic Link: none of the chosen songs is a file on this phone in a format the paired computer takes",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7793,19 +7793,19 @@
   },
   "linkDownloadStatusQueued": "대기 중",
   "@linkDownloadStatusQueued": {
-    "description": "Mosix Link: a download on the paired desktop has not started"
+    "description": "Audenic Link: a download on the paired desktop has not started"
   },
   "linkDownloadStatusDownloading": "다운로드 중",
   "@linkDownloadStatusDownloading": {
-    "description": "Mosix Link: a download on the paired desktop is running"
+    "description": "Audenic Link: a download on the paired desktop is running"
   },
   "linkDownloadStatusDone": "완료",
   "@linkDownloadStatusDone": {
-    "description": "Mosix Link: a download on the paired desktop finished"
+    "description": "Audenic Link: a download on the paired desktop finished"
   },
   "linkDownloadStatusFailed": "실패",
   "@linkDownloadStatusFailed": {
-    "description": "Mosix Link: a download on the paired desktop failed"
+    "description": "Audenic Link: a download on the paired desktop failed"
   },
   "announcementUnableToOpenLink": "링크를 열 수 없습니다. 다시 시도해 주세요",
   "@announcementUnableToOpenLink": {
@@ -8121,11 +8121,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mosix에서 브라우저를 자동으로 열지 못하였습니다. 아래 링크를 브라우저에서 열거나 직접 복사하세요",
+  "extensionVerificationHelpMessageManual": "Audenic에서 브라우저를 자동으로 열지 못하였습니다. 아래 링크를 브라우저에서 열거나 직접 복사하세요",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "브라우저가 열리지 않거나 인증을 완료한 후에도 Mosix로 돌아가지 않는다면, 아래 링크를 다시 열거나 직접 복사하세요",
+  "extensionVerificationHelpMessageWaiting": "브라우저가 열리지 않거나 인증을 완료한 후에도 Audenic로 돌아가지 않는다면, 아래 링크를 다시 열거나 직접 복사하세요",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -8314,7 +8314,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "아트워크가 플레이어 상단을 채우고 흐릿하게 페이드 인됩니다. 모션 아트워크는 Mosix에서 항상 전체 화면으로 표시됩니다",
+  "playerCoverStyleFullScreenDescription": "아트워크가 플레이어 상단을 채우고 흐릿하게 페이드 인됩니다. 모션 아트워크는 Audenic에서 항상 전체 화면으로 표시됩니다",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -9026,7 +9026,7 @@
   "equalizerPresetName": "프리셋 이름",
   "equalizerImport": "프리셋 가져오기",
   "equalizerExport": "프리셋 공유",
-  "equalizerImportInvalid": "유효한 Mosix 이퀄라이저 프리셋을 선택하세요 (JSON, 최대 64KB)",
+  "equalizerImportInvalid": "유효한 Audenic 이퀄라이저 프리셋을 선택하세요 (JSON, 최대 64KB)",
   "equalizerSaved": "프리셋이 저장됨",
   "equalizerResetTitle": "이퀄라이저를 초기화하시겠습니까?",
   "equalizerResetDescription": "평탄한 이퀄라이저 곡선과 기본 음색 및 다이내믹 설정으로 복원합니다. 저장된 프리셋은 유지됩니다",
@@ -9106,9 +9106,9 @@
   "audioInfoLocationLocal": "기기 저장소",
   "audioInfoLocationShared": "공유된 폴더",
   "audioInfoLocationNetwork": "네트워크 저장소",
-  "audioInfoLocationLink": "{device}(Mosix Link 사용)",
+  "audioInfoLocationLink": "{device}(Audenic Link 사용)",
   "@audioInfoLocationLink": {
-    "description": "Audio info location of a song played from a paired computer or phone over Mosix Link; device is that device's name",
+    "description": "Audio info location of a song played from a paired computer or phone over Audenic Link; device is that device's name",
     "placeholders": {
       "device": {
         "type": "String"
@@ -9143,7 +9143,7 @@
   "audioInfoOff": "꺼짐",
   "audioInfoBypassed": "직접 출력으로 우회됨",
   "audioInfoPlayer": "플레이어",
-  "audioInfoPlayerValue": "Mosix 내부 플레이어",
+  "audioInfoPlayerValue": "Audenic 내부 플레이어",
   "audioInfoSignalPath": "시그널 경로",
   "audioInfoPathSystem": "시스템 믹서",
   "audioInfoPathDirect": "다이렉트 USB, 시스템 믹서 우회",
@@ -9204,7 +9204,7 @@
   "lyricsTextPreview": "좋아하는 노래의 모든 가사를 따라가 보세요",
   "lyricsBlur": "가사 흐림 처리",
   "@lyricsBlur": {
-    "description": "Mosix setting: how strongly lyric lines around the current one are blurred"
+    "description": "Audenic setting: how strongly lyric lines around the current one are blurred"
   },
   "lyricsBlurSubtitle": "How much the lines around the current one soften",
   "lyricsBlurOff": "끄기",
@@ -9388,13 +9388,13 @@
   "@desktopDownloadsCancel": {
     "description": "Tooltip of the button that cancels one download in the desktop downloads popover"
   },
-  "linkDesktopSettingsTitle": "휴대폰에서의 Mosix",
+  "linkDesktopSettingsTitle": "휴대폰에서의 Audenic",
   "@linkDesktopSettingsTitle": {
-    "description": "Desktop Settings page that shares this computer's library with the Mosix phone app over the local network"
+    "description": "Desktop Settings page that shares this computer's library with the Audenic phone app over the local network"
   },
   "linkDesktopSettingsSubtitle": "휴대폰에서 라이브러리를 스트리밍하고 재생을 제어합니다",
   "@linkDesktopSettingsSubtitle": {
-    "description": "Subtitle of the Mosix on your phone entry in desktop Settings"
+    "description": "Subtitle of the Audenic on your phone entry in desktop Settings"
   },
   "linkDesktopEnableTitle": "휴대폰과의 공유",
   "@linkDesktopEnableTitle": {
@@ -9426,7 +9426,7 @@
       }
     }
   },
-  "linkDesktopFirewallHint": "Mosix로 들어오는 네트워크 연결을 허용할지 컴퓨터에서 물어볼 수 있습니다. 휴대폰이 연결할 수 있도록 허용하세요.",
+  "linkDesktopFirewallHint": "Audenic로 들어오는 네트워크 연결을 허용할지 컴퓨터에서 물어볼 수 있습니다. 휴대폰이 연결할 수 있도록 허용하세요.",
   "@linkDesktopFirewallHint": {
     "description": "Hint shown while the phone link server is on, about the operating system firewall prompt"
   },
@@ -9589,7 +9589,7 @@
       }
     }
   },
-  "linkDesktopPairInstructions": "휴대폰에서 Mosix를 열고 이 컴퓨터를 선택한 다음 이 코드를 입력하세요.",
+  "linkDesktopPairInstructions": "휴대폰에서 Audenic를 열고 이 컴퓨터를 선택한 다음 이 코드를 입력하세요.",
   "@linkDesktopPairInstructions": {
     "description": "Instructions in the pairing dialog above the code"
   },
@@ -9684,7 +9684,7 @@
   },
   "linkTransferDesktopSendTo": "{name}(으)로 보내기",
   "@linkTransferDesktopSendTo": {
-    "description": "Mosix Link desktop: song menu action that copies this computer's songs to the connected phone {name}",
+    "description": "Audenic Link desktop: song menu action that copies this computer's songs to the connected phone {name}",
     "placeholders": {
       "name": {
         "type": "String"
@@ -9693,11 +9693,11 @@
   },
   "linkTransferDesktopSaveHere": "이 컴퓨터에 저장",
   "@linkTransferDesktopSaveHere": {
-    "description": "Mosix Link desktop: song menu action that copies a connected phone's songs into this computer's download folder"
+    "description": "Audenic Link desktop: song menu action that copies a connected phone's songs into this computer's download folder"
   },
   "linkTransferDesktopSendingSong": "{name}에 '{title}' 전송 중",
   "@linkTransferDesktopSendingSong": {
-    "description": "Mosix Link desktop: snackbar when one song starts copying to the phone {name}",
+    "description": "Audenic Link desktop: snackbar when one song starts copying to the phone {name}",
     "placeholders": {
       "title": {
         "type": "String"
@@ -9709,7 +9709,7 @@
   },
   "linkTransferDesktopSendingSongs": "{name}에 {count}곡 전송 중",
   "@linkTransferDesktopSendingSongs": {
-    "description": "Mosix Link desktop: snackbar when songs start copying to the phone {name}",
+    "description": "Audenic Link desktop: snackbar when songs start copying to the phone {name}",
     "placeholders": {
       "count": {
         "type": "int"
@@ -9721,7 +9721,7 @@
   },
   "linkTransferDesktopReceivingSong": "{name}에서 '{title}' 받는 중",
   "@linkTransferDesktopReceivingSong": {
-    "description": "Mosix Link desktop: snackbar when one song of the phone {name} starts copying to this computer",
+    "description": "Audenic Link desktop: snackbar when one song of the phone {name} starts copying to this computer",
     "placeholders": {
       "title": {
         "type": "String"
@@ -9733,7 +9733,7 @@
   },
   "linkTransferDesktopReceivingSongs": "{name}에서 {count}곡 받는 중",
   "@linkTransferDesktopReceivingSongs": {
-    "description": "Mosix Link desktop: snackbar when songs of the phone {name} start copying to this computer",
+    "description": "Audenic Link desktop: snackbar when songs of the phone {name} start copying to this computer",
     "placeholders": {
       "count": {
         "type": "int"
@@ -9745,15 +9745,15 @@
   },
   "linkTransferDesktopView": "보기",
   "@linkTransferDesktopView": {
-    "description": "Mosix Link desktop: snackbar action that opens the list of song transfers"
+    "description": "Audenic Link desktop: snackbar action that opens the list of song transfers"
   },
   "linkTransferDesktopNothingToSend": "지금 보낼 수 있는 노래가 없습니다",
   "@linkTransferDesktopNothingToSend": {
-    "description": "Mosix Link desktop: snackbar when Send to phone finds no song file on this computer to send"
+    "description": "Audenic Link desktop: snackbar when Send to phone finds no song file on this computer to send"
   },
   "linkTransferDesktopNothingToSave": "지금 저장할 수 있는 노래가 없습니다",
   "@linkTransferDesktopNothingToSave": {
-    "description": "Mosix Link desktop: snackbar when Save to this computer finds no song of a connected phone"
+    "description": "Audenic Link desktop: snackbar when Save to this computer finds no song of a connected phone"
   },
   "desktopScrollBack": "뒤로 스크롤",
   "@desktopScrollBack": {
@@ -9783,19 +9783,19 @@
   "@desktopShortcutToggleSidebar": {
     "description": "Keyboard Shortcuts row for the shortcut that collapses or expands the desktop sidebar"
   },
-  "linkSettingsTitle": "다른 기기에서의 Mosix",
+  "linkSettingsTitle": "다른 기기에서의 Audenic",
   "@linkSettingsTitle": {
-    "description": "Phone Settings entry that pairs the phone with the Mosix desktop app on the local network"
+    "description": "Phone Settings entry that pairs the phone with the Audenic desktop app on the local network"
   },
   "linkSettingsSubtitle": "컴퓨터나 다른 휴대폰의 라이브러리를 재생하고 제어합니다",
   "@linkSettingsSubtitle": {
-    "description": "Subtitle of the Mosix on your computer entry in phone Settings"
+    "description": "Subtitle of the Audenic on your computer entry in phone Settings"
   },
   "linkPageTitle": "기기",
   "@linkPageTitle": {
-    "description": "Title of the page listing computers running Mosix that the phone can pair with; kept short for the large title"
+    "description": "Title of the page listing computers running Audenic that the phone can pair with; kept short for the large title"
   },
-  "linkPageDescription": "컴퓨터나 다른 휴대폰의 Mosix와 페어링하면 그 라이브러리를 이 휴대폰에서 재생하고, 그 기기의 재생도 제어할 수 있습니다. 두 기기가 같은 네트워크에 있어야 합니다.",
+  "linkPageDescription": "컴퓨터나 다른 휴대폰의 Audenic와 페어링하면 그 라이브러리를 이 휴대폰에서 재생하고, 그 기기의 재생도 제어할 수 있습니다. 두 기기가 같은 네트워크에 있어야 합니다.",
   "@linkPageDescription": {
     "description": "Introduction at the top of the computers page"
   },
@@ -9825,7 +9825,7 @@
   },
   "linkNearbySection": "이 네트워크",
   "@linkNearbySection": {
-    "description": "Section header for computers running Mosix found on the local network"
+    "description": "Section header for computers running Audenic found on the local network"
   },
   "linkSearching": "기기를 찾는 중...",
   "@linkSearching": {
@@ -9835,9 +9835,9 @@
   "@linkNoneFoundTitle": {
     "description": "Row shown when the phone is not searching and found no computer"
   },
-  "linkNoneFound": "다른 기기의 Mosix Link에서 공유를 켜세요. 기기가 보이지 않으면 QR 코드를 스캔하거나 로컬 주소와 포트를 입력하세요.",
+  "linkNoneFound": "다른 기기의 Audenic Link에서 공유를 켜세요. 기기가 보이지 않으면 QR 코드를 스캔하거나 로컬 주소와 포트를 입력하세요.",
   "@linkNoneFound": {
-    "description": "Hint under the search row when no computer was found yet; Share with Mosix on your phone is the name of the desktop setting"
+    "description": "Hint under the search row when no computer was found yet; Share with Audenic on your phone is the name of the desktop setting"
   },
   "linkAddManually": "주소로 추가",
   "@linkAddManually": {
@@ -9849,9 +9849,9 @@
   },
   "linkManualPort": "포트",
   "@linkManualPort": {
-    "description": "Field label for the network port of the Mosix desktop server"
+    "description": "Field label for the network port of the Audenic desktop server"
   },
-  "linkManualMessage": "주소와 포트는 다른 기기의 Mosix에서 공유를 켜는 화면에 표시됩니다.",
+  "linkManualMessage": "주소와 포트는 다른 기기의 Audenic에서 공유를 켜는 화면에 표시됩니다.",
   "@linkManualMessage": {
     "description": "Explains where to find the address and port to type"
   },
@@ -9918,7 +9918,7 @@
       }
     }
   },
-  "linkPinNotOpen": "아직 페어링이 시작되지 않았습니다. 다른 기기의 Mosix에서 페어링을 시작하면 PIN이 표시됩니다.",
+  "linkPinNotOpen": "아직 페어링이 시작되지 않았습니다. 다른 기기의 Audenic에서 페어링을 시작하면 PIN이 표시됩니다.",
   "@linkPinNotOpen": {
     "description": "Note in the PIN dialog when the computer reports that no pairing window is open"
   },
@@ -9941,7 +9941,7 @@
   },
   "linkTransfersTitle": "전송",
   "@linkTransfersTitle": {
-    "description": "Mosix Link: title of the list of songs copied between this device and a linked phone or computer, and of the rows that open it"
+    "description": "Audenic Link: title of the list of songs copied between this device and a linked phone or computer, and of the rows that open it"
   },
   "linkTransfersInProgress": "진행 중",
   "@linkTransfersInProgress": {
@@ -10210,11 +10210,11 @@
   "@linkErrorCertificate": {
     "description": "Warning shown when the certificate seen during the connection differs from the computer's reported fingerprint"
   },
-  "linkErrorIncompatible": "그 기기의 Mosix 버전은 이 휴대폰과 페어링할 수 없습니다. 두 기기 모두 Mosix를 업데이트하세요.",
+  "linkErrorIncompatible": "그 기기의 Audenic 버전은 이 휴대폰과 페어링할 수 없습니다. 두 기기 모두 Audenic를 업데이트하세요.",
   "@linkErrorIncompatible": {
-    "description": "Pairing error when the computer is not a compatible Mosix desktop"
+    "description": "Pairing error when the computer is not a compatible Audenic desktop"
   },
-  "linkErrorUnreachable": "기기에 연결할 수 없습니다. 그 기기에서 Mosix가 열려 있고 두 기기가 같은 네트워크에 있는지 확인하세요.",
+  "linkErrorUnreachable": "기기에 연결할 수 없습니다. 그 기기에서 Audenic가 열려 있고 두 기기가 같은 네트워크에 있는지 확인하세요.",
   "@linkErrorUnreachable": {
     "description": "Pairing error when the computer cannot be reached"
   },
@@ -10234,7 +10234,7 @@
   "@linkLocalNetworkTitle": {
     "description": "Title of the notice shown when the phone is not allowed to use the local network"
   },
-  "linkLocalNetworkMessage": "다른 기기를 찾아 연결하려면 Mosix에 로컬 네트워크 접근 권한이 필요합니다.",
+  "linkLocalNetworkMessage": "다른 기기를 찾아 연결하려면 Audenic에 로컬 네트워크 접근 권한이 필요합니다.",
   "@linkLocalNetworkMessage": {
     "description": "Explains why local network access is needed"
   },
@@ -10259,7 +10259,7 @@
       }
     }
   },
-  "linkIssueCertificate": "{name}의 보안 인증서가 이전과 다릅니다. 그 기기에서 Mosix를 다시 설치했거나 초기화한 경우에만 다시 페어링하세요.",
+  "linkIssueCertificate": "{name}의 보안 인증서가 이전과 다릅니다. 그 기기에서 Audenic를 다시 설치했거나 초기화한 경우에만 다시 페어링하세요.",
   "@linkIssueCertificate": {
     "description": "Warning when a paired computer's certificate changed",
     "placeholders": {
@@ -10268,7 +10268,7 @@
       }
     }
   },
-  "linkIssueIncompatible": "연결하려면 이 휴대폰과 {name}의 Mosix를 업데이트하세요.",
+  "linkIssueIncompatible": "연결하려면 이 휴대폰과 {name}의 Audenic를 업데이트하세요.",
   "@linkIssueIncompatible": {
     "description": "Notice when the paired computer speaks another protocol version",
     "placeholders": {
@@ -10455,7 +10455,7 @@
   "@recognizePermissionTitle": {
     "description": "Title when microphone permission was denied"
   },
-  "recognizePermissionMessage": "Mosix는 노래를 인식하는 동안에만 마이크를 사용합니다.",
+  "recognizePermissionMessage": "Audenic는 노래를 인식하는 동안에만 마이크를 사용합니다.",
   "@recognizePermissionMessage": {
     "description": "Explanation when microphone permission was denied"
   },
@@ -10463,11 +10463,11 @@
   "@recognizePermissionAllow": {
     "description": "Button that asks for microphone permission again"
   },
-  "recognizePlay": "Mosix에서 재생",
+  "recognizePlay": "Audenic에서 재생",
   "@recognizePlay": {
     "description": "Button that plays the identified song from the downloads or library"
   },
-  "recognizeSearch": "Mosix에서 검색",
+  "recognizeSearch": "Audenic에서 검색",
   "@recognizeSearch": {
     "description": "Button that searches for the identified song when it is not in the library"
   },
@@ -10544,7 +10544,7 @@
   },
   "reorganizeLibraryScanning": "Checking your files…",
   "@reorganizeLibraryScanning": {
-    "description": "Shown while Mosix works out which downloaded files need to move"
+    "description": "Shown while Audenic works out which downloaded files need to move"
   },
   "reorganizeLibraryBusy": "Wait for active downloads to finish before reorganizing files",
   "@reorganizeLibraryBusy": {
@@ -10554,7 +10554,7 @@
   "@reorganizeLibraryNothingTitle": {
     "description": "Dialog title when every downloaded file already follows the rules"
   },
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{There are no tracks in your download folder to reorganize. Files Mosix did not download are included once the folder is added and scanned in Local Library.} =1{The track in your download folder already follows the current rules.} other{All {count} tracks in your download folder already follow the current rules.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{There are no tracks in your download folder to reorganize. Files Audenic did not download are included once the folder is added and scanned in Local Library.} =1{The track in your download folder already follows the current rules.} other{All {count} tracks in your download folder already follow the current rules.}}",
   "@reorganizeLibraryNothingMessage": {
     "description": "Dialog message when there is nothing to move",
     "placeholders": {
@@ -10625,15 +10625,15 @@
       }
     }
   },
-  "reorganizeLibraryScanHint": "Files Mosix did not download are only included after their folder is added and scanned in Local Library.",
+  "reorganizeLibraryScanHint": "Files Audenic did not download are only included after their folder is added and scanned in Local Library.",
   "@reorganizeLibraryScanHint": {
     "description": "Hint in the reorganize confirmation dialog about which files are covered"
   },
-  "reorganizeLibraryKeepsPlaylistFolders": "Your folder rule uses the playlist name, which Mosix doesn't keep for past downloads, so files stay in their current folder and are only renamed.",
+  "reorganizeLibraryKeepsPlaylistFolders": "Your folder rule uses the playlist name, which Audenic doesn't keep for past downloads, so files stay in their current folder and are only renamed.",
   "@reorganizeLibraryKeepsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when the folder rule depends on the playlist"
   },
-  "reorganizeLibraryDropsPlaylistFolders": "Mosix doesn't keep which playlist a past download came from, so tracks inside playlist folders will be moved out of them.",
+  "reorganizeLibraryDropsPlaylistFolders": "Audenic doesn't keep which playlist a past download came from, so tracks inside playlist folders will be moved out of them.",
   "@reorganizeLibraryDropsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when playlist folders are enabled"
   },
@@ -10685,7 +10685,7 @@
       }
     }
   },
-  "onboardingWelcomeTitle": "Mosix에\n잘 오셨습니다",
+  "onboardingWelcomeTitle": "Audenic에\n잘 오셨습니다",
   "onboardingWelcomeMessage": "음악을 들을 준비를 해 볼까요?",
   "onboardingLanguageTitle": "언어를 선택하세요",
   "onboardingLanguageMessage": "나중에 설정에서 바꿀 수 있습니다.",
@@ -10717,7 +10717,7 @@
   "onboardingLookMessage": "색상을 고르면 앱 전체가 바뀝니다.",
   "onboardingReadyTitle": "언제든지\n시작하세요",
   "onboardingReadyMessage": "모든 준비가 끝났습니다.",
-  "onboardingOpenApp": "Mosix 열기",
+  "onboardingOpenApp": "Audenic 열기",
   "onboardingSkip": "건너뛰기",
   "onboardingFolderChange": "변경",
   "onboardingFolderDropHint": "이 창에 폴더를 끌어다 놓아도 됩니다.",
@@ -10805,7 +10805,7 @@
   "listeningStatsRewindHint": "한 해를 이야기로 재생해 보세요",
   "listeningStatsRecordShort": "이 기기에만 저장됩니다. 30초가 지나면 한 번으로 계산됩니다.",
   "linkPairFindTitle": "다른 기기를\n찾아보세요",
-  "linkPairFindMessage": "같은 로컬 네트워크에 있는 두 기기에서 Mosix를 여세요.",
+  "linkPairFindMessage": "같은 로컬 네트워크에 있는 두 기기에서 Audenic를 여세요.",
   "linkPairTapDevice": "연결할 기기를 탭하세요.",
   "linkPairFailedTitle": "연결하지\n못했습니다",
   "linkPairAskingTitle": "잠시만\n기다리세요",
@@ -10827,7 +10827,7 @@
   "linkDeviceKindComputer": "컴퓨터",
   "linkDeviceKindPhone": "휴대폰",
   "linkErrorCodeExpired": "이 코드는 더 이상 쓸 수 없습니다. 다른 기기에서 새 코드를 표시한 다음 스캔하세요.",
-  "linkErrorHostOutdated": "페어링하려면 다른 기기에 최신 버전의 Mosix가 필요합니다. 그 기기에서 업데이트한 다음 다시 시도하세요.",
+  "linkErrorHostOutdated": "페어링하려면 다른 기기에 최신 버전의 Audenic가 필요합니다. 그 기기에서 업데이트한 다음 다시 시도하세요.",
   "linkPairCompareAsking": "{name}에 요청하는 중...",
   "linkPairCompareMatch": "코드가 같습니다",
   "linkPairCompareMessage": "{name}에도 이 코드가 표시되는지 확인한 다음, 그 기기에서 이 휴대폰을 허용하세요.",
@@ -10841,9 +10841,9 @@
   "linkPlayTogether": "함께 재생",
   "linkScanCode": "코드 스캔",
   "linkScanFailed": "스캐너를 열지 못했습니다. 다시 시도하거나 PIN으로 페어링하세요.",
-  "linkScanPermission": "Mosix에서 카메라를 사용할 수 없습니다. 시스템 설정에서 허용하거나 PIN으로 페어링하세요.",
-  "linkScanUnknown": "페어링 코드가 아니거나 다른 버전의 Mosix에서 만든 코드입니다.",
-  "linkScanHint": "다른 기기의 Mosix에 표시된 코드에 카메라를 맞추세요",
+  "linkScanPermission": "Audenic에서 카메라를 사용할 수 없습니다. 시스템 설정에서 허용하거나 PIN으로 페어링하세요.",
+  "linkScanUnknown": "페어링 코드가 아니거나 다른 버전의 Audenic에서 만든 코드입니다.",
+  "linkScanHint": "다른 기기의 Audenic에 표시된 코드에 카메라를 맞추세요",
   "upNextSongCount": "{count}곡",
   "upNextEndsAt": "{songs}, {time}에 종료",
   "upNextStopsAt": "{songs}, {time}에 정지",
@@ -10893,7 +10893,7 @@
   "songFewerNumbers": "수치 줄이기",
   "songSavePicture": "그림 저장",
   "songCompare": "비교",
-  "songLyricsLookHint": "Mosix가 온라인에서 찾을 수 있습니다.",
+  "songLyricsLookHint": "Audenic가 온라인에서 찾을 수 있습니다.",
   "songLyricsLook": "온라인에서 찾기",
   "songLooking": "찾는 중…",
   "songNoWords": "이 노래에는 가사가 없습니다.",
@@ -10938,8 +10938,8 @@
   "linkDeviceWhyTogether": "함께 재생하는 중",
   "linkDeviceMoveWaiting": "재생이 시작되기를 기다리는 중",
   "linkDeviceMoveNoAnswer": "{name}에서 응답이 없어 재생을 옮기지 않았습니다.",
-  "linkDeviceMoveRefused": "{name}에서 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkDeviceMoveSourceRefused": "{name}에서 음악을 옮기는 것을 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
+  "linkDeviceMoveRefused": "{name}에서 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkDeviceMoveSourceRefused": "{name}에서 음악을 옮기는 것을 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
   "linkDeviceMoveLocked": "{name}의 대기열이 잠겨 있어 아무것도 옮기지 않았습니다.",
   "linkDeviceMoveAway": "{name}에 지금 연결되어 있지 않습니다.",
   "linkDeviceTakesOver": "{name}의 재생을 이어받습니다",
@@ -10953,17 +10953,17 @@
   "linkPlayTogetherLater": "늦게",
   "linkPlayTogetherTimingHint": "블루투스를 쓸 때처럼 이 휴대폰의 소리가 늦게 들리면 앞당기세요",
   "linkPlayTogetherFailed": "{name}에서 함께 재생할 수 없습니다",
-  "linkPlayTogetherNeedsUpdate": "함께 재생하려면 {name}의 Mosix를 업데이트하세요",
-  "linkRefusedPlayer": "{name}에서 이 기기의 플레이어 제어를 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedCatalog": "{name}에서 이 기기의 라이브러리 탐색을 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedStream": "{name}에서 이 기기의 노래 재생을 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedTransfers": "{name}에서 이 기기의 노래 복사를 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedCollections": "{name}에서 이 기기와의 재생목록, 좋아요 표시한 음악, 기록 동기화를 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedSettings": "{name}에서 이 기기와의 설정 동기화를 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedFiles": "{name}에서 이 기기의 파일 변경 및 삭제를 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedOther": "{name}에서 이 기기의 해당 작업을 허용하지 않습니다. {name}의 Mosix Link에서 허용할 수 있습니다.",
-  "linkRefusedHereTransfers": "이 기기는 {name}에서 노래를 복사해 오는 것을 허용하지 않습니다. Mosix Link의 {name} 페이지에서 허용할 수 있습니다.",
-  "linkRefusedHereOther": "이 기기는 {name}의 해당 작업을 허용하지 않습니다. Mosix Link의 {name} 페이지에서 허용할 수 있습니다.",
+  "linkPlayTogetherNeedsUpdate": "함께 재생하려면 {name}의 Audenic를 업데이트하세요",
+  "linkRefusedPlayer": "{name}에서 이 기기의 플레이어 제어를 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedCatalog": "{name}에서 이 기기의 라이브러리 탐색을 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedStream": "{name}에서 이 기기의 노래 재생을 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedTransfers": "{name}에서 이 기기의 노래 복사를 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedCollections": "{name}에서 이 기기와의 재생목록, 좋아요 표시한 음악, 기록 동기화를 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedSettings": "{name}에서 이 기기와의 설정 동기화를 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedFiles": "{name}에서 이 기기의 파일 변경 및 삭제를 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedOther": "{name}에서 이 기기의 해당 작업을 허용하지 않습니다. {name}의 Audenic Link에서 허용할 수 있습니다.",
+  "linkRefusedHereTransfers": "이 기기는 {name}에서 노래를 복사해 오는 것을 허용하지 않습니다. Audenic Link의 {name} 페이지에서 허용할 수 있습니다.",
+  "linkRefusedHereOther": "이 기기는 {name}의 해당 작업을 허용하지 않습니다. Audenic Link의 {name} 페이지에서 허용할 수 있습니다.",
   "linkKeepOnPhone": "이 휴대폰에 항상 저장",
   "linkKeepOnPhoneStop": "이 휴대폰에 저장 그만하기",
   "linkKeptOnPhone": "이 휴대폰에 저장됨",
@@ -10973,7 +10973,7 @@
   "homeSectionAboutLink": "다른 기기가 이 기기에 연결되어 있는 동안 표시됩니다",
   "linkPermissionsIntro": "{name}에서 여기에 할 수 있는 작업입니다. 변경 사항은 연결된 상태에서도 바로 적용됩니다.",
   "linkPermissionsLimited": "제한된 접근",
-  "linkPermissionsSubsonicOnly": "서브소닉 앱은 여기에 있는 음악에만 접근할 수 있습니다. 플레이어 제어, 노래 복사, 동기화는 Mosix 앱에서만 할 수 있습니다.",
+  "linkPermissionsSubsonicOnly": "서브소닉 앱은 여기에 있는 음악에만 접근할 수 있습니다. 플레이어 제어, 노래 복사, 동기화는 Audenic 앱에서만 할 수 있습니다.",
   "linkPermissionsSectionPlayback": "재생",
   "linkPermissionsSectionLibrary": "라이브러리",
   "linkPermissionsSectionSync": "동기화",
@@ -11001,7 +11001,7 @@
   "linkPermissionNeeds": "먼저 '{name}' 권한을 켜세요",
   "linkComputerPermissionsTitle": "{name}에 허용할 작업",
   "linkComputerPermissionsSubtitle": "이 휴대폰에서 허용할 작업을 선택하세요",
-  "linkComputerPermissionsIntro": "{name}에서 이 휴대폰에 할 수 있는 작업입니다. 변경 사항은 연결된 상태에서도 바로 적용됩니다. Mosix Link 페이지의 설정도 계속 적용됩니다.",
+  "linkComputerPermissionsIntro": "{name}에서 이 휴대폰에 할 수 있는 작업입니다. 변경 사항은 연결된 상태에서도 바로 적용됩니다. Audenic Link 페이지의 설정도 계속 적용됩니다.",
   "linkComputerPermissionsSectionSongs": "이 휴대폰의 노래",
   "linkComputerPermissionsUnreadable": "{name}의 권한 설정을 읽을 수 없어 이 휴대폰에서 아무 작업도 허용되지 않습니다. 아래에서 다시 설정하세요.",
   "linkComputerPermissionsNotSaved": "변경 사항을 저장하지 못했습니다. {name}의 권한은 이전과 같습니다.",
@@ -11020,7 +11020,7 @@
   "linkComputerPermissionTransfersSubtitle": "{name}의 노래를 이 휴대폰에 저장하고, 보내온 링크를 엽니다",
   "linkComputerPermissionCollectionsSubtitle": "재생목록, 좋아요 표시한 음악, 좋아하는 아티스트, 청취 기록을 이 휴대폰과 {name}에서 똑같이 유지합니다",
   "linkComputerPermissionSettingsSubtitle": "이름, 사진, 사운드 및 앱 설정을 이 휴대폰과 {name}에서 똑같이 유지합니다",
-  "linkDesktopPairScan": "또는 페어링할 휴대폰의 Mosix Link에서 '코드 스캔'을 탭하세요.",
+  "linkDesktopPairScan": "또는 페어링할 휴대폰의 Audenic Link에서 '코드 스캔'을 탭하세요.",
   "linkDesktopPairQrLabel": "스캔할 페어링 코드",
   "linkPhoneQueueChanged": "{name}의 대기열이 변경되었습니다. 다시 시도하세요.",
   "linkPhoneNoAnswer": "{name}에서 아직 응답이 없습니다",
@@ -11037,7 +11037,7 @@
   "linkCompressUploadsTitle": "무손실 노래를 작은 용량으로 보내기",
   "linkCompressUploadsSubtitle": "FLAC, ALAC, WAV, AIFF 노래를 AAC 256 kbps로 변환해 컴퓨터로 보냅니다. 음질은 조금 낮아지지만 파일 크기와 데이터 사용량이 줄어듭니다. 이 휴대폰에서 변환하는 동안 노래가 늦게 시작될 수 있습니다",
   "linkShowComputerSongsTitle": "페어링된 기기의 노래 표시",
-  "linkShowComputerSongsSubtitle": "끄면 Mosix Link 연결을 끊지 않고 페어링된 기기의 노래를 숨깁니다. 이 휴대폰에 저장된 노래는 라이브러리에 남습니다.",
+  "linkShowComputerSongsSubtitle": "끄면 Audenic Link 연결을 끊지 않고 페어링된 기기의 노래를 숨깁니다. 이 휴대폰에 저장된 노래는 라이브러리에 남습니다.",
   "linkHideDisconnectedTitle": "연결되지 않았을 때 노래 숨기기",
   "linkHideDisconnectedSubtitle": "페어링된 기기의 노래는 연결되지 않은 동안 라이브러리에서 사라지고, 연결되면 다시 나타납니다",
   "linkSyncLibraryTitle": "재생목록 및 즐겨찾기 동기화",
@@ -11061,13 +11061,13 @@
   "dlnaLinkSubtitle": "컴퓨터나 휴대폰에 연결하거나 다운로드한 음악을 TV와 공유합니다",
   "linkPhoneHostSection": "이 휴대폰 공유",
   "linkPhoneHostTitle": "다른 휴대폰과의 공유",
-  "linkPhoneHostSubtitle": "Mosix가 열려 있거나 재생 중일 때 다른 휴대폰에서 내 노래를 탐색하고 재생할 수 있습니다",
+  "linkPhoneHostSubtitle": "Audenic가 열려 있거나 재생 중일 때 다른 휴대폰에서 내 노래를 탐색하고 재생할 수 있습니다",
   "linkPhoneHostAndroidSubtitle": "이 휴대폰의 화면이 꺼져 있어도 페어링된 휴대폰에서 내 노래를 탐색하고 재생할 수 있습니다",
   "linkPhoneHostActive": "다른 휴대폰과 공유 중",
   "linkPhoneHostNameHint": "다른 휴대폰에서 이 휴대폰을 찾으면 이 이름으로 표시됩니다",
   "linkPhoneHostSecurityCodeHint": "페어링할 때 다른 휴대폰에도 같은 코드가 표시됩니다",
   "linkPhoneHostPairSubtitle": "다른 휴대폰에 입력할 코드를 표시합니다",
-  "linkPhoneHostPairInstructions": "다른 휴대폰에서 Mosix를 열고 이 휴대폰을 선택한 다음 이 코드를 입력하세요.",
+  "linkPhoneHostPairInstructions": "다른 휴대폰에서 Audenic를 열고 이 휴대폰을 선택한 다음 이 코드를 입력하세요.",
   "linkPhoneHostPairCheckCode": "다른 휴대폰에 표시된 보안 코드가 {code}인지 확인하세요.",
   "linkPhoneHostRevokeMessage": "이 휴대폰에 다시 연결하려면 다시 페어링해야 합니다.",
   "linkMetadataUpdateTitle": "메타데이터 업데이트",
@@ -11099,7 +11099,7 @@
   "linkPublicUrlError": "https://로 시작하고 호스트 이름 뒤에 아무것도 없는 주소를 입력하세요.",
   "linkStateConnectedInternet": "인터넷을 통해 연결됨",
   "linkPublicIdentityTitle": "공개 주소가 다른 기기로 연결됨",
-  "linkPublicIdentityMessage": "이제 {name}의 공개 주소에서 다른 기기가 응답하므로 Mosix가 홈 네트워크를 사용합니다. 주소를 변경하거나 제거하세요.",
+  "linkPublicIdentityMessage": "이제 {name}의 공개 주소에서 다른 기기가 응답하므로 Audenic가 홈 네트워크를 사용합니다. 주소를 변경하거나 제거하세요.",
   "linkPublicUrlChange": "주소 변경",
   "linkDesktopTrustNetworkTitle": "이 네트워크 신뢰",
   "linkDesktopTrustNetworkSubtitle": "이 네트워크의 새 휴대폰은 PIN이나 확인 없이 페어링됩니다. 이 설정을 켤 때 컴퓨터가 연결되어 있던 네트워크만 신뢰하며, 다른 네트워크에서는 확인을 요청합니다. 다른 네트워크를 신뢰하려면 이 설정을 껐다가 다시 켜세요.",
@@ -11202,7 +11202,7 @@
   "downloadFromAdd": "확장 기능 추가",
   "downloadFromAll": "모든 확장 기능",
   "settingsPodcastNotice": "새 에피소드",
-  "noticeVersionOut": "Mosix {version} 출시",
+  "noticeVersionOut": "Audenic {version} 출시",
   "noticeVersionText": "열어서 바뀐 점 확인하기",
   "noticeVersionSkip": "이 버전 건너뛰기",
   "noticeNewEpisode": "새 에피소드",
@@ -11225,7 +11225,7 @@
   "outsideNotices": "알림 받을 항목",
   "outsideNoticeDownloads": "완료된 다운로드",
   "outsideNoticeLibrary": "라이브러리의 새 노래",
-  "outsideNoticeVersions": "Mosix 새 버전",
+  "outsideNoticeVersions": "Audenic 새 버전",
   "outsideNoticeVersionsOff": "먼저 ‘{setting}’을(를) 켜세요",
   "outsideWidgets": "위젯",
   "outsideDownloadsWidget": "다운로드 위젯 설정",
@@ -11246,33 +11246,33 @@
   "updateStoppedAnew": "끝까지 받지 못했습니다. 다음에는 처음부터 다시 받습니다.",
   "updateReadyTitle": "설치할 준비가 되었습니다",
   "updateReadyAndroid": "Android가 한 번 더 물어봅니다. 노래, 재생목록, 설정은 그대로 유지됩니다.",
-  "updateReadyComputer": "Mosix가 잠시 닫혔다가 다시 열립니다. 노래, 재생목록, 설정은 그대로 유지됩니다.",
-  "updateReadyMac": "Mosix가 닫히고 새 버전이 별도의 창에 표시됩니다. 그 창에서 응용 프로그램으로 드래그한 다음 Mosix를 다시 여세요.",
+  "updateReadyComputer": "Audenic가 잠시 닫혔다가 다시 열립니다. 노래, 재생목록, 설정은 그대로 유지됩니다.",
+  "updateReadyMac": "Audenic가 닫히고 새 버전이 별도의 창에 표시됩니다. 그 창에서 응용 프로그램으로 드래그한 다음 Audenic를 다시 여세요.",
   "updateCloseAndInstall": "닫고 설치",
   "updateNotInstalled": "설치가 시작되지 않았습니다. 다시 시도해 보세요.",
   "updateCatchUpTitle": "따라잡을 시간입니다",
-  "updateCatchUpText": "{count, plural, other{Mosix {current}은 더 이상 지원되지 않습니다. 업데이트 한 번으로 {count}개 버전을 건너뛰며, 노래와 재생목록은 그대로 유지됩니다.}}",
+  "updateCatchUpText": "{count, plural, other{Audenic {current}은 더 이상 지원되지 않습니다. 업데이트 한 번으로 {count}개 버전을 건너뛰며, 노래와 재생목록은 그대로 유지됩니다.}}",
   "updateNewIn": "{version}의 새로운 점",
   "updateMissed": "그동안 놓친 변경 사항",
   "updateMore": "더 보기",
   "folderLostTitle": "폴더에 접근할 수 없습니다",
-  "folderLostText": "Mosix가 더 이상 {folder}에 저장할 수 없습니다. 폴더를 다시 선택하거나 Mosix의 폴더를 사용하세요.",
+  "folderLostText": "Audenic가 더 이상 {folder}에 저장할 수 없습니다. 폴더를 다시 선택하거나 Audenic의 폴더를 사용하세요.",
   "folderChoose": "폴더 선택",
-  "folderLetChoose": "Mosix에 맡기기",
+  "folderLetChoose": "Audenic에 맡기기",
   "folderBackTitle": "다시 제자리로",
   "folderBackText": "다운로드는 {folder}에 저장됩니다.",
   "folderAgainTitle": "폴더를 한 번 더 선택하세요",
-  "folderAgainText": "Mosix가 사용할 폴더를 Android에 직접 알려 주어야 합니다. 음악 폴더를 한 번만 선택하면 다운로드가 계속 작동합니다.",
+  "folderAgainText": "Audenic가 사용할 폴더를 Android에 직접 알려 주어야 합니다. 음악 폴더를 한 번만 선택하면 다운로드가 계속 작동합니다.",
   "folderAgainDone": "다 됐습니다",
   "announcementGotIt": "확인",
   "verificationTitle": "브라우저에서 마무리하세요",
-  "verificationText": "{extension}에서 로봇이 아닌지 확인하려고 합니다. 페이지가 브라우저에 열려 있으며, Mosix는 여기서 기다립니다.",
+  "verificationText": "{extension}에서 로봇이 아닌지 확인하려고 합니다. 페이지가 브라우저에 열려 있으며, Audenic는 여기서 기다립니다.",
   "verificationTextClosed": "{extension}에서 로봇이 아닌지 확인하려고 합니다. 페이지가 자동으로 열리지 않았으니 여기서 열거나 링크를 복사하세요.",
   "verificationPaste": "브라우저의 응답 붙여넣기",
   "verificationOpen": "페이지 열기",
   "verificationAgain": "페이지 다시 열기",
   "verificationDoneTitle": "확인되었습니다",
-  "verificationDoneText": "Mosix가 알아서 계속합니다.",
+  "verificationDoneText": "Audenic가 알아서 계속합니다.",
   "batchAllDone": "모두 완료",
   "batchRunInBackground": "백그라운드에서 계속",
   "updateInstall": "설치",
@@ -11287,7 +11287,7 @@
   "outputUsbDacHint": "Android의 비트 퍼펙트 믹서 모드: 리샘플링도 믹싱도 없음",
   "outputUsbDacNeedsAndroid": "Android 14 이상이 필요합니다",
   "outputUsbDirect": "USB DAC, 직접",
-  "outputUsbDirectHint": "Mosix 자체 USB 드라이버: PCM, DoP, 네이티브 DSD",
+  "outputUsbDirectHint": "Audenic 자체 USB 드라이버: PCM, DoP, 네이티브 DSD",
   "outputHiResPlayer": "Hi-Res 플레이어",
   "outputHiResPlayerHint": "AAudio, 곡마다 고유한 샘플레이트로 열림",
   "outputConnected": "{name} 연결됨",
@@ -11371,16 +11371,16 @@
   "lockPlayerWhilePaused": "일시정지 중에도 표시",
   "lockPlayerSwipe": "밀어서 곡 넘기기",
   "lockPlayerUnlock": "잠금 해제",
-  "lockPlayerAllowTitle": "Mosix를 잠금 화면에 표시할까요?",
-  "lockPlayerAllowMessage": "Android에서 '다른 앱 위에 표시' 권한이 필요합니다. 다음 페이지에서 Mosix를 찾아 켜 주세요. 이 플레이어에만 사용합니다.",
+  "lockPlayerAllowTitle": "Audenic를 잠금 화면에 표시할까요?",
+  "lockPlayerAllowMessage": "Android에서 '다른 앱 위에 표시' 권한이 필요합니다. 다음 페이지에서 Audenic를 찾아 켜 주세요. 이 플레이어에만 사용합니다.",
   "lockPlayerNotAllowed": "권한 필요",
-  "lockPlayerNotAllowedMessage": "Mosix의 '다른 앱 위에 표시'를 켜 주세요. 그 전에는 잠금 화면에 나타나지 않습니다.",
+  "lockPlayerNotAllowedMessage": "Audenic의 '다른 앱 위에 표시'를 켜 주세요. 그 전에는 잠금 화면에 나타나지 않습니다.",
   "lockPlayerMaker": "나타나지 않나요?",
   "lockPlayerMakerAllow": "'잠금 화면에 표시' 허용",
   "lockPlayerMakerAllowSubtitle": "이 휴대전화에는 권한이 하나 더 있습니다. 앱 권한에서 찾을 수 있습니다",
   "lockPlayerIdleTitle": "대기 화면",
   "lockPlayerIdleSubtitle": "컴퓨터를 쓰지 않는 동안 재생 중인 곡 표시",
   "lockPlayerIdleShow": "컴퓨터를 쓰지 않을 때 표시",
-  "lockPlayerIdleShowSubtitle": "Mosix 창에서 곡이 재생되는 동안 표시됩니다. 움직이면 닫힙니다.",
+  "lockPlayerIdleShowSubtitle": "Audenic 창에서 곡이 재생되는 동안 표시됩니다. 움직이면 닫힙니다.",
   "lockPlayerIdleAfter": "표시까지 걸리는 시간"
 }

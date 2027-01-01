@@ -139,7 +139,7 @@
   "queueAutoMix": "Автомікс",
   "homeRecentlyPlayed": "Нещодавно прослухані",
   "@homeRecentlyPlayed": {
-    "description": "Mosix Home: heading of the shelf of what was played lately"
+    "description": "Audenic Home: heading of the shelf of what was played lately"
   },
   "searchResults": "Результати пошуку",
   "@searchResults": {
@@ -147,11 +147,11 @@
   },
   "homeTopPicks": "Найкраще для Вас",
   "@homeTopPicks": {
-    "description": "Mosix Home: heading of the first shelf, the day's mixes shown as banners"
+    "description": "Audenic Home: heading of the first shelf, the day's mixes shown as banners"
   },
   "homeMadeForYou": "Створено для Вас",
   "@homeMadeForYou": {
-    "description": "Mosix Home: small label on a mix banner"
+    "description": "Audenic Home: small label on a mix banner"
   },
   "snackbarPlaybackFormatUnsupported": "Не вдається відтворити цей формат на цьому пристрої: {format}",
   "@snackbarPlaybackFormatUnsupported": {
@@ -174,7 +174,7 @@
   "audioInfoBitPerfectUnverified": "Не підтверджено",
   "audioInfoBitPerfectProcessed": "Ні, обробка звуку активна",
   "audioInfoBluetoothUnavailable": "Недоступно для цього додатка",
-  "audioInfoBluetoothUnavailableHint": "Android може показувати активний кодек у налаштуваннях Bluetooth, але не передавати ці дані в Mosix. Цей параметр не залежить від формату файлу самої пісні.",
+  "audioInfoBluetoothUnavailableHint": "Android може показувати активний кодек у налаштуваннях Bluetooth, але не передавати ці дані в Audenic. Цей параметр не залежить від формату файлу самої пісні.",
   "audioAnalysisFileBitrate": "Середній Бітрейт файлу",
   "audioAnalysisFileBitrateHint": "Враховує теги та службові дані контейнера. Може відрізнятися від швидкості потоку самого аудіо й не є швидкістю потоку Bluetooth.",
   "desktopShortcutForward": "Вперед",
@@ -192,7 +192,7 @@
   "lastfmDisconnect": "Від’єднати Last.fm",
   "lastfmConnectionError": "Не вдалося зв’язатися з Last.fm. Збережені прослуховування будуть надіслані повторно автоматично.",
   "lastfmStorageError": "Не вдалося зберегти налаштування Last.fm. Перевірте доступ до захищеного сховища цього пристрою та спробуйте ще раз.",
-  "lastfmAuthorizationPending": "Доступ іще не підтверджено. Завершіть авторизацію Mosix у браузері.",
+  "lastfmAuthorizationPending": "Доступ іще не підтверджено. Завершіть авторизацію Audenic у браузері.",
   "lastfmAuthorizationExpired": "Термін дії цього запиту на під’єднання минув. Під’єднайтеся знову, щоб продовжити.",
   "lastfmReauthenticate": "Термін дії вашого під’єднання до Last.fm минув. Під’єднайтеся знову, щоб відновити відстеження прослуховувань.",
   "lastfmUnavailable": "Сервіс Last.fm недоступний у цій збірці.",
@@ -366,7 +366,7 @@
   "@linkFileJobsView": {
     "description": "Snackbar action that opens the file changes list to see which songs failed"
   },
-  "linkFileJobsUnsupported": "Оновіть Mosix на комп’ютері, щоб керувати його музичними файлами з цього телефона.",
+  "linkFileJobsUnsupported": "Оновіть Audenic на комп’ютері, щоб керувати його музичними файлами з цього телефона.",
   "linkFileSelectionOneDevice": "Вибирайте пісні лише з одного підключеного комп’ютера за раз (до 100 пісень).",
   "linkFileJobProgress": "{finished} з {total} {total, plural, =1{пісні} one{пісні} few{пісень} many{пісень} other{пісень}}",
   "@linkFileJobProgress": {
@@ -481,7 +481,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "Доступ до локальної мережі заборонено. Дозвольте доступ до пристроїв поблизу для Mosix в налаштуваннях додатка Android, а потім спробуйте знову.",
+  "networkErrorLocalPermission": "Доступ до локальної мережі заборонено. Дозвольте доступ до пристроїв поблизу для Audenic в налаштуваннях додатка Android, а потім спробуйте знову.",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -590,7 +590,7 @@
   "usbBitPerfectDescription": "Зберігає точність джерела на сумісних виходах. Виберіть нижче прямий USB або ексклюзивний AAudio; в іншому випадку для виходу Android USB потрібен Android 14 або пізніша версія. Застосовується з наступного треку, без автомікшування або нормалізації. Системна гучність може не керувати прямим USB.",
   "usbHardwareVolume": "Апаратна гучність ЦАП",
   "usbVolumeWarningTitle": "Перевірте гучність прослуховування",
-  "usbVolumeWarning": "Пряме відтворення аудіо через USB може бути набагато гучнішим за звичайне, і кнопки гучності телефону можуть не керувати ним. Зменште гучність ЦАП або підсилювача перед початком роботи. Якщо підтримується, Mosix встановлює ЦАП максимум на −40 дБ під час підключення; це не гарантує безпечного рівня прослуховування на кожному підсилювачі чи навушниках.",
+  "usbVolumeWarning": "Пряме відтворення аудіо через USB може бути набагато гучнішим за звичайне, і кнопки гучності телефону можуть не керувати ним. Зменште гучність ЦАП або підсилювача перед початком роботи. Якщо підтримується, Audenic встановлює ЦАП максимум на −40 дБ під час підключення; це не гарантує безпечного рівня прослуховування на кожному підсилювачі чи навушниках.",
   "usbVolumeAccept": "Я розумію",
   "usbVolumeUnavailable": "Відтворення призупинено, оскільки цей ЦАП не має перевіреного апаратного керування гучністю. Зменште гучність ЦАП або підсилювача, потім за потреби увімкніть вихід з фіксованою гучністю та виберіть доріжку ще раз.",
   "usbFixedVolume": "Дозволити вихід USB з фіксованою гучністю",
@@ -602,8 +602,8 @@
   "exclusiveOutputWindows": "Ексклюзивний режим WASAPI",
   "exclusiveOutputMacos": "Ексклюзивний доступ (режим захоплення)",
   "exclusiveOutputLinux": "Прямий вивід ALSA",
-  "exclusiveOutputDescriptionWindows": "Обхід системного мікшера Windows для виведення звуку з оригінальною частотою дискретизації та розрядністю кожного треку. Інші додатки не зможуть відтворювати звуки, поки Mosix утримує пристрій. У цьому режимі вимкнено AutoMix та попереднє прослуховування. Для точного відтворення bit-perfect установіть гучність на 100%, а також вимкніть еквалайзер і нормалізацію.",
-  "exclusiveOutputDescriptionMacos": "Захоплює аудіопристрій лише для Mosix та перемикає його на частоту дискретизації й розрядність кожного треку без передискретизації в Core Audio. Інші програми не відтворюватимуть звук, поки Mosix займає пристрій. Функції AutoMix та перегляд вимкнені. Для виводу bit-perfect залиште гучність на 100% і вимкніть еквалайзер та нормалізацію.",
+  "exclusiveOutputDescriptionWindows": "Обхід системного мікшера Windows для виведення звуку з оригінальною частотою дискретизації та розрядністю кожного треку. Інші додатки не зможуть відтворювати звуки, поки Audenic утримує пристрій. У цьому режимі вимкнено AutoMix та попереднє прослуховування. Для точного відтворення bit-perfect установіть гучність на 100%, а також вимкніть еквалайзер і нормалізацію.",
+  "exclusiveOutputDescriptionMacos": "Захоплює аудіопристрій лише для Audenic та перемикає його на частоту дискретизації й розрядність кожного треку без передискретизації в Core Audio. Інші програми не відтворюватимуть звук, поки Audenic займає пристрій. Функції AutoMix та перегляд вимкнені. Для виводу bit-perfect залиште гучність на 100% і вимкніть еквалайзер та нормалізацію.",
   "exclusiveOutputDescriptionLinux": "Пряме відтворення на апаратний пристрій ALSA в обхід PipeWire або PulseAudio, завдяки чому звук виводиться з оригінальною частотою дискретизації та розрядністю кожного треку. Пристрій має бути вільним: звуковий сервер звільняє неактивну карту за кілька секунд, або ж можна перевести її профіль у стан «Вимкнено». У цьому режимі вимкнено AutoMix та попереднє прослуховування.",
   "exclusiveOutputPending": "Займає пристрій, коли відтворюється трек.",
   "exclusiveOutputActive": "Відтворення в ексклюзивному режимі.",
@@ -628,7 +628,7 @@
   "cacheMotionArtworkDesc": "Відеоальбоми зберігаються разом із завантаженнями. Після їх видалення ваші музичні файли та статичні обкладинки залишаться.",
   "nowPlayingVolume": "Гучність",
   "@nowPlayingVolume": {
-    "description": "System volume control label in the Mosix player"
+    "description": "System volume control label in the Audenic player"
   },
   "appearanceStyle": "Стиль програми",
   "appearanceAccentRed": "Червоний (за замовчуванням)",
@@ -640,14 +640,14 @@
   "appearanceAccentPink": "Рожевий",
   "appearanceGlassClarity": "Прозорість скла",
   "appearanceGlassOutlines": "Скляні обводи",
-  "appearanceGlassOutlinesSubtitle": "Показувати декоративні краї навколо скла Mosix. Вимкнення цієї функції зберігає розмиття та заломлення.",
-  "appearanceGlassClaritySubtitle": "Налаштуйте прозорість меню та навігації Mosix. Контрастність тексту зберігається.",
+  "appearanceGlassOutlinesSubtitle": "Показувати декоративні краї навколо скла Audenic. Вимкнення цієї функції зберігає розмиття та заломлення.",
+  "appearanceGlassClaritySubtitle": "Налаштуйте прозорість меню та навігації Audenic. Контрастність тексту зберігається.",
   "appearanceGlassTinted": "Тонований",
   "appearanceGlassClear": "Очистити",
   "appearanceGlassClearPerformance": "Ефект прозорого скла може споживати більше енергії та уповільнювати старіші пристрої. Зменште прозорість, якщо необхідно.",
   "appearanceGlassClarityBlurOff": "Скло на цьому пристрої непрозоре. Увімкніть «{setting}», щоб налаштувати прозорість.",
   "@appearanceGlassClarityBlurOff": {
-    "description": "Shown under the disabled glass clarity slider when the device renders Mosix glass without blur. The placeholder is the name of the force-blur toggle.",
+    "description": "Shown under the disabled glass clarity slider when the device renders Audenic glass without blur. The placeholder is the name of the force-blur toggle.",
     "placeholders": {
       "setting": {
         "type": "String"
@@ -670,7 +670,7 @@
   },
   "@@locale": "uk",
   "@@last_modified": "2026-04-28",
-  "appName": "Mosix",
+  "appName": "Audenic",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -699,7 +699,7 @@
   "settingsPodcastRemovePlayed": "Видаляти завантаження після прослуховування",
   "settingsPodcastRemovePlayedSubtitle": "Видаляти завантажений епізод після того, як ви його прослухаєте",
   "settingsPodcastFolder": "Папка для епізодів",
-  "settingsPodcastFolderApp": "У застосунку, де їх може відтворювати лише Mosix",
+  "settingsPodcastFolderApp": "У застосунку, де їх може відтворювати лише Audenic",
   "settingsPodcastFolderUseApp": "Зберігати нові епізоди в застосунку",
   "settingsPodcastFolderInLibrary": "Ця папка входить до бібліотеки, тому епізоди відображатимуться як пісні. Виберіть папку поза бібліотекою.",
   "settingsPodcastDownloads": "Завантажені епізоди",
@@ -1206,7 +1206,7 @@
   },
   "aboutServiceStatus": "Стан послуг",
   "@aboutServiceStatus": {
-    "description": "Link to the status page of the Mosix online services"
+    "description": "Link to the status page of the Audenic online services"
   },
   "aboutReportIssue": "Повідомити про проблему",
   "@aboutReportIssue": {
@@ -1417,7 +1417,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mosix потребує дозволу на збереження, щоб зберегти завантажені музичні файли.",
+  "setupStorageDescription": "Audenic потребує дозволу на збереження, щоб зберегти завантажені музичні файли.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -1460,7 +1460,7 @@
   "@setupNearbyEnable": {
     "description": "Setup step title and button for the Android Nearby devices permission; Nearby devices is the Android permission name"
   },
-  "setupNearbyDescription": "Mosix Link використовує це для пошуку вашого комп’ютера в тій самій мережі, а мережевому сховищу це необхідно для з’єднання з домашнім сервером.",
+  "setupNearbyDescription": "Audenic Link використовує це для пошуку вашого комп’ютера в тій самій мережі, а мережевому сховищу це необхідно для з’єднання з домашнім сервером.",
   "@setupNearbyDescription": {
     "description": "Setup step explaining why Android's Nearby devices permission is needed"
   },
@@ -1484,17 +1484,17 @@
   "@whatsNewNearbyTitle": {
     "description": "Title of the What's New page that asks for Android's Nearby devices permission; use Android's name for this permission"
   },
-  "whatsNewNearbyDesc": "Тепер Android запитує дозвіл перед тим, як додаток зможе отримати доступ до інших пристроїв у вашій мережі. Програмі Mosix це потрібно для:",
+  "whatsNewNearbyDesc": "Тепер Android запитує дозвіл перед тим, як додаток зможе отримати доступ до інших пристроїв у вашій мережі. Програмі Audenic це потрібно для:",
   "@whatsNewNearbyDesc": {
     "description": "Description on the Nearby devices page of the What's New tour, followed by a list of uses"
   },
   "whatsNewNearbyLinkTitle": "Пошук вашого комп’ютера",
   "@whatsNewNearbyLinkTitle": {
-    "description": "Use of the Nearby devices permission: Mosix Link finds the computer"
+    "description": "Use of the Nearby devices permission: Audenic Link finds the computer"
   },
-  "whatsNewNearbyLinkBody": "Mosix Link шукає ваш комп’ютер у тій самій мережі Wi-Fi та підтримує постійний зв’язок із ним.",
+  "whatsNewNearbyLinkBody": "Audenic Link шукає ваш комп’ютер у тій самій мережі Wi-Fi та підтримує постійний зв’язок із ним.",
   "@whatsNewNearbyLinkBody": {
-    "description": "Explains how Mosix Link uses the Nearby devices permission"
+    "description": "Explains how Audenic Link uses the Nearby devices permission"
   },
   "whatsNewNearbyStorageTitle": "Мережеве сховище",
   "@whatsNewNearbyStorageTitle": {
@@ -1508,11 +1508,11 @@
   "@whatsNewNearbyPrivateTitle": {
     "description": "Reassurance on the Nearby devices page of the What's New tour"
   },
-  "whatsNewNearbyPrivateBody": "Mosix використовує цей дозвіл лише для зв’язку з пристроями у вашій мережі й ніколи не визначає ваше місцеположення.",
+  "whatsNewNearbyPrivateBody": "Audenic використовує цей дозвіл лише для зв’язку з пристроями у вашій мережі й ніколи не визначає ваше місцеположення.",
   "@whatsNewNearbyPrivateBody": {
     "description": "Explains that the Nearby devices permission is not used for location"
   },
-  "whatsNewNearbyRefused": "Доступ заборонено. Mosix Link та мережеве сховище залишатимуться вимкненими, доки ви не дозволите доступ до пристроїв поблизу для Mosix в налаштуваннях Android.",
+  "whatsNewNearbyRefused": "Доступ заборонено. Audenic Link та мережеве сховище залишатимуться вимкненими, доки ви не дозволите доступ до пристроїв поблизу для Audenic в налаштуваннях Android.",
   "@whatsNewNearbyRefused": {
     "description": "Shown on the Nearby devices page of the What's New tour after the permission is refused"
   },
@@ -2164,15 +2164,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "Образ диска відкрито у Finder. Закрийте Mosix, а потім перетягніть Mosix з образу диска теки «Програми» та замініть стару копію.",
+  "updateMacInstallHint": "Образ диска відкрито у Finder. Закрийте Audenic, а потім перетягніть Audenic з образу диска теки «Програми» та замініть стару копію.",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Вийти з Mosix",
+  "updateQuitApp": "Вийти з Audenic",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "Оновлення встановлено. Перезапустіть Mosix, щоб застосувати його.",
+  "updateReadyToRestart": "Оновлення встановлено. Перезапустіть Audenic, щоб застосувати його.",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3469,7 +3469,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Видалити цю теку та її індексовані треки зі Mosix? Аудіофайли на сховищі не будуть видалені.",
+  "libraryRemoveFolderMessage": "Видалити цю теку та її індексовані треки зі Audenic? Аудіофайли на сховищі не будуть видалені.",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -3659,13 +3659,13 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mosix потрібен доступ до сховища для сканування вашої музичної бібліотеки. Надайте дозвіл у налаштуваннях.",
+  "libraryStorageAccessMessage": "Audenic потрібен доступ до сховища для сканування вашої музичної бібліотеки. Надайте дозвіл у налаштуваннях.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
   "librarySourceDownloaded": "Завантажені",
   "@librarySourceDownloaded": {
-    "description": "Badge for tracks downloaded via Mosix"
+    "description": "Badge for tracks downloaded via Audenic"
   },
   "librarySourceLocal": "Локальні",
   "@librarySourceLocal": {
@@ -3817,11 +3817,11 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Ласкаво просимо до Mosix!",
+  "tutorialWelcomeTitle": "Ласкаво просимо до Audenic!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
-  "tutorialWelcomeDesc": "Дізнайтеся, як знаходити музику за допомогою розширень, вибирати потрібну якість і керувати завантаженнями у Mosix.",
+  "tutorialWelcomeDesc": "Дізнайтеся, як знаходити музику за допомогою розширень, вибирати потрібну якість і керувати завантаженнями у Audenic.",
   "@tutorialWelcomeDesc": {
     "description": "Tutorial welcome page description"
   },
@@ -3917,7 +3917,7 @@
   "@tutorialReadyMessage": {
     "description": "Tutorial completion message"
   },
-  "whatsNewIntroTitle": "Mosix {version} вже тут",
+  "whatsNewIntroTitle": "Audenic {version} вже тут",
   "@whatsNewIntroTitle": {
     "description": "First page of the tour shown once after updating; version is like 5.3",
     "placeholders": {
@@ -3927,8 +3927,8 @@
     }
   },
   "whatsNewIntroDesc": "Наше найбільше оновлення! Ось короткий огляд того, що нового.",
-  "whatsNewLinkTitle": "Mosix Link",
-  "whatsNewLinkDesc": "Під'єднайте телефон і комп'ютер до однієї мережі. Mosix Link перебуває на стадії бета-тестування.",
+  "whatsNewLinkTitle": "Audenic Link",
+  "whatsNewLinkDesc": "Під'єднайте телефон і комп'ютер до однієї мережі. Audenic Link перебуває на стадії бета-тестування.",
   "whatsNewLinkPlayTitle": "Слухайте на різних пристроях",
   "whatsNewLinkPlayBody": "Переглядайте бібліотеку комп'ютера з телефона, керуйте відтворенням та переходьте з пристрою на пристрій без втрати поточної позиції.",
   "whatsNewLinkTransferTitle": "Двостороннє перенесення пісень",
@@ -3942,7 +3942,7 @@
   "whatsNewHomeAutoplayTitle": "Розумніше автовідтворення",
   "whatsNewHomeAutoplayBody": "Автовідтворення підлаштовується під вашу поточну сесію та вчиться на основі улюблених треків, списків відтворення і повторів.",
   "whatsNewHomeAnalysisTitle": "Аналіз пісні",
-  "whatsNewHomeAnalysisBody": "Mosix може аналізувати звучання ваших пісень для точнішого підбору схожої музики. Функція вимкнена, поки ви не увімкнете її в Налаштуваннях.",
+  "whatsNewHomeAnalysisBody": "Audenic може аналізувати звучання ваших пісень для точнішого підбору схожої музики. Функція вимкнена, поки ви не увімкнете її в Налаштуваннях.",
   "whatsNewPlayerTitle": "Програвач і тексти пісень",
   "whatsNewPlayerDesc": "Плавне відтворення, та тексти пісень усіма мовами.",
   "whatsNewPlayerGaplessTitle": "Відтворення без пауз",
@@ -5028,7 +5028,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mosix тепер використовує Android Storage Access Framework (SAF) для завантажень. Це виправляє помилки «відмовлено в доступі» на Android 10+.",
+  "safMigrationMessage1": "Audenic тепер використовує Android Storage Access Framework (SAF) для завантажень. Це виправляє помилки «відмовлено в доступі» на Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -5108,7 +5108,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "Цей файл не є дійсною резервною копією Mosix",
+  "backupInvalidFile": "Цей файл не є дійсною резервною копією Audenic",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -5292,9 +5292,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "Автоматична тека",
-  "storageAutomaticDownloadFolder": "Використовує теку Завантаженн/Mosix, якщо вона доступна для запису; в іншому разі: сховище застосунку",
+  "storageAutomaticDownloadFolder": "Використовує теку Завантаженн/Audenic, якщо вона доступна для запису; в іншому разі: сховище застосунку",
   "storageSafRecommended": "Виберіть теку (рекомендовано)",
-  "storageDownloadFolderHint": "У засобі вибору тек Android відкрийте теку Завантаження і виберіть Mosix. Якщо її немає, створіть її за допомогою опції «Нова тека», а потім натисніть «Використовувати цю теку», щоб надати доступ.",
+  "storageDownloadFolderHint": "У засобі вибору тек Android відкрийте теку Завантаження і виберіть Audenic. Якщо її немає, створіть її за допомогою опції «Нова тека», а потім натисніть «Використовувати цю теку», щоб надати доступ.",
   "downloadFolderAccessLostTitle": "Втрачено доступ до теки завантажень",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -6260,7 +6260,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Завантаження Mosix v{version}",
+  "notifDownloadingUpdate": "Завантаження Audenic v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -6288,7 +6288,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mosix v{version} завантажена. Натисніть щоб установити.",
+  "notifUpdateReadyBody": "Audenic v{version} завантажена. Натисніть щоб установити.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -7056,7 +7056,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "Поділіться посиланнями з цих сайтів із Mosix, і це розширення їх обробить.",
+  "extensionCustomUrlHandlingShareHint": "Поділіться посиланнями з цих сайтів із Audenic, і це розширення їх обробить.",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -7266,7 +7266,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Відтворюйте свою музику прямо в Mosix",
+  "libraryBuiltInPreviewPlayerSubtitle": "Відтворюйте свою музику прямо в Audenic",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -7743,27 +7743,27 @@
   },
   "linkDevicesTitle": "Пристрої",
   "@linkDevicesTitle": {
-    "description": "Mosix Link: title and button tooltip of the phone sheet that controls the paired desktop app"
+    "description": "Audenic Link: title and button tooltip of the phone sheet that controls the paired desktop app"
   },
   "linkConnectionConnected": "Під’єднано",
   "@linkConnectionConnected": {
-    "description": "Mosix Link: the phone is connected to the paired desktop"
+    "description": "Audenic Link: the phone is connected to the paired desktop"
   },
   "linkConnectionConnecting": "Під’єднання",
   "@linkConnectionConnecting": {
-    "description": "Mosix Link: the phone is connecting to the paired desktop"
+    "description": "Audenic Link: the phone is connecting to the paired desktop"
   },
   "linkConnectionDisconnected": "Не під’єднано",
   "@linkConnectionDisconnected": {
-    "description": "Mosix Link: the paired desktop cannot be reached"
+    "description": "Audenic Link: the paired desktop cannot be reached"
   },
   "linkThisPhone": "Цей телефон",
   "@linkThisPhone": {
-    "description": "Mosix Link: the phone's own row in the Devices sheet; choosing it plays music here again"
+    "description": "Audenic Link: the phone's own row in the Devices sheet; choosing it plays music here again"
   },
   "linkPlayingOn": "Відтворюється на {name}",
   "@linkPlayingOn": {
-    "description": "Mosix Link: shown in the player while the paired desktop plays in the phone's place",
+    "description": "Audenic Link: shown in the player while the paired desktop plays in the phone's place",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7772,7 +7772,7 @@
   },
   "linkDesktopDownloads": "Завантаження на {name}",
   "@linkDesktopDownloads": {
-    "description": "Mosix Link: heading of the paired desktop's download queue",
+    "description": "Audenic Link: heading of the paired desktop's download queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7781,7 +7781,7 @@
   },
   "linkHandoffStarted": "Відтворюється на {name}",
   "@linkHandoffStarted": {
-    "description": "Mosix Link: the paired desktop took over the phone's queue",
+    "description": "Audenic Link: the paired desktop took over the phone's queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7790,7 +7790,7 @@
   },
   "linkHandoffSending": "Надсилання цієї пісні на {name}...",
   "@linkHandoffSending": {
-    "description": "Mosix Link: the phone uploads the current song, which the paired desktop lacks, before it plays there",
+    "description": "Audenic Link: the phone uploads the current song, which the paired desktop lacks, before it plays there",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7799,7 +7799,7 @@
   },
   "linkHandoffMissing": "Відтворюється на {name}. Не знайдено там: {titles}",
   "@linkHandoffMissing": {
-    "description": "Mosix Link: the paired desktop took over the phone's queue but lacks some tracks, listed by title",
+    "description": "Audenic Link: the paired desktop took over the phone's queue but lacks some tracks, listed by title",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7811,7 +7811,7 @@
   },
   "linkHandoffNotFound": "На {name} немає жодного з цих треків",
   "@linkHandoffNotFound": {
-    "description": "Mosix Link: the paired desktop has none of the tracks in the phone's queue",
+    "description": "Audenic Link: the paired desktop has none of the tracks in the phone's queue",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7820,11 +7820,11 @@
   },
   "linkHandoffNothingPlaying": "На цьому телефоні нічого не відтворюється",
   "@linkHandoffNothingPlaying": {
-    "description": "Mosix Link: Play on desktop needs a track playing on the phone"
+    "description": "Audenic Link: Play on desktop needs a track playing on the phone"
   },
   "linkContinueSkipped": "Немає на цьому телефоні: {titles}",
   "@linkContinueSkipped": {
-    "description": "Mosix Link: tracks of the desktop queue the phone could not play, listed by title",
+    "description": "Audenic Link: tracks of the desktop queue the phone could not play, listed by title",
     "placeholders": {
       "titles": {
         "type": "String"
@@ -7833,11 +7833,11 @@
   },
   "linkContinueNotFound": "На цьому телефоні немає жодного з цих треків",
   "@linkContinueNotFound": {
-    "description": "Mosix Link: the phone has none of the tracks of the desktop queue"
+    "description": "Audenic Link: the phone has none of the tracks of the desktop queue"
   },
   "linkRequestFailed": "Немає зв’язку з {name}",
   "@linkRequestFailed": {
-    "description": "Mosix Link: a request to the paired desktop failed",
+    "description": "Audenic Link: a request to the paired desktop failed",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7846,7 +7846,7 @@
   },
   "linkDownloadOnDesktop": "Завантажити на {name}",
   "@linkDownloadOnDesktop": {
-    "description": "Mosix Link: queues a track, album or link for download in the paired desktop app",
+    "description": "Audenic Link: queues a track, album or link for download in the paired desktop app",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7855,7 +7855,7 @@
   },
   "linkDownloadQueuedOnDesktop": "{count, plural, one{Додано в чергу {count} трек на {name}} few{Додано в чергу {count} треки на {name}} many{Додано в чергу {count} треків на {name}} other{Додано в чергу {count} треки на {name}}}",
   "@linkDownloadQueuedOnDesktop": {
-    "description": "Mosix Link: the paired desktop queued downloads",
+    "description": "Audenic Link: the paired desktop queued downloads",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7867,7 +7867,7 @@
   },
   "linkOpenOnDesktop": "Відкрити на {name}",
   "@linkOpenOnDesktop": {
-    "description": "Mosix Link: opens a shared link in the paired desktop app",
+    "description": "Audenic Link: opens a shared link in the paired desktop app",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7876,7 +7876,7 @@
   },
   "linkOpenedOnDesktop": "Відкрито на {name}",
   "@linkOpenedOnDesktop": {
-    "description": "Mosix Link: the paired desktop opened the link",
+    "description": "Audenic Link: the paired desktop opened the link",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7885,7 +7885,7 @@
   },
   "linkSendToDesktop": "Надіслати на {name}",
   "@linkSendToDesktop": {
-    "description": "Mosix Link: action on a shared link that offers to open or download it on the paired desktop",
+    "description": "Audenic Link: action on a shared link that offers to open or download it on the paired desktop",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7894,15 +7894,15 @@
   },
   "linkSaveToPhone": "Зберегти на цей телефон",
   "@linkSaveToPhone": {
-    "description": "Mosix Link: downloads songs of the paired desktop's library into the phone's download folder"
+    "description": "Audenic Link: downloads songs of the paired desktop's library into the phone's download folder"
   },
   "linkSavingToPhone": "Зберігається на цьому телефоні",
   "@linkSavingToPhone": {
-    "description": "Mosix Link: title of the progress dialog while desktop songs are saved to the phone"
+    "description": "Audenic Link: title of the progress dialog while desktop songs are saved to the phone"
   },
   "linkSavedToPhone": "{count, plural, one{Збережено {count} пісню на цей телефон} few{Збережено {count} пісні на цей телефон} many{Збережено {count} пісень на цей телефон} other{Збережено {count} пісні на цей телефон}}",
   "@linkSavedToPhone": {
-    "description": "Mosix Link: desktop songs were saved to the phone",
+    "description": "Audenic Link: desktop songs were saved to the phone",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7911,7 +7911,7 @@
   },
   "linkSaveToPhoneFailed": "{count, plural, one{Не вдалося зберегти {count} пісню} few{Не вдалося зберегти {count} пісні} many{Не вдалося зберегти {count} пісень} other{Не вдалося зберегти {count} пісні}}",
   "@linkSaveToPhoneFailed": {
-    "description": "Mosix Link: some desktop songs could not be saved to the phone",
+    "description": "Audenic Link: some desktop songs could not be saved to the phone",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7920,11 +7920,11 @@
   },
   "linkSaveToPhoneCancelled": "Збереження зупинено",
   "@linkSaveToPhoneCancelled": {
-    "description": "Mosix Link: the listener cancelled saving desktop songs to the phone"
+    "description": "Audenic Link: the listener cancelled saving desktop songs to the phone"
   },
   "linkTransferPhoneReceiving": "Збереження з {name}: {count} {count, plural, one{пісня {title}} few{пісні} many{пісень} other{пісні}}",
   "@linkTransferPhoneReceiving": {
-    "description": "Mosix Link: snackbar and notification when the phone starts copying songs from the paired computer into its download folder; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar and notification when the phone starts copying songs from the paired computer into its download folder; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7939,7 +7939,7 @@
   },
   "linkTransferPhoneOffered": "{name} надсилає на цей телефон {count} {count, plural, one{пісню {title}} few{пісні} many{пісень} other{пісні}}",
   "@linkTransferPhoneOffered": {
-    "description": "Mosix Link: snackbar when the paired computer starts sending songs to the phone; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar when the paired computer starts sending songs to the phone; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7954,11 +7954,11 @@
   },
   "linkTransferPhoneView": "Переглянути",
   "@linkTransferPhoneView": {
-    "description": "Mosix Link: snackbar action that opens the list of song transfers"
+    "description": "Audenic Link: snackbar action that opens the list of song transfers"
   },
   "linkTransferPhoneWith": "Передавання з {name}",
   "@linkTransferPhoneWith": {
-    "description": "Mosix Link: tooltip and sheet title of a playlist's button that sends its songs to the paired computer or saves the computer's songs to the phone",
+    "description": "Audenic Link: tooltip and sheet title of a playlist's button that sends its songs to the paired computer or saves the computer's songs to the phone",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7967,7 +7967,7 @@
   },
   "linkTransferPhoneNothing": "На {name} немає жодної з цих пісень",
   "@linkTransferPhoneNothing": {
-    "description": "Mosix Link: Save to this phone found none of the chosen songs in the paired computer's library",
+    "description": "Audenic Link: Save to this phone found none of the chosen songs in the paired computer's library",
     "placeholders": {
       "name": {
         "type": "String"
@@ -7976,7 +7976,7 @@
   },
   "linkSendSending": "Надсилання на {name}: {count} {count, plural, one{пісня {title}} few{пісні} many{пісень} other{пісні}}",
   "@linkSendSending": {
-    "description": "Mosix Link: snackbar and notification when the phone starts copying its own songs to the paired computer; title is the song's title when there is one song",
+    "description": "Audenic Link: snackbar and notification when the phone starts copying its own songs to the paired computer; title is the song's title when there is one song",
     "placeholders": {
       "count": {
         "type": "int"
@@ -7991,7 +7991,7 @@
   },
   "linkSendNothing": "Жодну з цих пісень не можна надіслати на {name}",
   "@linkSendNothing": {
-    "description": "Mosix Link: none of the chosen songs is a file on this phone in a format the paired computer takes",
+    "description": "Audenic Link: none of the chosen songs is a file on this phone in a format the paired computer takes",
     "placeholders": {
       "name": {
         "type": "String"
@@ -8000,19 +8000,19 @@
   },
   "linkDownloadStatusQueued": "Очікування",
   "@linkDownloadStatusQueued": {
-    "description": "Mosix Link: a download on the paired desktop has not started"
+    "description": "Audenic Link: a download on the paired desktop has not started"
   },
   "linkDownloadStatusDownloading": "Завантаження",
   "@linkDownloadStatusDownloading": {
-    "description": "Mosix Link: a download on the paired desktop is running"
+    "description": "Audenic Link: a download on the paired desktop is running"
   },
   "linkDownloadStatusDone": "Готово",
   "@linkDownloadStatusDone": {
-    "description": "Mosix Link: a download on the paired desktop finished"
+    "description": "Audenic Link: a download on the paired desktop finished"
   },
   "linkDownloadStatusFailed": "Не вдалося",
   "@linkDownloadStatusFailed": {
-    "description": "Mosix Link: a download on the paired desktop failed"
+    "description": "Audenic Link: a download on the paired desktop failed"
   },
   "announcementUnableToOpenLink": "Не вдалося відкрити посилання. Будь ласка, спробуйте ще раз.",
   "@announcementUnableToOpenLink": {
@@ -8328,11 +8328,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mosix не вдалося автоматично відкрити браузер. Відкрийте це посилання в браузері або скопіюйте його вручну.",
+  "extensionVerificationHelpMessageManual": "Audenic не вдалося автоматично відкрити браузер. Відкрийте це посилання в браузері або скопіюйте його вручну.",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "Якщо браузер не відкрився або процес перевірки завершився, але не повернув вас до Mosix, відкрийте це посилання знову або скопіюйте його вручну.",
+  "extensionVerificationHelpMessageWaiting": "Якщо браузер не відкрився або процес перевірки завершився, але не повернув вас до Audenic, відкрийте це посилання знову або скопіюйте його вручну.",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -8521,7 +8521,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "Обкладинка заповнює верх програвача та розмивається. Анімована обкладинка у Mosix завжди на весь екран",
+  "playerCoverStyleFullScreenDescription": "Обкладинка заповнює верх програвача та розмивається. Анімована обкладинка у Audenic завжди на весь екран",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -9233,7 +9233,7 @@
   "equalizerPresetName": "Назва шаблону",
   "equalizerImport": "Імпортувати шаблон",
   "equalizerExport": "Поділитися шаблоном",
-  "equalizerImportInvalid": "Виберіть коректний файл шаблона еквалайзера Mosix (JSON, до 64 KB).",
+  "equalizerImportInvalid": "Виберіть коректний файл шаблона еквалайзера Audenic (JSON, до 64 KB).",
   "equalizerSaved": "Шаблон збережено",
   "equalizerResetTitle": "Скинути еквалайзер?",
   "equalizerResetDescription": "Повернення до плоскої кривої, стандартного тембру та динаміки. Збережені шаблони залишаться.",
@@ -9313,9 +9313,9 @@
   "audioInfoLocationLocal": "Пам’ять пристрою",
   "audioInfoLocationShared": "Загальна тека",
   "audioInfoLocationNetwork": "Мережеве сховище",
-  "audioInfoLocationLink": "{device} через Mosix Link",
+  "audioInfoLocationLink": "{device} через Audenic Link",
   "@audioInfoLocationLink": {
-    "description": "Audio info location of a song played from a paired computer or phone over Mosix Link; device is that device's name",
+    "description": "Audio info location of a song played from a paired computer or phone over Audenic Link; device is that device's name",
     "placeholders": {
       "device": {
         "type": "String"
@@ -9350,7 +9350,7 @@
   "audioInfoOff": "Вимкнути",
   "audioInfoBypassed": "В обхід через прямий вивід",
   "audioInfoPlayer": "Програвач",
-  "audioInfoPlayerValue": "Вбудований програвач Mosix",
+  "audioInfoPlayerValue": "Вбудований програвач Audenic",
   "audioInfoSignalPath": "Шлях сигналу",
   "audioInfoPathSystem": "Системний мікшер",
   "audioInfoPathDirect": "Direct USB, в обхід системного мікшера",
@@ -9411,7 +9411,7 @@
   "lyricsTextPreview": "Слідкуйте за кожним рядком своєї улюбленої пісні",
   "lyricsBlur": "Розмиття тексту пісні",
   "@lyricsBlur": {
-    "description": "Mosix setting: how strongly lyric lines around the current one are blurred"
+    "description": "Audenic setting: how strongly lyric lines around the current one are blurred"
   },
   "lyricsBlurSubtitle": "Ступінь розмиття рядків навколо поточного",
   "lyricsBlurOff": "Вимкнено",
@@ -9595,15 +9595,15 @@
   "@desktopDownloadsCancel": {
     "description": "Tooltip of the button that cancels one download in the desktop downloads popover"
   },
-  "linkDesktopSettingsTitle": "Mosix на вашому телефоні",
+  "linkDesktopSettingsTitle": "Audenic на вашому телефоні",
   "@linkDesktopSettingsTitle": {
-    "description": "Desktop Settings page that shares this computer's library with the Mosix phone app over the local network"
+    "description": "Desktop Settings page that shares this computer's library with the Audenic phone app over the local network"
   },
   "linkDesktopSettingsSubtitle": "Слухайте музику з бібліотеки й керуйте відтворенням із телефона",
   "@linkDesktopSettingsSubtitle": {
-    "description": "Subtitle of the Mosix on your phone entry in desktop Settings"
+    "description": "Subtitle of the Audenic on your phone entry in desktop Settings"
   },
-  "linkDesktopEnableTitle": "Надати доступ Mosix на телефоні",
+  "linkDesktopEnableTitle": "Надати доступ Audenic на телефоні",
   "@linkDesktopEnableTitle": {
     "description": "Switch that turns on the local server phones connect to"
   },
@@ -9633,7 +9633,7 @@
       }
     }
   },
-  "linkDesktopFirewallHint": "Якщо комп’ютер запитає, чи може Mosix приймати вхідні мережеві з’єднання, надайте дозвіл, щоб телефон міг підключитися.",
+  "linkDesktopFirewallHint": "Якщо комп’ютер запитає, чи може Audenic приймати вхідні мережеві з’єднання, надайте дозвіл, щоб телефон міг підключитися.",
   "@linkDesktopFirewallHint": {
     "description": "Hint shown while the phone link server is on, about the operating system firewall prompt"
   },
@@ -9797,7 +9797,7 @@
       }
     }
   },
-  "linkDesktopPairInstructions": "Відкрийте Mosix на телефоні, виберіть цей комп’ютер і введіть цей код.",
+  "linkDesktopPairInstructions": "Відкрийте Audenic на телефоні, виберіть цей комп’ютер і введіть цей код.",
   "@linkDesktopPairInstructions": {
     "description": "Instructions in the pairing dialog above the code"
   },
@@ -9892,7 +9892,7 @@
   },
   "linkTransferDesktopSendTo": "Надіслати на {name}",
   "@linkTransferDesktopSendTo": {
-    "description": "Mosix Link desktop: song menu action that copies this computer's songs to the connected phone {name}",
+    "description": "Audenic Link desktop: song menu action that copies this computer's songs to the connected phone {name}",
     "placeholders": {
       "name": {
         "type": "String"
@@ -9901,11 +9901,11 @@
   },
   "linkTransferDesktopSaveHere": "Зберегти на цей комп’ютер",
   "@linkTransferDesktopSaveHere": {
-    "description": "Mosix Link desktop: song menu action that copies a connected phone's songs into this computer's download folder"
+    "description": "Audenic Link desktop: song menu action that copies a connected phone's songs into this computer's download folder"
   },
   "linkTransferDesktopSendingSong": "Надсилання \"{title}\" на {name}",
   "@linkTransferDesktopSendingSong": {
-    "description": "Mosix Link desktop: snackbar when one song starts copying to the phone {name}",
+    "description": "Audenic Link desktop: snackbar when one song starts copying to the phone {name}",
     "placeholders": {
       "title": {
         "type": "String"
@@ -9917,7 +9917,7 @@
   },
   "linkTransferDesktopSendingSongs": "{count, plural, one{Надсилання {count} пісні на {name}} few{Надсилання {count} пісень на {name}} many{Надсилання {count} пісень на {name}} other{Надсилання {count} пісень на {name}}}",
   "@linkTransferDesktopSendingSongs": {
-    "description": "Mosix Link desktop: snackbar when songs start copying to the phone {name}",
+    "description": "Audenic Link desktop: snackbar when songs start copying to the phone {name}",
     "placeholders": {
       "count": {
         "type": "int"
@@ -9929,7 +9929,7 @@
   },
   "linkTransferDesktopReceivingSong": "Отримання \"{title}\" із {name}",
   "@linkTransferDesktopReceivingSong": {
-    "description": "Mosix Link desktop: snackbar when one song of the phone {name} starts copying to this computer",
+    "description": "Audenic Link desktop: snackbar when one song of the phone {name} starts copying to this computer",
     "placeholders": {
       "title": {
         "type": "String"
@@ -9941,7 +9941,7 @@
   },
   "linkTransferDesktopReceivingSongs": "{count, plural, one{Отримання {count} пісні з {name}} few{Отримання {count} пісень з {name}} many{Отримання {count} пісень з {name}} other{Отримання {count} пісень з {name}}}",
   "@linkTransferDesktopReceivingSongs": {
-    "description": "Mosix Link desktop: snackbar when songs of the phone {name} start copying to this computer",
+    "description": "Audenic Link desktop: snackbar when songs of the phone {name} start copying to this computer",
     "placeholders": {
       "count": {
         "type": "int"
@@ -9953,15 +9953,15 @@
   },
   "linkTransferDesktopView": "Переглянути",
   "@linkTransferDesktopView": {
-    "description": "Mosix Link desktop: snackbar action that opens the list of song transfers"
+    "description": "Audenic Link desktop: snackbar action that opens the list of song transfers"
   },
   "linkTransferDesktopNothingToSend": "Жодну з цих пісень зараз не можна надіслати",
   "@linkTransferDesktopNothingToSend": {
-    "description": "Mosix Link desktop: snackbar when Send to phone finds no song file on this computer to send"
+    "description": "Audenic Link desktop: snackbar when Send to phone finds no song file on this computer to send"
   },
   "linkTransferDesktopNothingToSave": "Жодну з цих пісень зараз не можна зберегти",
   "@linkTransferDesktopNothingToSave": {
-    "description": "Mosix Link desktop: snackbar when Save to this computer finds no song of a connected phone"
+    "description": "Audenic Link desktop: snackbar when Save to this computer finds no song of a connected phone"
   },
   "desktopScrollBack": "Прокрутити назад",
   "@desktopScrollBack": {
@@ -9991,19 +9991,19 @@
   "@desktopShortcutToggleSidebar": {
     "description": "Keyboard Shortcuts row for the shortcut that collapses or expands the desktop sidebar"
   },
-  "linkSettingsTitle": "Mosix на інших пристроях",
+  "linkSettingsTitle": "Audenic на інших пристроях",
   "@linkSettingsTitle": {
-    "description": "Phone Settings entry that pairs the phone with the Mosix desktop app on the local network"
+    "description": "Phone Settings entry that pairs the phone with the Audenic desktop app on the local network"
   },
   "linkSettingsSubtitle": "Слухайте бібліотеку комп’ютера чи іншого телефона й керуйте нею",
   "@linkSettingsSubtitle": {
-    "description": "Subtitle of the Mosix on your computer entry in phone Settings"
+    "description": "Subtitle of the Audenic on your computer entry in phone Settings"
   },
   "linkPageTitle": "Пристрої",
   "@linkPageTitle": {
-    "description": "Title of the page listing computers running Mosix that the phone can pair with; kept short for the large title"
+    "description": "Title of the page listing computers running Audenic that the phone can pair with; kept short for the large title"
   },
-  "linkPageDescription": "Виконайте сполучення з Mosix на комп’ютері або іншому телефоні, щоб слухати його бібліотеку на цьому телефоні та керувати його відтворенням. Обидва пристрої мають бути в одній мережі.",
+  "linkPageDescription": "Виконайте сполучення з Audenic на комп’ютері або іншому телефоні, щоб слухати його бібліотеку на цьому телефоні та керувати його відтворенням. Обидва пристрої мають бути в одній мережі.",
   "@linkPageDescription": {
     "description": "Introduction at the top of the computers page"
   },
@@ -10033,7 +10033,7 @@
   },
   "linkNearbySection": "У цій мережі",
   "@linkNearbySection": {
-    "description": "Section header for computers running Mosix found on the local network"
+    "description": "Section header for computers running Audenic found on the local network"
   },
   "linkSearching": "Пошук пристроїв...",
   "@linkSearching": {
@@ -10049,9 +10049,9 @@
   "@linkNoneFoundTitle": {
     "description": "Row shown when the phone is not searching and found no computer"
   },
-  "linkNoneFound": "Увімкніть спільний доступ у Mosix Link на іншому пристрої. Якщо він не з’явиться, відскануйте QR-код або введіть локальну адресу й порт.",
+  "linkNoneFound": "Увімкніть спільний доступ у Audenic Link на іншому пристрої. Якщо він не з’явиться, відскануйте QR-код або введіть локальну адресу й порт.",
   "@linkNoneFound": {
-    "description": "Hint under the search row when no computer was found yet; Share with Mosix on your phone is the name of the desktop setting"
+    "description": "Hint under the search row when no computer was found yet; Share with Audenic on your phone is the name of the desktop setting"
   },
   "linkAddManually": "Додати за адресою",
   "@linkAddManually": {
@@ -10063,9 +10063,9 @@
   },
   "linkManualPort": "Порт",
   "@linkManualPort": {
-    "description": "Field label for the network port of the Mosix desktop server"
+    "description": "Field label for the network port of the Audenic desktop server"
   },
-  "linkManualMessage": "Адресу й порт показано в Mosix на іншому пристрої, там само, де вмикається доступ.",
+  "linkManualMessage": "Адресу й порт показано в Audenic на іншому пристрої, там само, де вмикається доступ.",
   "@linkManualMessage": {
     "description": "Explains where to find the address and port to type"
   },
@@ -10132,7 +10132,7 @@
       }
     }
   },
-  "linkPinNotOpen": "Сполучення ще не розпочато. Почніть його в Mosix на іншому пристрої, щоб побачити PIN-код.",
+  "linkPinNotOpen": "Сполучення ще не розпочато. Почніть його в Audenic на іншому пристрої, щоб побачити PIN-код.",
   "@linkPinNotOpen": {
     "description": "Note in the PIN dialog when the computer reports that no pairing window is open"
   },
@@ -10155,7 +10155,7 @@
   },
   "linkTransfersTitle": "Передавання",
   "@linkTransfersTitle": {
-    "description": "Mosix Link: title of the list of songs copied between this device and a linked phone or computer, and of the rows that open it"
+    "description": "Audenic Link: title of the list of songs copied between this device and a linked phone or computer, and of the rows that open it"
   },
   "linkTransfersInProgress": "Виконується",
   "@linkTransfersInProgress": {
@@ -10424,11 +10424,11 @@
   "@linkErrorCertificate": {
     "description": "Warning shown when the certificate seen during the connection differs from the computer's reported fingerprint"
   },
-  "linkErrorIncompatible": "Версія Mosix на тому пристрої не підтримує сполучення з цим телефоном. Оновіть Mosix на обох пристроях.",
+  "linkErrorIncompatible": "Версія Audenic на тому пристрої не підтримує сполучення з цим телефоном. Оновіть Audenic на обох пристроях.",
   "@linkErrorIncompatible": {
-    "description": "Pairing error when the computer is not a compatible Mosix desktop"
+    "description": "Pairing error when the computer is not a compatible Audenic desktop"
   },
-  "linkErrorUnreachable": "Не вдалося зв’язатися з пристроєм. Перевірте, що Mosix на ньому відкрито й обидва пристрої в одній мережі.",
+  "linkErrorUnreachable": "Не вдалося зв’язатися з пристроєм. Перевірте, що Audenic на ньому відкрито й обидва пристрої в одній мережі.",
   "@linkErrorUnreachable": {
     "description": "Pairing error when the computer cannot be reached"
   },
@@ -10448,7 +10448,7 @@
   "@linkLocalNetworkTitle": {
     "description": "Title of the notice shown when the phone is not allowed to use the local network"
   },
-  "linkLocalNetworkMessage": "Mosix потрібен доступ до локальної мережі, щоб знаходити інші ваші пристрої та під’єднуватися до них.",
+  "linkLocalNetworkMessage": "Audenic потрібен доступ до локальної мережі, щоб знаходити інші ваші пристрої та під’єднуватися до них.",
   "@linkLocalNetworkMessage": {
     "description": "Explains why local network access is needed"
   },
@@ -10473,7 +10473,7 @@
       }
     }
   },
-  "linkIssueCertificate": "{name} тепер має інший сертифікат безпеки. Виконуйте сполучення знову, лише якщо ви перевстановили або скинули Mosix на тому пристрої.",
+  "linkIssueCertificate": "{name} тепер має інший сертифікат безпеки. Виконуйте сполучення знову, лише якщо ви перевстановили або скинули Audenic на тому пристрої.",
   "@linkIssueCertificate": {
     "description": "Warning when a paired computer's certificate changed",
     "placeholders": {
@@ -10482,7 +10482,7 @@
       }
     }
   },
-  "linkIssueIncompatible": "Оновіть Mosix на цьому телефоні та на {name}, щоб під’єднатися.",
+  "linkIssueIncompatible": "Оновіть Audenic на цьому телефоні та на {name}, щоб під’єднатися.",
   "@linkIssueIncompatible": {
     "description": "Notice when the paired computer speaks another protocol version",
     "placeholders": {
@@ -10669,7 +10669,7 @@
   "@recognizePermissionTitle": {
     "description": "Title when microphone permission was denied"
   },
-  "recognizePermissionMessage": "Mosix використовує мікрофон лише тоді, коли ви розпізнаєте пісню.",
+  "recognizePermissionMessage": "Audenic використовує мікрофон лише тоді, коли ви розпізнаєте пісню.",
   "@recognizePermissionMessage": {
     "description": "Explanation when microphone permission was denied"
   },
@@ -10677,11 +10677,11 @@
   "@recognizePermissionAllow": {
     "description": "Button that asks for microphone permission again"
   },
-  "recognizePlay": "Відтворити в Mosix",
+  "recognizePlay": "Відтворити в Audenic",
   "@recognizePlay": {
     "description": "Button that plays the identified song from the downloads or library"
   },
-  "recognizeSearch": "Пошук у Mosix",
+  "recognizeSearch": "Пошук у Audenic",
   "@recognizeSearch": {
     "description": "Button that searches for the identified song when it is not in the library"
   },
@@ -10758,7 +10758,7 @@
   },
   "reorganizeLibraryScanning": "Перевірка ваших файлів…",
   "@reorganizeLibraryScanning": {
-    "description": "Shown while Mosix works out which downloaded files need to move"
+    "description": "Shown while Audenic works out which downloaded files need to move"
   },
   "reorganizeLibraryBusy": "Дочекайтеся завершення активних завантажень перед упорядкуванням файлів",
   "@reorganizeLibraryBusy": {
@@ -10768,7 +10768,7 @@
   "@reorganizeLibraryNothingTitle": {
     "description": "Dialog title when every downloaded file already follows the rules"
   },
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{У вашій теці завантажень немає треків для впорядкування. Файли, які Mosix не завантажував, враховуються після додавання та сканування цієї теки в локальній Бібліотеці.} =1{Трек у вашій теці завантажень уже відповідає поточним правилам.} other{Усі треки у вашій теці завантажень {count} уже відповідають поточним правилам.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{У вашій теці завантажень немає треків для впорядкування. Файли, які Audenic не завантажував, враховуються після додавання та сканування цієї теки в локальній Бібліотеці.} =1{Трек у вашій теці завантажень уже відповідає поточним правилам.} other{Усі треки у вашій теці завантажень {count} уже відповідають поточним правилам.}}",
   "@reorganizeLibraryNothingMessage": {
     "description": "Dialog message when there is nothing to move",
     "placeholders": {
@@ -10839,15 +10839,15 @@
       }
     }
   },
-  "reorganizeLibraryScanHint": "Файли, які Mosix не завантажував, враховуються лише після додавання та сканування їхньої теки в локальній Бібліотеці.",
+  "reorganizeLibraryScanHint": "Файли, які Audenic не завантажував, враховуються лише після додавання та сканування їхньої теки в локальній Бібліотеці.",
   "@reorganizeLibraryScanHint": {
     "description": "Hint in the reorganize confirmation dialog about which files are covered"
   },
-  "reorganizeLibraryKeepsPlaylistFolders": "У вашому правилі для тек використовується назва списку відтворення, яку Mosix не зберігає для минулих завантажень, тому файли залишаться у своїй поточній теці та будуть лише перейменовані.",
+  "reorganizeLibraryKeepsPlaylistFolders": "У вашому правилі для тек використовується назва списку відтворення, яку Audenic не зберігає для минулих завантажень, тому файли залишаться у своїй поточній теці та будуть лише перейменовані.",
   "@reorganizeLibraryKeepsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when the folder rule depends on the playlist"
   },
-  "reorganizeLibraryDropsPlaylistFolders": "Mosix не зберігає дані про те, з якого списку відтворення походить минуле завантаження, тому треки в теках списків відтворення буде переміщено з них.",
+  "reorganizeLibraryDropsPlaylistFolders": "Audenic не зберігає дані про те, з якого списку відтворення походить минуле завантаження, тому треки в теках списків відтворення буде переміщено з них.",
   "@reorganizeLibraryDropsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when playlist folders are enabled"
   },
@@ -10899,7 +10899,7 @@
       }
     }
   },
-  "onboardingWelcomeTitle": "Вітаємо\nв Mosix",
+  "onboardingWelcomeTitle": "Вітаємо\nв Audenic",
   "onboardingWelcomeMessage": "Підготуймо вашу музику.",
   "onboardingLanguageTitle": "Виберіть мову",
   "onboardingLanguageMessage": "Її можна змінити пізніше в налаштуваннях.",
@@ -10931,7 +10931,7 @@
   "onboardingLookMessage": "Виберіть колір для всього застосунку.",
   "onboardingReadyTitle": "Можна\nпочинати",
   "onboardingReadyMessage": "Усе налаштовано.",
-  "onboardingOpenApp": "Відкрити Mosix",
+  "onboardingOpenApp": "Відкрити Audenic",
   "onboardingSkip": "Пропустити",
   "onboardingFolderChange": "Змінити",
   "onboardingFolderDropHint": "Або перетягніть теку в це вікно.",
@@ -11019,7 +11019,7 @@
   "listeningStatsRewindHint": "Послухайте свій рік як історію",
   "listeningStatsRecordShort": "Зберігається лише на цьому пристрої. Пісня зараховується через 30 секунд.",
   "linkPairFindTitle": "Знайдіть інший\nпристрій",
-  "linkPairFindMessage": "Відкрийте Mosix на обох пристроях в одній локальній мережі.",
+  "linkPairFindMessage": "Відкрийте Audenic на обох пристроях в одній локальній мережі.",
   "linkPairTapDevice": "Торкніться пристрою, щоб під’єднати його.",
   "linkPairFailedTitle": "Не\nвийшло",
   "linkPairAskingTitle": "Одну\nхвилинку",
@@ -11041,7 +11041,7 @@
   "linkDeviceKindComputer": "Комп’ютер",
   "linkDeviceKindPhone": "Телефон",
   "linkErrorCodeExpired": "Цей код більше не дійсний. Відкрийте новий на іншому пристрої та відскануйте його.",
-  "linkErrorHostOutdated": "Для сполучення на іншому пристрої потрібна поточна версія Mosix. Оновіть її там і спробуйте ще раз.",
+  "linkErrorHostOutdated": "Для сполучення на іншому пристрої потрібна поточна версія Audenic. Оновіть її там і спробуйте ще раз.",
   "linkPairCompareAsking": "Запит надіслано на {name}...",
   "linkPairCompareMatch": "Код збігається",
   "linkPairCompareMessage": "Перевірте, що на {name} показано той самий код, і дозвольте там цей телефон.",
@@ -11055,9 +11055,9 @@
   "linkPlayTogether": "Грати разом",
   "linkScanCode": "Сканувати код",
   "linkScanFailed": "Сканер не відкрився. Спробуйте ще раз або введіть PIN-код.",
-  "linkScanPermission": "Mosix не має доступу до камери. Дозвольте його в налаштуваннях системи або введіть PIN-код.",
-  "linkScanUnknown": "Це не код сполучення, або він з іншої версії Mosix.",
-  "linkScanHint": "Наведіть камеру на код, який Mosix показує на іншому пристрої",
+  "linkScanPermission": "Audenic не має доступу до камери. Дозвольте його в налаштуваннях системи або введіть PIN-код.",
+  "linkScanUnknown": "Це не код сполучення, або він з іншої версії Audenic.",
+  "linkScanHint": "Наведіть камеру на код, який Audenic показує на іншому пристрої",
   "upNextSongCount": "{count, plural, one{{count} пісня} few{{count} пісні} many{{count} пісень} other{{count} пісні}}",
   "upNextEndsAt": "{songs}, до {time}",
   "upNextStopsAt": "{songs}, зупинка о {time}",
@@ -11107,7 +11107,7 @@
   "songFewerNumbers": "Менше чисел",
   "songSavePicture": "Зберегти зображення",
   "songCompare": "Порівняти",
-  "songLyricsLookHint": "Mosix може пошукати його в мережі.",
+  "songLyricsLookHint": "Audenic може пошукати його в мережі.",
   "songLyricsLook": "Шукати в мережі",
   "songLooking": "Пошук…",
   "songNoWords": "У цій пісні немає слів.",
@@ -11151,8 +11151,8 @@
   "linkDeviceWhyTogether": "Зайнято: грає разом з іншим",
   "linkDeviceMoveWaiting": "Очікування початку відтворення",
   "linkDeviceMoveNoAnswer": "{name} не відповідає, тому музика залишилася там, де була.",
-  "linkDeviceMoveRefused": "{name} не дозволяє цього. Дозволити можна в Mosix Link на {name}.",
-  "linkDeviceMoveSourceRefused": "{name} не дозволяє переносити свою музику. Дозволити це можна в Mosix Link на {name}.",
+  "linkDeviceMoveRefused": "{name} не дозволяє цього. Дозволити можна в Audenic Link на {name}.",
+  "linkDeviceMoveSourceRefused": "{name} не дозволяє переносити свою музику. Дозволити це можна в Audenic Link на {name}.",
   "linkDeviceMoveLocked": "Чергу на {name} заблоковано, тому нічого не перенесено.",
   "linkDeviceMoveAway": "Зараз немає з’єднання з {name}.",
   "linkDeviceTakesOver": "Продовжить замість {name}",
@@ -11166,17 +11166,17 @@
   "linkPlayTogetherLater": "Пізніше",
   "linkPlayTogetherTimingHint": "Зсуньте раніше, якщо звук на цьому телефоні запізнюється, наприклад через Bluetooth",
   "linkPlayTogetherFailed": "Не вдалося грати разом із {name}",
-  "linkPlayTogetherNeedsUpdate": "Оновіть Mosix на {name}, щоб грати разом",
-  "linkRefusedPlayer": "{name} не дозволяє цьому пристрою керувати програвачем. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedCatalog": "{name} не дозволяє цьому пристрою переглядати бібліотеку. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedStream": "{name} не дозволяє цьому пристрою слухати пісні звідти. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedTransfers": "{name} не дозволяє цьому пристрою копіювати пісні. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedCollections": "{name} не дозволяє цьому пристрою синхронізувати плейлисти, вподобані пісні та історію. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedSettings": "{name} не дозволяє цьому пристрою синхронізувати налаштування. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedFiles": "{name} не дозволяє цьому пристрою змінювати й видаляти файли. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedOther": "{name} не дозволяє цьому пристрою це зробити. Дозволити це можна в Mosix Link на {name}.",
-  "linkRefusedHereTransfers": "Цей пристрій не дозволяє {name} копіювати сюди пісні. Дозволити це можна в Mosix Link, на сторінці {name}.",
-  "linkRefusedHereOther": "Цей пристрій не дозволяє {name} це зробити. Дозволити це можна в Mosix Link, на сторінці {name}.",
+  "linkPlayTogetherNeedsUpdate": "Оновіть Audenic на {name}, щоб грати разом",
+  "linkRefusedPlayer": "{name} не дозволяє цьому пристрою керувати програвачем. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedCatalog": "{name} не дозволяє цьому пристрою переглядати бібліотеку. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedStream": "{name} не дозволяє цьому пристрою слухати пісні звідти. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedTransfers": "{name} не дозволяє цьому пристрою копіювати пісні. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedCollections": "{name} не дозволяє цьому пристрою синхронізувати плейлисти, вподобані пісні та історію. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedSettings": "{name} не дозволяє цьому пристрою синхронізувати налаштування. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedFiles": "{name} не дозволяє цьому пристрою змінювати й видаляти файли. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedOther": "{name} не дозволяє цьому пристрою це зробити. Дозволити це можна в Audenic Link на {name}.",
+  "linkRefusedHereTransfers": "Цей пристрій не дозволяє {name} копіювати сюди пісні. Дозволити це можна в Audenic Link, на сторінці {name}.",
+  "linkRefusedHereOther": "Цей пристрій не дозволяє {name} це зробити. Дозволити це можна в Audenic Link, на сторінці {name}.",
   "linkKeepOnPhone": "Завжди тримати на цьому телефоні",
   "linkKeepOnPhoneStop": "Більше не тримати на телефоні",
   "linkKeptOnPhone": "Завжди на цьому телефоні",
@@ -11185,7 +11185,7 @@
   "homeSectionLink": "Під’єднаний пристрій",
   "homeSectionAboutLink": "Видно, поки до цього пристрою під’єднано інший",
   "linkPermissionsIntro": "Що {name} може робити тут. Зміни діють одразу, навіть під час з’єднання.",
-  "linkPermissionsSubsonicOnly": "Застосунку Subsonic тут доступна лише музика. Керування програвачем, копіювання пісень і синхронізація є тільки в застосунку Mosix.",
+  "linkPermissionsSubsonicOnly": "Застосунку Subsonic тут доступна лише музика. Керування програвачем, копіювання пісень і синхронізація є тільки в застосунку Audenic.",
   "linkPermissionsSectionPlayback": "Відтворення",
   "linkPermissionsSectionLibrary": "Бібліотека",
   "linkPermissionsSectionSync": "Синхронізація",
@@ -11213,7 +11213,7 @@
   "linkPermissionNeeds": "Спочатку ввімкніть «{name}»",
   "linkComputerPermissionsTitle": "Що дозволено {name}",
   "linkComputerPermissionsSubtitle": "Виберіть, що йому можна робити на цьому телефоні",
-  "linkComputerPermissionsIntro": "Що {name} може робити на цьому телефоні. Зміни діють одразу, навіть під час з’єднання. Перемикачі на сторінці Mosix Link теж враховуються.",
+  "linkComputerPermissionsIntro": "Що {name} може робити на цьому телефоні. Зміни діють одразу, навіть під час з’єднання. Перемикачі на сторінці Audenic Link теж враховуються.",
   "linkComputerPermissionsSectionSongs": "Пісні на цьому телефоні",
   "linkComputerPermissionsUnreadable": "Не вдалося прочитати дозволи для {name}, тому на цьому телефоні йому нічого не можна. Задайте їх нижче знову.",
   "linkComputerPermissionsNotSaved": "Зміну не збережено. Для {name} діють попередні дозволи.",
@@ -11232,7 +11232,7 @@
   "linkComputerPermissionTransfersSubtitle": "Зберігати пісні з {name} на цей телефон і відкривати надіслані звідти посилання",
   "linkComputerPermissionCollectionsSubtitle": "Однакові плейлисти, вподобані пісні, улюблені виконавці та історія прослуховування на цьому телефоні та {name}",
   "linkComputerPermissionSettingsSubtitle": "Однакові ім’я, фото, налаштування звуку та застосунку на цьому телефоні та {name}",
-  "linkDesktopPairScan": "Або торкніться «Сканувати код» у Mosix Link на телефоні, який хочете під’єднати.",
+  "linkDesktopPairScan": "Або торкніться «Сканувати код» у Audenic Link на телефоні, який хочете під’єднати.",
   "linkDesktopPairQrLabel": "Код сполучення для сканування",
   "linkPhoneQueueChanged": "Черга на {name} змінилася. Спробуйте ще раз.",
   "linkPhoneNoAnswer": "{name} поки не відповідає",
@@ -11249,7 +11249,7 @@
   "linkCompressUploadsTitle": "Надсилати стиснуті копії пісень lossless",
   "linkCompressUploadsSubtitle": "Пісні FLAC, ALAC, WAV і AIFF надсилаються на комп’ютер як копії AAC 256 кбіт/с: файли менші, трафіку менше, якість звуку трохи нижча. Пісня може початися пізніше, поки телефон її конвертує",
   "linkShowComputerSongsTitle": "Показувати пісні зі сполучених пристроїв",
-  "linkShowComputerSongsSubtitle": "Можна приховати пісні зі сполучених пристроїв, не вимикаючи Mosix Link. Пісні, збережені на цьому телефоні, залишаться в бібліотеці.",
+  "linkShowComputerSongsSubtitle": "Можна приховати пісні зі сполучених пристроїв, не вимикаючи Audenic Link. Пісні, збережені на цьому телефоні, залишаться в бібліотеці.",
   "linkSyncLibraryTitle": "Плейлисти та вподобане синхронізуються",
   "linkSyncLibrarySubtitle": "Завжди ввімкнено для плейлистів, вподобаних пісень, списку бажань, улюблених виконавців та історії прослуховування",
   "linkSyncSoundTitle": "Синхронізувати налаштування звуку",
@@ -11270,13 +11270,13 @@
   "linkPlayTogetherNothingPlaying": "Спочатку ввімкніть пісню на одному з пристроїв",
   "dlnaLinkSubtitle": "Під’єднання до комп’ютера чи телефона та доступ до завантажень із телевізора",
   "linkPhoneHostSection": "Доступ до цього телефона",
-  "linkPhoneHostSubtitle": "Інші телефони можуть переглядати й слухати ваші пісні, поки Mosix відкрито або він грає",
+  "linkPhoneHostSubtitle": "Інші телефони можуть переглядати й слухати ваші пісні, поки Audenic відкрито або він грає",
   "linkPhoneHostAndroidSubtitle": "На сполучених телефонах можна переглядати й слухати ваші пісні, навіть коли екран цього телефона вимкнено",
   "linkPhoneHostActive": "Спільний доступ для інших телефонів увімкнено",
   "linkPhoneHostNameHint": "Інші телефони показуватимуть цю назву, коли знайдуть цей телефон",
   "linkPhoneHostSecurityCodeHint": "Під час сполучення інший телефон показує той самий код",
   "linkPhoneHostPairSubtitle": "Показати код для введення на іншому телефоні",
-  "linkPhoneHostPairInstructions": "Відкрийте Mosix на іншому телефоні, виберіть цей телефон і введіть цей код.",
+  "linkPhoneHostPairInstructions": "Відкрийте Audenic на іншому телефоні, виберіть цей телефон і введіть цей код.",
   "linkPhoneHostPairCheckCode": "Переконайтеся, що на іншому телефоні відображається код безпеки {code}.",
   "linkPhoneHostRevokeMessage": "Щоб знову під’єднатися до цього телефона, потрібно буде виконати нове сполучення.",
   "linkMetadataUpdateTitle": "Оновити метадані",
@@ -11308,7 +11308,7 @@
   "linkPublicUrlError": "Введіть адресу, що починається з https:// і закінчується іменем сайту.",
   "linkStateConnectedInternet": "Під’єднано через інтернет",
   "linkPublicIdentityTitle": "Публічна адреса веде не туди",
-  "linkPublicIdentityMessage": "За публічною адресою {name} тепер відповідає інший пристрій, тому Mosix використовує домашню мережу. Змініть або вилучіть адресу.",
+  "linkPublicIdentityMessage": "За публічною адресою {name} тепер відповідає інший пристрій, тому Audenic використовує домашню мережу. Змініть або вилучіть адресу.",
   "linkPublicUrlChange": "Змінити адресу",
   "linkDesktopPairRequestTitle": "Дозволити {name}?",
   "linkDesktopPairCompareMessage": "{name} ({address}) запитує сполучення з цим комп’ютером. Дозвольте, лише якщо на вашому телефоні показано цей код.",
@@ -11408,7 +11408,7 @@
   "downloadFromNamed": "Завантажити з {name}",
   "downloadFromAdd": "Додати розширення",
   "downloadFromAll": "Усі розширення",
-  "noticeVersionOut": "Вийшла Mosix {version}",
+  "noticeVersionOut": "Вийшла Audenic {version}",
   "noticeVersionText": "Відкрийте, щоб побачити, що змінилося",
   "noticeVersionSkip": "Пропустити цю",
   "noticeNewEpisode": "Новий епізод",
@@ -11431,7 +11431,7 @@
   "outsideNotices": "Сповіщати про",
   "outsideNoticeDownloads": "Завершені завантаження",
   "outsideNoticeLibrary": "Нові пісні в бібліотеці",
-  "outsideNoticeVersions": "Нові версії Mosix",
+  "outsideNoticeVersions": "Нові версії Audenic",
   "outsideNoticeVersionsOff": "Спершу увімкніть «{setting}»",
   "outsideWidgets": "Віджети",
   "outsideDownloadsWidget": "Налаштувати віджет завантажень",
@@ -11452,33 +11452,33 @@
   "updateStoppedAnew": "Воно не дійшло до кінця. Наступна спроба почнеться спочатку.",
   "updateReadyTitle": "Готово до встановлення",
   "updateReadyAndroid": "Android запитає ще раз. Пісні, плейлисти й налаштування залишаться як є.",
-  "updateReadyComputer": "Mosix закриється на хвильку й відкриється знову. Пісні, плейлисти й налаштування залишаться як є.",
-  "updateReadyMac": "Mosix закриється й покаже нову версію в окремому вікні. Перетягніть її там до «Програм» і знову відкрийте Mosix.",
+  "updateReadyComputer": "Audenic закриється на хвильку й відкриється знову. Пісні, плейлисти й налаштування залишаться як є.",
+  "updateReadyMac": "Audenic закриється й покаже нову версію в окремому вікні. Перетягніть її там до «Програм» і знову відкрийте Audenic.",
   "updateCloseAndInstall": "Закрити й установити",
   "updateNotInstalled": "Встановлення не почалося. Спробуйте ще раз.",
   "updateCatchUpTitle": "Час надолужити",
-  "updateCatchUpText": "{count, plural, one{Mosix {current} більше не підтримується. Одне оновлення перенесе вас через {count} версію, а пісні й плейлисти залишаться як є.} few{Mosix {current} більше не підтримується. Одне оновлення перенесе вас через {count} версії, а пісні й плейлисти залишаться як є.} many{Mosix {current} більше не підтримується. Одне оновлення перенесе вас через {count} версій, а пісні й плейлисти залишаться як є.} other{Mosix {current} більше не підтримується. Одне оновлення перенесе вас через {count} версії, а пісні й плейлисти залишаться як є.}}",
+  "updateCatchUpText": "{count, plural, one{Audenic {current} більше не підтримується. Одне оновлення перенесе вас через {count} версію, а пісні й плейлисти залишаться як є.} few{Audenic {current} більше не підтримується. Одне оновлення перенесе вас через {count} версії, а пісні й плейлисти залишаться як є.} many{Audenic {current} більше не підтримується. Одне оновлення перенесе вас через {count} версій, а пісні й плейлисти залишаться як є.} other{Audenic {current} більше не підтримується. Одне оновлення перенесе вас через {count} версії, а пісні й плейлисти залишаться як є.}}",
   "updateNewIn": "Нове в {version}",
   "updateMissed": "Що ви пропустили",
   "updateMore": "Ще",
   "folderLostTitle": "Ваша тека недоступна",
-  "folderLostText": "Mosix більше не може зберігати в {folder}. Виберіть теку знову або дозвольте Mosix використовувати власну.",
+  "folderLostText": "Audenic більше не може зберігати в {folder}. Виберіть теку знову або дозвольте Audenic використовувати власну.",
   "folderChoose": "Вибрати теку",
-  "folderLetChoose": "Нехай вибере Mosix",
+  "folderLetChoose": "Нехай вибере Audenic",
   "folderBackTitle": "Знову на місці",
   "folderBackText": "Завантаження зберігаються в {folder}.",
   "folderAgainTitle": "Виберіть теку ще раз",
-  "folderAgainText": "Android просить вас указати, яку теку може використовувати Mosix. Виберіть теку з музикою один раз, і завантаження працюватимуть далі.",
+  "folderAgainText": "Android просить вас указати, яку теку може використовувати Audenic. Виберіть теку з музикою один раз, і завантаження працюватимуть далі.",
   "folderAgainDone": "Оце й усе",
   "announcementGotIt": "Зрозуміло",
   "verificationTitle": "Завершіть у браузері",
-  "verificationText": "{extension} перевіряє, що ви не робот. Сторінка відкрита у браузері, Mosix чекає тут.",
+  "verificationText": "{extension} перевіряє, що ви не робот. Сторінка відкрита у браузері, Audenic чекає тут.",
   "verificationTextClosed": "{extension} перевіряє, що ви не робот. Сторінка не відкрилася сама: відкрийте її тут або скопіюйте посилання.",
   "verificationPaste": "Вставити відповідь із браузера",
   "verificationOpen": "Відкрити сторінку",
   "verificationAgain": "Відкрити сторінку знову",
   "verificationDoneTitle": "Підтверджено",
-  "verificationDoneText": "Mosix продовжить без вашої допомоги.",
+  "verificationDoneText": "Audenic продовжить без вашої допомоги.",
   "batchAllDone": "Усе готово",
   "batchRunInBackground": "Продовжити у фоні",
   "updateInstall": "Установити",
@@ -11492,7 +11492,7 @@
   "outputUsbDacHint": "Режим bit-perfect мікшера Android: без передискретизації та змішування",
   "outputUsbDacNeedsAndroid": "Потрібен Android 14 або новіший",
   "outputUsbDirect": "USB-ЦАП, напряму",
-  "outputUsbDirectHint": "Власний USB-драйвер Mosix: PCM, DoP і нативний DSD",
+  "outputUsbDirectHint": "Власний USB-драйвер Audenic: PCM, DoP і нативний DSD",
   "outputHiResPlayer": "Hi-Res-плеєр",
   "outputHiResPlayerHint": "AAudio, відкривається з частотою кожної пісні",
   "outputConnected": "Під’єднано: {name}",
@@ -11576,16 +11576,16 @@
   "lockPlayerWhilePaused": "Показувати й на паузі",
   "lockPlayerSwipe": "Перемикати пісні проведенням",
   "lockPlayerUnlock": "Розблокувати",
-  "lockPlayerAllowTitle": "Показувати Mosix на екрані блокування?",
-  "lockPlayerAllowMessage": "Android просить один дозвіл: «Показ поверх інших додатків». На наступній сторінці знайдіть Mosix й увімкніть його. Mosix використовує його лише для цього плеєра.",
+  "lockPlayerAllowTitle": "Показувати Audenic на екрані блокування?",
+  "lockPlayerAllowMessage": "Android просить один дозвіл: «Показ поверх інших додатків». На наступній сторінці знайдіть Audenic й увімкніть його. Audenic використовує його лише для цього плеєра.",
   "lockPlayerNotAllowed": "Потрібен дозвіл",
-  "lockPlayerNotAllowedMessage": "Увімкніть «Показ поверх інших додатків» для Mosix. Доти плеєр не з'явиться на екрані блокування.",
+  "lockPlayerNotAllowedMessage": "Увімкніть «Показ поверх інших додатків» для Audenic. Доти плеєр не з'явиться на екрані блокування.",
   "lockPlayerMaker": "Не з'являється?",
   "lockPlayerMakerAllow": "Дозволити «Показувати на екрані блокування»",
   "lockPlayerMakerAllowSubtitle": "На цьому телефоні є ще один дозвіл, серед дозволів додатка",
   "lockPlayerIdleTitle": "Екран простою",
   "lockPlayerIdleSubtitle": "Пісня, що грає, поки комп'ютером ніхто не користується",
   "lockPlayerIdleShow": "Показувати, коли комп'ютер простоює",
-  "lockPlayerIdleShowSubtitle": "Поки пісня грає у вікні Mosix. Будь-який рух закриває його.",
+  "lockPlayerIdleShowSubtitle": "Поки пісня грає у вікні Audenic. Будь-який рух закриває його.",
   "lockPlayerIdleAfter": "Показувати через"
 }

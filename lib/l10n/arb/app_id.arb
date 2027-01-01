@@ -12,7 +12,7 @@
   "deviceTransferFormat": "Format audio",
   "deviceTransferOriginal": "File asli",
   "deviceTransferPlaylist": "Simpan playlist {format}",
-  "deviceTransferRefresh": "Memperbarui playlist yang dibuat Mosix di sini. Lagu tidak akan dihapus.",
+  "deviceTransferRefresh": "Memperbarui playlist yang dibuat Audenic di sini. Lagu tidak akan dihapus.",
   "deviceTransferSpace": "{space} tersedia",
   "deviceTransferSpaceUnknown": "Ruang tersedia tidak diketahui",
   "deviceTransferUnavailable": "{count} tidak tersedia atau hanya online",
@@ -71,7 +71,7 @@
   "linkFileDeleting": "Menghapus...",
   "linkFileReading": "Membaca tag...",
   "linkFileSavingCover": "Menyimpan cover art...",
-  "linkFileJobsUnsupported": "Perbarui Mosix di komputer agar file musiknya bisa dikelola dari HP ini.",
+  "linkFileJobsUnsupported": "Perbarui Audenic di komputer agar file musiknya bisa dikelola dari HP ini.",
   "linkFileSelectionOneDevice": "Pilih lagu dari satu komputer yang terhubung (maksimal 100 lagu).",
   "linkFileChangesUnavailable": "Lagu di {name} tidak dapat diubah dari ponsel ini.",
   "linkFileCancelHint": "Hentikan setelah lagu yang sedang diproses",
@@ -199,7 +199,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "Akses jaringan lokal tak diizinkan. Izinkan Perangkat di sekitar untuk Mosix di Setelan Android, lalu coba lagi.",
+  "networkErrorLocalPermission": "Akses jaringan lokal tak diizinkan. Izinkan Perangkat di sekitar untuk Audenic di Setelan Android, lalu coba lagi.",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -384,7 +384,7 @@
   "usbBitPerfectDescription": "Pertahankan kualitas audio di perangkat output yang didukung. Pilih Direct USB atau AAudio Exclusive di bawah; juga, output USB Android butuh Android 14+. Berlaku di lagu selanjutnya, tanpa AutoMix & normalisasi. Mungkin Anda tidak dapat mengatur volume.",
   "usbHardwareVolume": "Volume hardware DAC",
   "usbVolumeWarningTitle": "Periksa volume Anda",
-  "usbVolumeWarning": "Memutar dengan Direct USB akan membuat suara lebih keras dari biasanya, dan tombol volume mungkin tidak akan berfungsi. Pelankan volume DAC atau amplifier Anda sebelum mendengar. Bila mendukung, Mosix mengatur volume DAC pada -40dB saat terhubung; tapi ini tidak menjamin suara akan berada di batas aman.",
+  "usbVolumeWarning": "Memutar dengan Direct USB akan membuat suara lebih keras dari biasanya, dan tombol volume mungkin tidak akan berfungsi. Pelankan volume DAC atau amplifier Anda sebelum mendengar. Bila mendukung, Audenic mengatur volume DAC pada -40dB saat terhubung; tapi ini tidak menjamin suara akan berada di batas aman.",
   "usbVolumeAccept": "Saya paham",
   "usbVolumeUnavailable": "Pemutaran dijeda karena kontrol volume pada hardware DAC tidak dapat diverifikasi. Turunkan volume DAC atau Amplifier, lalu hidupkan volume output tetap bila dibutuhkan lalu putar lagi.",
   "usbFixedVolume": "Izinkan volume tetap output USB",
@@ -396,8 +396,8 @@
   "exclusiveOutputWindows": "Mode eksklusif WASAPI",
   "exclusiveOutputMacos": "Akses eksklusif (hog mode)",
   "exclusiveOutputLinux": "Output ALSA langsung",
-  "exclusiveOutputDescriptionWindows": "Lewati mixer Windows agar output mengikuti sample rate dan bit depth tiap lagu. Aplikasi lain tidak bisa memutar suara selama Mosix memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
-  "exclusiveOutputDescriptionMacos": "Pegang perangkat output khusus untuk Mosix dan ubah ke sample rate dan bit depth tiap lagu, agar Core Audio tidak melakukan resampling. Aplikasi lain tidak bisa memutar suara selama Mosix memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
+  "exclusiveOutputDescriptionWindows": "Lewati mixer Windows agar output mengikuti sample rate dan bit depth tiap lagu. Aplikasi lain tidak bisa memutar suara selama Audenic memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
+  "exclusiveOutputDescriptionMacos": "Pegang perangkat output khusus untuk Audenic dan ubah ke sample rate dan bit depth tiap lagu, agar Core Audio tidak melakukan resampling. Aplikasi lain tidak bisa memutar suara selama Audenic memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
   "exclusiveOutputDescriptionLinux": "Putar langsung ke perangkat hardware ALSA, melewati PipeWire atau PulseAudio, agar output mengikuti sample rate dan bit depth tiap lagu. Perangkat harus bebas: sound server melepas kartu yang menganggur setelah beberapa detik, atau ubah profilnya ke Off. AutoMix dan preview mati di mode ini.",
   "exclusiveOutputPending": "Perangkat diambil saat lagu diputar.",
   "exclusiveOutputActive": "Diputar dalam mode eksklusif.",
@@ -446,7 +446,7 @@
   "cacheMotionArtworkDesc": "Video album yang didownload. Menghapusnya tidak akan menghapus file musik dan cover biasa.",
   "nowPlayingVolume": "Volume",
   "@nowPlayingVolume": {
-    "description": "System volume control label in the Mosix player"
+    "description": "System volume control label in the Audenic player"
   },
   "playbackSeekBar": "Posisi pemutaran",
   "@playbackSeekBar": {
@@ -464,14 +464,14 @@
   "appearanceFullLiquidGlass": "Liquid Glass penuh",
   "appearanceFullLiquidGlassSubtitle": "Biaskan latar navbar dan mini-player jika renderer perangkat mendukungnya.",
   "appearanceGlassOutlines": "Garis tepi kaca",
-  "appearanceGlassOutlinesSubtitle": "Tampilkan garis dekoratif di tepi kaca Mosix. Mematikannya tetap mempertahankan blur dan pembiasan.",
-  "appearanceGlassClaritySubtitle": "Atur kebeningan kaca menu dan navigasi Mosix. Kontras teks tetap terjaga.",
+  "appearanceGlassOutlinesSubtitle": "Tampilkan garis dekoratif di tepi kaca Audenic. Mematikannya tetap mempertahankan blur dan pembiasan.",
+  "appearanceGlassClaritySubtitle": "Atur kebeningan kaca menu dan navigasi Audenic. Kontras teks tetap terjaga.",
   "appearanceGlassTinted": "Berwarna",
   "appearanceGlassClear": "Bening",
   "appearanceGlassClearPerformance": "Kaca yang terlalu bening dapat memperlambat performa perangkat lama. Kurangi kebeningan jika perlu.",
   "appearanceGlassClarityBlurOff": "Efek kaca mati di perangkat ini. Hidupkan \"{setting}\" untuk atur kebeningan kaca.",
   "@appearanceGlassClarityBlurOff": {
-    "description": "Shown under the disabled glass clarity slider when the device renders Mosix glass without blur. The placeholder is the name of the force-blur toggle.",
+    "description": "Shown under the disabled glass clarity slider when the device renders Audenic glass without blur. The placeholder is the name of the force-blur toggle.",
     "placeholders": {
       "setting": {
         "type": "String"
@@ -494,7 +494,7 @@
   },
   "@@locale": "id",
   "@@last_modified": "2026-04-28",
-  "appName": "Mosix",
+  "appName": "Audenic",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -866,7 +866,7 @@
     "description": "Subtitle for the primary-artist tag mode. Applies when downloading and re-enriching; manual edits keep what the user typed."
   },
   "optionsStartupTab": "Tab awal",
-  "optionsStartupTabSubtitle": "Pilih tab yang terbuka saat memulai Mosix.",
+  "optionsStartupTabSubtitle": "Pilih tab yang terbuka saat memulai Audenic.",
   "optionsSettingsTab": "Tab Setelan",
   "optionsSettingsTabSubtitle": "Tampilkan Setelan di bilah navigasi sebagai pengganti Radio",
   "optionsExtensionStore": "Repo",
@@ -1023,7 +1023,7 @@
   },
   "aboutServiceStatus": "Status layanan",
   "@aboutServiceStatus": {
-    "description": "Link to the status page of the Mosix online services"
+    "description": "Link to the status page of the Audenic online services"
   },
   "aboutReportIssue": "Laporkan masalah",
   "@aboutReportIssue": {
@@ -1377,7 +1377,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mosix butuh akses penyimpanan untuk menyimpan hasil download.",
+  "setupStorageDescription": "Audenic butuh akses penyimpanan untuk menyimpan hasil download.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -1421,7 +1421,7 @@
     "description": "Skip button text"
   },
   "setupNearbyEnable": "Izinkan Perangkat di Sekitar",
-  "setupNearbyDescription": "Mosix Link memakainya untuk menemukan perangkatmu yang lain di jaringan yang sama, dan penyimpanan jaringan memerlukannya untuk menjangkau server di rumah.",
+  "setupNearbyDescription": "Audenic Link memakainya untuk menemukan perangkatmu yang lain di jaringan yang sama, dan penyimpanan jaringan memerlukannya untuk menjangkau server di rumah.",
   "setupNearbyGranted": "Perangkat di Sekitar Diizinkan!",
   "permissionNearbyDevices": "Perangkat di sekitar",
   "setupNext": "Lanjut",
@@ -1647,8 +1647,8 @@
     }
   },
   "duplicatesKeep": "Simpan",
-  "duplicatesVerificationNote": "File akan dihapus secara permanen. Mosix melewati salinan jika tidak dapat memastikan kedua file berisi lagu yang sama dan audio yang disimpan bisa diputar.",
-  "duplicatesVerificationFailed": "Sebagian file tetap disimpan karena Mosix tidak bisa memastikan kecocokan lagu atau membaca audio yang akan disimpan. Periksa akses folder dan coba fitur Cari Download yang Dipindah.",
+  "duplicatesVerificationNote": "File akan dihapus secara permanen. Audenic melewati salinan jika tidak dapat memastikan kedua file berisi lagu yang sama dan audio yang disimpan bisa diputar.",
+  "duplicatesVerificationFailed": "Sebagian file tetap disimpan karena Audenic tidak bisa memastikan kecocokan lagu atau membaca audio yang akan disimpan. Periksa akses folder dan coba fitur Cari Download yang Dipindah.",
   "duplicatesChecking": "Memeriksa audio lagu {current} dari {total}…",
   "duplicatesEmpty": "Tidak menemukan lagu duplikat.",
   "@duplicatesEmpty": {
@@ -2254,15 +2254,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "Image disk terbuka di Finder. Keluar dari Mosix, lalu tarik Mosix dari image disk ke Aplikasi dan ganti versi lamanya.",
+  "updateMacInstallHint": "Image disk terbuka di Finder. Keluar dari Audenic, lalu tarik Audenic dari image disk ke Aplikasi dan ganti versi lamanya.",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Keluar Mosix",
+  "updateQuitApp": "Keluar Audenic",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "Pembaruan telah dipasang. Mulai ulang Mosix untuk menggunakannya.",
+  "updateReadyToRestart": "Pembaruan telah dipasang. Mulai ulang Audenic untuk menggunakannya.",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3311,7 +3311,7 @@
   "appearancePlayerWidgetUnavailable": "Editor widget pemutar tidak dapat dibuka.",
   "appearanceDesktopSongsTable": "Lagu sebagai tabel penuh",
   "@appearanceDesktopSongsTable": {
-    "description": "Toggle on a computer in the Mosix style: the Library Songs page is a striped table across the window with columns such as Time, Genre and Quality"
+    "description": "Toggle on a computer in the Audenic style: the Library Songs page is a striped table across the window with columns such as Time, Genre and Quality"
   },
   "appearanceDesktopSongsTableSubtitle": "Baris bergaris selebar jendela dengan lebih banyak kolom. Matikan untuk daftar yang lama",
   "@appearanceDesktopSongsTableSubtitle": {
@@ -3795,7 +3795,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Hapus folder ini dan lagu di dalamnya dari Mosix? File audio di perangkat tidak akan dihapus.",
+  "libraryRemoveFolderMessage": "Hapus folder ini dan lagu di dalamnya dari Audenic? File audio di perangkat tidak akan dihapus.",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -4033,13 +4033,13 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mosix butuh akses penyimpanan untuk memindai Koleksi musik Anda. Mohon berikan perizinan di Setelan.",
+  "libraryStorageAccessMessage": "Audenic butuh akses penyimpanan untuk memindai Koleksi musik Anda. Mohon berikan perizinan di Setelan.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
   "librarySourceDownloaded": "Didownload",
   "@librarySourceDownloaded": {
-    "description": "Badge for tracks downloaded via Mosix"
+    "description": "Badge for tracks downloaded via Audenic"
   },
   "librarySourceLocal": "Lokal",
   "@librarySourceLocal": {
@@ -4188,7 +4188,7 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Selamat datang di Mosix!",
+  "tutorialWelcomeTitle": "Selamat datang di Audenic!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
@@ -4587,9 +4587,9 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByMosixStyle": "Tidak dipakai di gaya Mosix.",
-  "@playbackNotUsedByMosixStyle": {
-    "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Mosix style"
+  "playbackNotUsedByAudenicStyle": "Tidak dipakai di gaya Audenic.",
+  "@playbackNotUsedByAudenicStyle": {
+    "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Audenic style"
   },
   "metadataProviderOrderInfo": "Provider ditanya sesuai urutan ini, dari atas ke bawah.",
   "@metadataProviderOrderInfo": {
@@ -5267,7 +5267,7 @@
   },
   "libraryBrowseNoMatches": "Tidak ada yang cocok",
   "@libraryBrowseNoMatches": {
-    "description": "Mosix Library albums, artists or genres page when a search or filter matches nothing"
+    "description": "Audenic Library albums, artists or genres page when a search or filter matches nothing"
   },
   "libraryMixEmpty": "Tidak ada lagu lagi di sini",
   "@libraryMixEmpty": {
@@ -5674,7 +5674,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mosix kini menggunakan Android Storage Access (SAF) untuk mendownload. Ini memperbaiki eror \"izin ditolak\" di Android 10+.",
+  "safMigrationMessage1": "Audenic kini menggunakan Android Storage Access (SAF) untuk mendownload. Ini memperbaiki eror \"izin ditolak\" di Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -5754,7 +5754,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "File ini bukan cadangan Mosix yang valid",
+  "backupInvalidFile": "File ini bukan cadangan Audenic yang valid",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -5939,9 +5939,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "Folder bawaan",
-  "storageAutomaticDownloadFolder": "Menyimpan di folder Download/Mosix, atau di data aplikasi",
+  "storageAutomaticDownloadFolder": "Menyimpan di folder Download/Audenic, atau di data aplikasi",
   "storageSafRecommended": "Pilih folder (Disarankan)",
-  "storageDownloadFolderHint": "Begitu pemilih folder Android terbuka, buka folder Download dan pilih Mosix. Jika belum ada, buat folder baru, lalu ketuk Gunakan folder ini untuk memberi akses.",
+  "storageDownloadFolderHint": "Begitu pemilih folder Android terbuka, buka folder Download dan pilih Audenic. Jika belum ada, buat folder baru, lalu ketuk Gunakan folder ini untuk memberi akses.",
   "downloadFolderAccessLostTitle": "Akses folder download hilang",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -7264,7 +7264,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Mendownload Mosix v{version}",
+  "notifDownloadingUpdate": "Mendownload Audenic v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -7292,7 +7292,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mosix v{version} telah diunduh. Ketuk untuk memasang.",
+  "notifUpdateReadyBody": "Audenic v{version} telah diunduh. Ketuk untuk memasang.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -7849,8 +7849,8 @@
     "description": "Why a feed could not be read: it is larger than the app reads"
   },
   "podcastFeedErrorNotAFeed": "Tautan ini tidak mengarah ke feed podcast.",
-  "podcastNoPublicFeed": "Mosix belum menemukan feed RSS publik untuk podcast ini. Kamu bisa mendengarkannya di situs podcast.",
-  "podcastEpisodeNotFound": "Mosix belum bisa memastikan episode mana yang cocok di feed RSS publik. Kamu bisa mendengarkannya di halaman episode.",
+  "podcastNoPublicFeed": "Audenic belum menemukan feed RSS publik untuk podcast ini. Kamu bisa mendengarkannya di situs podcast.",
+  "podcastEpisodeNotFound": "Audenic belum bisa memastikan episode mana yang cocok di feed RSS publik. Kamu bisa mendengarkannya di halaman episode.",
   "@podcastFeedErrorNotAFeed": {
     "description": "Why a feed could not be read: the page is not a feed"
   },
@@ -8671,7 +8671,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "Bagikan link dari situs ini ke Mosix dan ekstensi ini akan menanganinya.",
+  "extensionCustomUrlHandlingShareHint": "Bagikan link dari situs ini ke Audenic dan ekstensi ini akan menanganinya.",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -8898,7 +8898,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Putar musik langsung di Mosix",
+  "libraryBuiltInPreviewPlayerSubtitle": "Putar musik langsung di Audenic",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -9372,8 +9372,8 @@
   "linkDeviceWhyTogether": "Sedang memutar bersama",
   "linkDeviceMoveWaiting": "Menunggu mulai diputar",
   "linkDeviceMoveNoAnswer": "{name} tidak menjawab, jadi pemutaran tetap di tempat semula.",
-  "linkDeviceMoveRefused": "{name} tidak mengizinkan ini. Izin ini bisa diaktifkan di Mosix Link pada {name}.",
-  "linkDeviceMoveSourceRefused": "{name} tidak mengizinkan musiknya dipindahkan. Izin ini bisa diaktifkan di Mosix Link pada {name}.",
+  "linkDeviceMoveRefused": "{name} tidak mengizinkan ini. Izin ini bisa diaktifkan di Audenic Link pada {name}.",
+  "linkDeviceMoveSourceRefused": "{name} tidak mengizinkan musiknya dipindahkan. Izin ini bisa diaktifkan di Audenic Link pada {name}.",
   "linkDeviceMoveLocked": "Antrean {name} dikunci, jadi tidak ada yang dipindahkan.",
   "linkDeviceMoveAway": "{name} sedang tidak terhubung.",
   "linkDeviceTakesOver": "Mengambil alih dari {name}",
@@ -9389,7 +9389,7 @@
   "linkPlayTogetherLater": "Lebih lambat",
   "linkPlayTogetherTimingHint": "Geser lebih awal jika ponsel ini terdengar terlambat, seperti dengan Bluetooth",
   "linkPlayTogetherFailed": "Tidak dapat memutar bersama {name}",
-  "linkPlayTogetherNeedsUpdate": "Perbarui Mosix di {name} untuk memutar bersama",
+  "linkPlayTogetherNeedsUpdate": "Perbarui Audenic di {name} untuk memutar bersama",
   "linkDesktopDownloads": "Download di {name}",
   "linkHandoffStarted": "Diputar di {name}",
   "linkHandoffSending": "Mengirim lagu ini ke {name}...",
@@ -9399,16 +9399,16 @@
   "linkContinueSkipped": "Tidak ada di ponsel ini: {titles}",
   "linkContinueNotFound": "Tidak ada satu pun lagu ini di ponsel ini",
   "linkRequestFailed": "Tidak dapat menghubungi {name}",
-  "linkRefusedPlayer": "{name} tidak mengizinkan perangkat ini mengontrol pemutarnya. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedCatalog": "{name} tidak mengizinkan perangkat ini menjelajahi Koleksinya. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedStream": "{name} tidak mengizinkan perangkat ini memutar lagunya. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedTransfers": "{name} tidak mengizinkan perangkat ini menyalin lagu. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedCollections": "{name} tidak mengizinkan perangkat ini menyinkronkan playlist, lagu Disukai, dan riwayat. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedSettings": "{name} tidak mengizinkan perangkat ini menyinkronkan pengaturan. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedFiles": "{name} tidak mengizinkan perangkat ini mengubah atau menghapus filenya. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedOther": "{name} tidak mengizinkan perangkat ini melakukan itu. Anda bisa mengizinkannya di Mosix Link pada {name}.",
-  "linkRefusedHereTransfers": "Perangkat ini tidak mengizinkan {name} menyalin lagu ke sini. Anda bisa mengizinkannya di Mosix Link, pada halaman {name}.",
-  "linkRefusedHereOther": "Perangkat ini tidak mengizinkan {name} melakukan itu. Anda bisa mengizinkannya di Mosix Link, pada halaman {name}.",
+  "linkRefusedPlayer": "{name} tidak mengizinkan perangkat ini mengontrol pemutarnya. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedCatalog": "{name} tidak mengizinkan perangkat ini menjelajahi Koleksinya. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedStream": "{name} tidak mengizinkan perangkat ini memutar lagunya. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedTransfers": "{name} tidak mengizinkan perangkat ini menyalin lagu. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedCollections": "{name} tidak mengizinkan perangkat ini menyinkronkan playlist, lagu Disukai, dan riwayat. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedSettings": "{name} tidak mengizinkan perangkat ini menyinkronkan pengaturan. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedFiles": "{name} tidak mengizinkan perangkat ini mengubah atau menghapus filenya. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedOther": "{name} tidak mengizinkan perangkat ini melakukan itu. Anda bisa mengizinkannya di Audenic Link pada {name}.",
+  "linkRefusedHereTransfers": "Perangkat ini tidak mengizinkan {name} menyalin lagu ke sini. Anda bisa mengizinkannya di Audenic Link, pada halaman {name}.",
+  "linkRefusedHereOther": "Perangkat ini tidak mengizinkan {name} melakukan itu. Anda bisa mengizinkannya di Audenic Link, pada halaman {name}.",
   "linkDownloadOnDesktop": "Download di {name}",
   "linkDownloadQueuedOnDesktop": "{count, plural, other{{count} lagu masuk antrean di {name}}}",
   "linkOpenOnDesktop": "Buka di {name}",
@@ -9867,11 +9867,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mosix tidak dapat membuka browser secara otomatis. Buka link ini di browser Anda, atau salin manual.",
+  "extensionVerificationHelpMessageManual": "Audenic tidak dapat membuka browser secara otomatis. Buka link ini di browser Anda, atau salin manual.",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "Jika browser tidak terbuka, atau verifikasi berhasil tapi tidak langsung kembali ke Mosix, buka link ini lagu atau salin manual.",
+  "extensionVerificationHelpMessageWaiting": "Jika browser tidak terbuka, atau verifikasi berhasil tapi tidak langsung kembali ke Audenic, buka link ini lagu atau salin manual.",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -10089,7 +10089,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "Artwork memenuhi bagian atas player lalu memudar menjadi blur. Artwork bergerak di Mosix selalu layar penuh",
+  "playerCoverStyleFullScreenDescription": "Artwork memenuhi bagian atas player lalu memudar menjadi blur. Artwork bergerak di Audenic selalu layar penuh",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -10594,7 +10594,7 @@
   },
   "homeLinkConnectedTo": "Terhubung ke {name}",
   "@homeLinkConnectedTo": {
-    "description": "Home row shown while a Mosix Link device is attached; opens the Devices sheet",
+    "description": "Home row shown while a Audenic Link device is attached; opens the Devices sheet",
     "placeholders": {
       "name": {
         "type": "String"
@@ -10603,7 +10603,7 @@
   },
   "homeLinkConnectedDevices": "{count, plural, other{Terhubung ke {count} perangkat}}",
   "@homeLinkConnectedDevices": {
-    "description": "Home row shown while several phones are connected to this Mosix Link host",
+    "description": "Home row shown while several phones are connected to this Audenic Link host",
     "placeholders": {
       "count": {
         "type": "int"
@@ -10624,7 +10624,7 @@
   },
   "homeNewRelease": "Rilis baru",
   "@homeNewRelease": {
-    "description": "Mosix Home: small label on a Top Picks album card, for a new album by a favorite artist"
+    "description": "Audenic Home: small label on a Top Picks album card, for a new album by a favorite artist"
   },
   "homeFromYourLibrary": "Dari Koleksimu",
   "@homeFromYourLibrary": {
@@ -11365,7 +11365,7 @@
   "playbackShuffleWhenEmpty": "Acak Koleksi saat antrean kosong",
   "playbackShuffleWhenEmptyDescription": "Saat mobil, earphone, atau sistem meminta putar dan tidak ada antrean untuk dilanjutkan, putar Koleksi secara acak. Jika mati, tidak ada yang diputar. Permintaan suara tetap memutar. Hanya untuk pemutar bawaan.",
   "playbackStopWhenCleared": "Berhenti saat dihapus dari aplikasi terbaru",
-  "playbackStopWhenClearedDescription": "Menghapus Mosix dari aplikasi terbaru menghentikan pemutaran dan menghilangkan notifikasi pemutar, baik lagu sedang diputar maupun dijeda. Jika mati, musik tetap diputar. Hanya untuk pemutar bawaan.",
+  "playbackStopWhenClearedDescription": "Menghapus Audenic dari aplikasi terbaru menghentikan pemutaran dan menghilangkan notifikasi pemutar, baik lagu sedang diputar maupun dijeda. Jika mati, musik tetap diputar. Hanya untuk pemutar bawaan.",
   "appearanceCustomFont": "Font kustom",
   "appearanceCustomFontSubtitle": "Impor file TTF atau OTF (maksimal 10 MB). Menggantikan font tema dan sistem.",
   "appearanceCustomFontInvalid": "Font tidak dapat dimuat. Pilih file TTF atau OTF yang valid, maksimal 10 MB.",
@@ -11472,7 +11472,7 @@
   "equalizerPresetName": "Nama preset",
   "equalizerImport": "Impor preset",
   "equalizerExport": "Bagikan preset",
-  "equalizerImportInvalid": "Pilih preset equalizer Mosix (JSON) atau daftar filter (teks), maksimal 64 KB.",
+  "equalizerImportInvalid": "Pilih preset equalizer Audenic (JSON) atau daftar filter (teks), maksimal 64 KB.",
   "equalizerSaved": "Preset disimpan",
   "equalizerResetTitle": "Atur ulang equalizer?",
   "equalizerResetDescription": "Kembalikan kurva datar serta pengaturan nada dan dinamika bawaan. Preset tersimpan tetap disimpan.",
@@ -11630,7 +11630,7 @@
   "audioInfoOff": "Nonaktif",
   "audioInfoBypassed": "Dilewati oleh output langsung",
   "audioInfoPlayer": "Pemutar",
-  "audioInfoPlayerValue": "Pemutar bawaan Mosix",
+  "audioInfoPlayerValue": "Pemutar bawaan Audenic",
   "audioInfoSignalPath": "Jalur sinyal",
   "audioInfoPathSystem": "Mixer sistem",
   "audioInfoPathDirect": "USB langsung, melewati mixer sistem",
@@ -11672,7 +11672,7 @@
   "audioInfoBluetoothFormat": "Format codec Bluetooth",
   "audioInfoAndroidNotReported": "Tidak dilaporkan oleh Android",
   "audioInfoBluetoothUnavailable": "Tidak tersedia untuk aplikasi ini",
-  "audioInfoBluetoothUnavailableHint": "Android dapat menampilkan codec aktif di pengaturan Bluetooth tanpa menyediakan informasinya ke Mosix. Codec ini terpisah dari format file lagu.",
+  "audioInfoBluetoothUnavailableHint": "Android dapat menampilkan codec aktif di pengaturan Bluetooth tanpa menyediakan informasinya ke Audenic. Codec ini terpisah dari format file lagu.",
   "audioAnalysisFileBitrate": "Bitrate file rata-rata",
   "audioAnalysisFileBitrateHint": "Termasuk tag dan overhead container. Nilainya dapat berbeda dari bitrate stream audio dan bukan bitrate Bluetooth.",
   "audioCompareAction": "Bandingkan dengan file lain",
@@ -11764,7 +11764,7 @@
   "lyricsPlayerPreviewShort": "Di bawah judul; ketuk untuk lirik lengkap",
   "lyricsPlayerPreviewTranslationShort": "Menggantikan baris asli, kalau lagunya punya",
   "lyricsLockScreenShort": "Menggantikan judul lagu, juga di mobil dan jam tangan",
-  "lyricsLockScreenShortIos": "Menggantikan judul lagu saat Mosix di latar belakang",
+  "lyricsLockScreenShortIos": "Menggantikan judul lagu saat Audenic di latar belakang",
   "lyricsPreferBestTimingEnabledShort": "Waktu terbaik dari provider mana pun; bisa cek lebih banyak",
   "lyricsPreferBestTimingDisabledShort": "Provider pertama yang punya lirik yang dipakai",
   "lyricsAiAutoTranslateShort": "Lirik berjalan saat dibuka; memakai kuotamu",
@@ -11883,10 +11883,10 @@
   "desktopMenuView": "Tampilan",
   "desktopWindowMode": "Mode jendela",
   "desktopCloseBehavior": "Saat jendela ditutup",
-  "desktopCloseHint": "Gunakan ikon di tray atau bilah menu untuk membuka kembali atau menutup Mosix.",
+  "desktopCloseHint": "Gunakan ikon di tray atau bilah menu untuk membuka kembali atau menutup Audenic.",
   "desktopCloseWhileActive": "Lanjutkan pemutaran atau unduhan",
   "desktopCloseAlways": "Selalu berjalan di latar belakang",
-  "desktopShowMosix": "Tampilkan Mosix",
+  "desktopShowAudenic": "Tampilkan Audenic",
   "desktopWindowed": "Berjendela",
   "desktopWindowFullscreen": "Layar penuh",
   "desktopWindowBorderless": "Tanpa bingkai",
@@ -11957,13 +11957,13 @@
   },
   "settingsKeyboardShortcutsSubtitle": "Pintasan keyboard, pintasan global dan Stream Deck",
   "desktopRepeat": "Ganti mode pengulangan",
-  "desktopLocalKeys": "Di Mosix",
+  "desktopLocalKeys": "Di Audenic",
   "desktopGlobalKeys": "Pintasan global",
-  "desktopGlobalHint": "Kontrol pemutaran meski jendela Mosix diminimalkan. Pilih kombinasi yang belum dipakai atau tombol fungsi.",
+  "desktopGlobalHint": "Kontrol pemutaran meski jendela Audenic diminimalkan. Pilih kombinasi yang belum dipakai atau tombol fungsi.",
   "desktopRecordKey": "Tekan pintasan baru. Tekan Esc untuk batal.",
   "desktopUnassigned": "Belum diatur",
   "desktopKeyReserved": "Pilih pintasan lain. Untuk pintasan global, sertakan Ctrl, Alt atau Command, atau gunakan tombol fungsi.",
-  "desktopKeyConflict": "Pintasan ini sudah dipakai Mosix. Hapus dulu atau pilih kombinasi lain.",
+  "desktopKeyConflict": "Pintasan ini sudah dipakai Audenic. Hapus dulu atau pilih kombinasi lain.",
   "desktopKeyUnavailable": "Sistem gagal mendaftarkan pintasan ini. Periksa pengaturan sistem atau coba kombinasi lain.",
   "desktopPlayerApi": "API pemutar lokal",
   "desktopPlayerApiHint": "Izinkan alat di komputer ini membaca lagu saat ini dan mengontrol pemutaran dengan token.",
@@ -12127,7 +12127,7 @@
   "@settingsPodcastFolder": {
     "description": "Settings row that picks the folder downloaded podcast episodes are saved to"
   },
-  "settingsPodcastFolderApp": "Di dalam aplikasi, hanya bisa diputar di Mosix",
+  "settingsPodcastFolderApp": "Di dalam aplikasi, hanya bisa diputar di Audenic",
   "@settingsPodcastFolderApp": {
     "description": "Episode folder row when no folder is chosen and downloads stay in the app's private storage"
   },
@@ -12235,14 +12235,14 @@
   "libraryFoldersLoadFailed": "Tidak dapat membaca folder",
   "libraryGenres": "Genre",
   "libraryGenresEmpty": "Genre muncul di sini setelah lagu yang kamu unduh atau pindai memiliki tag genre.",
-  "linkDesktopSettingsTitle": "Mosix di ponsel",
+  "linkDesktopSettingsTitle": "Audenic di ponsel",
   "linkDesktopSettingsSubtitle": "Putar Koleksi dan kendalikan pemutaran dari ponsel",
-  "linkDesktopEnableTitle": "Bagikan ke Mosix di ponsel",
+  "linkDesktopEnableTitle": "Bagikan ke Audenic di ponsel",
   "linkDesktopEnableSubtitle": "Ponsel dapat menjelajah, memutar, dan download melalui komputer ini di jaringan lokal",
   "linkDesktopStatusStarting": "Memulai",
   "linkDesktopStatusRunning": "Aktif, {count, plural, =0{tidak ada ponsel terhubung} other{{count} ponsel terhubung}}",
   "linkDesktopStatusFailed": "Tidak dapat dimulai: {error}",
-  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Mosix boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
+  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Audenic boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
   "linkDesktopSectionComputer": "Komputer ini",
   "linkDesktopCouldNotStart": "Tidak dapat dimulai",
   "linkDesktopTurnOnSharing": "Nyalakan berbagi",
@@ -12272,7 +12272,7 @@
   "linkDesktopRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke komputer ini.",
   "linkPermissionsIntro": "Apa yang boleh dilakukan {name} di sini. Perubahan langsung berlaku, juga saat perangkat itu terhubung.",
   "linkPermissionsLimited": "Akses terbatas",
-  "linkPermissionsSubsonicOnly": "Aplikasi Subsonic hanya menjangkau musik di sini. Mengontrol pemutar, menyalin lagu, dan sinkronisasi tetap untuk aplikasi Mosix.",
+  "linkPermissionsSubsonicOnly": "Aplikasi Subsonic hanya menjangkau musik di sini. Mengontrol pemutar, menyalin lagu, dan sinkronisasi tetap untuk aplikasi Audenic.",
   "linkPermissionsSectionPlayback": "Pemutaran",
   "linkPermissionsSectionLibrary": "Koleksi",
   "linkPermissionsSectionSync": "Sinkronisasi",
@@ -12300,7 +12300,7 @@
   "linkPermissionNeeds": "Aktifkan {name} dulu",
   "linkComputerPermissionsTitle": "Apa yang boleh dilakukan {name}",
   "linkComputerPermissionsSubtitle": "Pilih apa yang boleh dilakukannya di ponsel ini",
-  "linkComputerPermissionsIntro": "Apa yang boleh dilakukan {name} di ponsel ini. Perubahan langsung berlaku, juga saat komputer itu terhubung. Sakelar di halaman Mosix Link tetap berlaku.",
+  "linkComputerPermissionsIntro": "Apa yang boleh dilakukan {name} di ponsel ini. Perubahan langsung berlaku, juga saat komputer itu terhubung. Sakelar di halaman Audenic Link tetap berlaku.",
   "linkComputerPermissionsSectionSongs": "Lagu di ponsel ini",
   "linkComputerPermissionsUnreadable": "Pilihan untuk {name} tidak dapat dibaca, jadi komputer itu tidak boleh melakukan apa pun di ponsel ini. Atur lagi di bawah.",
   "linkComputerPermissionsNotSaved": "Perubahan tidak tersimpan. {name} tetap boleh melakukan apa yang boleh dilakukannya sebelumnya.",
@@ -12331,9 +12331,9 @@
   "linkDesktopUsername": "Nama pengguna",
   "linkDesktopApiKey": "Kata sandi atau kunci API",
   "linkDesktopCopy": "Salin {label}",
-  "linkDesktopPairInstructions": "Buka Mosix di ponsel, pilih komputer ini, lalu masukkan kode ini.",
+  "linkDesktopPairInstructions": "Buka Audenic di ponsel, pilih komputer ini, lalu masukkan kode ini.",
   "linkDesktopPairCheckCode": "Pastikan ponsel menampilkan kode keamanan {code}.",
-  "linkDesktopPairScan": "Atau ketuk \"Pindai kode\" di Mosix Link pada ponsel yang ingin dipasangkan.",
+  "linkDesktopPairScan": "Atau ketuk \"Pindai kode\" di Audenic Link pada ponsel yang ingin dipasangkan.",
   "linkDesktopPairQrLabel": "Kode pemasangan untuk dipindai",
   "linkDesktopPairExpires": "Kode berakhir dalam {time}",
   "linkDesktopPaired": "Terpasang dengan {name}",
@@ -12371,10 +12371,10 @@
   "linkTransferDesktopView": "Lihat",
   "linkTransferDesktopNothingToSend": "Lagu-lagu ini tidak bisa dikirim sekarang",
   "linkTransferDesktopNothingToSave": "Lagu-lagu ini tidak bisa disimpan sekarang",
-  "linkSettingsTitle": "Mosix di perangkat lain",
+  "linkSettingsTitle": "Audenic di perangkat lain",
   "linkSettingsSubtitle": "Putar dan kendalikan koleksi di komputer atau ponsel lain",
   "linkPageTitle": "Perangkat",
-  "linkPageDescription": "Pasangkan dengan Mosix di komputer atau ponsel lain untuk memutar koleksinya di ponsel ini dan mengendalikan yang diputarnya. Kedua perangkat harus berada di jaringan yang sama.",
+  "linkPageDescription": "Pasangkan dengan Audenic di komputer atau ponsel lain untuk memutar koleksinya di ponsel ini dan mengendalikan yang diputarnya. Kedua perangkat harus berada di jaringan yang sama.",
   "linkPairedSection": "Perangkat terpasang",
   "linkPhoneSection": "Ponsel ini",
   "linkShareSongsTitle": "Tampilkan lagu di perangkat lain",
@@ -12382,7 +12382,7 @@
   "linkCompressUploadsTitle": "Kirim salinan lebih kecil untuk lagu lossless",
   "linkCompressUploadsSubtitle": "Lagu FLAC, ALAC, WAV, dan AIFF dikirim ke komputer sebagai salinan AAC 256 kbps: file lebih kecil dan hemat data, dengan sedikit penurunan kualitas suara. Lagu bisa lebih lama mulai diputar selama ponsel ini mengonversinya",
   "linkShowComputerSongsTitle": "Tampilkan lagu dari perangkat terpasang",
-  "linkShowComputerSongsSubtitle": "Sembunyikan lagu dari perangkat terpasang tanpa memutus Mosix Link. Lagu yang disimpan di ponsel ini tetap ada di Koleksi.",
+  "linkShowComputerSongsSubtitle": "Sembunyikan lagu dari perangkat terpasang tanpa memutus Audenic Link. Lagu yang disimpan di ponsel ini tetap ada di Koleksi.",
   "linkFollowDesktopTitle": "Ikuti pemutaran perangkat lain",
   "linkFollowDesktopSubtitle": "Tampilkan dan kendalikan yang mulai diputar di perangkat lain",
   "linkHideDisconnectedTitle": "Sembunyikan lagu saat tidak terhubung",
@@ -12398,11 +12398,11 @@
   "linkNearbySection": "Di jaringan ini",
   "linkSearching": "Mencari perangkat...",
   "linkNoneFoundTitle": "Tidak ada perangkat ditemukan",
-  "linkNoneFound": "Aktifkan berbagi di Mosix Link pada perangkat lain. Jika perangkat belum muncul, pindai kode QR atau masukkan alamat lokal dan portnya.",
+  "linkNoneFound": "Aktifkan berbagi di Audenic Link pada perangkat lain. Jika perangkat belum muncul, pindai kode QR atau masukkan alamat lokal dan portnya.",
   "linkAddManually": "Tambah lewat alamat",
   "linkManualHost": "Alamat perangkat",
   "linkManualPort": "Port",
-  "linkManualMessage": "Mosix di perangkat lain menampilkan alamat dan port di tempat Anda mengaktifkan berbagi.",
+  "linkManualMessage": "Audenic di perangkat lain menampilkan alamat dan port di tempat Anda mengaktifkan berbagi.",
   "linkContinue": "Lanjutkan",
   "linkStateConnected": "Terhubung",
   "linkStateConnecting": "Menghubungkan...",
@@ -12415,7 +12415,7 @@
   "linkPinMessage": "Masukkan PIN 6 digit yang tampil di perangkat lain.",
   "linkPinField": "PIN",
   "linkPinCode": "Perangkat lain menampilkan kode {code} di samping PIN. Pasangkan hanya jika kodenya sama.",
-  "linkPinNotOpen": "Pemasangan belum dibuka. Mulai pemasangan di Mosix pada perangkat lain untuk menampilkan PIN.",
+  "linkPinNotOpen": "Pemasangan belum dibuka. Mulai pemasangan di Audenic pada perangkat lain untuk menampilkan PIN.",
   "linkPair": "Pasangkan",
   "linkPaired": "Terpasang dengan {name}. Musiknya sedang ditambahkan ke Koleksi.",
   "linkPairedWithoutLibrary": "Terpasang dengan {name}. Lagunya tetap disembunyikan dari Koleksi.",
@@ -12469,45 +12469,45 @@
   "linkErrorTooManyAttempts": "Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi.",
   "linkErrorCertificateTitle": "Perangkat tidak terverifikasi",
   "linkErrorCertificate": "Sertifikat keamanan perangkat tidak cocok dengan yang dilaporkannya. Seseorang di jaringan ini mungkin menyadap koneksi, jadi pemasangan dihentikan.",
-  "linkErrorIncompatible": "Perangkat itu menjalankan versi Mosix yang tidak dapat dipasangkan dengan ponsel ini. Perbarui Mosix di kedua perangkat.",
-  "linkErrorHostOutdated": "Perangkat lain perlu Mosix versi terbaru agar bisa dipasangkan. Perbarui di sana, lalu coba lagi.",
+  "linkErrorIncompatible": "Perangkat itu menjalankan versi Audenic yang tidak dapat dipasangkan dengan ponsel ini. Perbarui Audenic di kedua perangkat.",
+  "linkErrorHostOutdated": "Perangkat lain perlu Audenic versi terbaru agar bisa dipasangkan. Perbarui di sana, lalu coba lagi.",
   "linkErrorCodeExpired": "Kode ini sudah tidak berlaku. Tampilkan kode baru di perangkat lain, lalu pindai.",
   "linkScanCode": "Pindai kode",
   "linkScanCodeSubtitle": "Pasangkan dengan kode yang tampil di perangkat lain",
-  "linkScanHint": "Arahkan kamera ke kode yang ditampilkan Mosix di perangkat lain",
-  "linkScanUnknown": "Ini bukan kode pemasangan, atau berasal dari versi Mosix yang lain.",
-  "linkScanPermission": "Mosix tidak boleh memakai kamera. Izinkan di pengaturan sistem, atau pasangkan dengan PIN.",
+  "linkScanHint": "Arahkan kamera ke kode yang ditampilkan Audenic di perangkat lain",
+  "linkScanUnknown": "Ini bukan kode pemasangan, atau berasal dari versi Audenic yang lain.",
+  "linkScanPermission": "Audenic tidak boleh memakai kamera. Izinkan di pengaturan sistem, atau pasangkan dengan PIN.",
   "linkScanFailed": "Pemindai tidak terbuka. Coba lagi, atau pasangkan dengan PIN.",
-  "linkErrorUnreachable": "Perangkat tidak dapat dijangkau. Pastikan Mosix terbuka di sana dan kedua perangkat berada di jaringan yang sama.",
+  "linkErrorUnreachable": "Perangkat tidak dapat dijangkau. Pastikan Audenic terbuka di sana dan kedua perangkat berada di jaringan yang sama.",
   "linkErrorTimeout": "Perangkat tidak menjawab tepat waktu. Coba lagi.",
   "linkErrorInvalidAddress": "Masukkan alamat dan port yang valid, misalnya 192.168.1.20 dan 47710.",
   "linkErrorFailed": "Pemasangan gagal. Coba lagi.",
   "linkLocalNetworkTitle": "Perlu akses jaringan lokal",
-  "linkLocalNetworkMessage": "Mosix memerlukan akses jaringan lokal untuk menemukan perangkat Anda yang lain dan terhubung ke sana.",
+  "linkLocalNetworkMessage": "Audenic memerlukan akses jaringan lokal untuk menemukan perangkat Anda yang lain dan terhubung ke sana.",
   "linkLocalNetworkAllow": "Izinkan akses",
   "linkWifiOffTitle": "Jaringan lokal tidak terdeteksi",
   "linkWifiOffMessage": "Hubungkan kedua perangkat ke jaringan yang sama, atau gunakan hotspot atau tethering USB.",
   "linkIssueUnauthorized": "{name} tidak lagi menerima ponsel ini. Pasangkan lagi untuk terhubung kembali.",
-  "linkIssueCertificate": "{name} menampilkan sertifikat keamanan yang berbeda. Pasangkan lagi hanya jika Anda memasang ulang atau mengatur ulang Mosix di perangkat tersebut.",
-  "linkIssueIncompatible": "Perbarui Mosix di ponsel ini dan di {name} untuk terhubung.",
+  "linkIssueCertificate": "{name} menampilkan sertifikat keamanan yang berbeda. Pasangkan lagi hanya jika Anda memasang ulang atau mengatur ulang Audenic di perangkat tersebut.",
+  "linkIssueIncompatible": "Perbarui Audenic di ponsel ini dan di {name} untuk terhubung.",
   "dlnaLinkSubtitle": "Hubungkan ke komputer atau ponsel, atau bagikan lagu unduhan ke TV",
   "dlnaSection": "TV dan speaker",
   "dlnaTitle": "Server media DLNA / UPnP",
   "dlnaPrivacy": "Saat fitur ini aktif, siapa pun di Wi-Fi ini bisa melihat dan menyalin lagu unduhan tanpa kata sandi. Gunakan jaringan tepercaya.",
-  "dlnaActive": "Buka Jaringan lokal di VLC pada TV lalu pilih Mosix. Berbagi berhenti saat ponsel keluar dari Wi-Fi ini.",
+  "dlnaActive": "Buka Jaringan lokal di VLC pada TV lalu pilih Audenic. Berbagi berhenti saat ponsel keluar dari Wi-Fi ini.",
   "dlnaNotification": "Membagikan lagu unduhan melalui Wi-Fi ini",
   "dlnaWifi": "Hubungkan ke Wi-Fi dengan alamat IPv4 lalu coba lagi.",
   "dlnaFailed": "Lagu unduhan tidak bisa dibagikan. Periksa koneksi Wi-Fi lalu coba lagi.",
   "dlnaEmpty": "Unduh lagu untuk membagikannya ke TV.",
   "linkPhoneHostSection": "Bagikan ponsel ini",
   "linkPhoneHostTitle": "Bagikan ke ponsel lain",
-  "linkPhoneHostSubtitle": "Ponsel lain dapat menjelajah dan memutar lagu Anda selama Mosix terbuka atau memutar musik",
+  "linkPhoneHostSubtitle": "Ponsel lain dapat menjelajah dan memutar lagu Anda selama Audenic terbuka atau memutar musik",
   "linkPhoneHostAndroidSubtitle": "Ponsel yang dipasangkan dapat menelusuri dan memutar lagu Anda meski layar ponsel ini mati",
   "linkPhoneHostActive": "Berbagi dengan ponsel lain",
   "linkPhoneHostNameHint": "Ponsel lain menampilkan nama ini saat menemukan ponsel ini",
   "linkPhoneHostSecurityCodeHint": "Ponsel lain menampilkan kode yang sama saat dipasangkan",
   "linkPhoneHostPairSubtitle": "Tampilkan kode untuk dimasukkan di ponsel lain",
-  "linkPhoneHostPairInstructions": "Buka Mosix di ponsel lain, pilih ponsel ini, lalu masukkan kode ini.",
+  "linkPhoneHostPairInstructions": "Buka Audenic di ponsel lain, pilih ponsel ini, lalu masukkan kode ini.",
   "linkPhoneHostPairCheckCode": "Pastikan ponsel lain menampilkan kode keamanan {code}.",
   "linkPhoneHostRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke ponsel ini.",
   "playlistEditOrder": "Ubah urutan",
@@ -12598,7 +12598,7 @@
   "lastfmConnect": "Hubungkan Last.fm",
   "lastfmConnecting": "Menghubungkan ke Last.fm...",
   "lastfmFinishConnection": "Selesaikan koneksi",
-  "lastfmAuthorizeHelp": "Izinkan akses di browser, lalu kembali ke Mosix. Jika belum tersambung sendiri, pilih Selesaikan koneksi.",
+  "lastfmAuthorizeHelp": "Izinkan akses di browser, lalu kembali ke Audenic. Jika belum tersambung sendiri, pilih Selesaikan koneksi.",
   "lastfmScrobbling": "Scrobbling",
   "lastfmScrobblingDescription": "Kirim lagu yang Anda dengarkan lewat pemutar bawaan ke Last.fm.",
   "lastfmNowPlaying": "Tampilkan lagu yang diputar",
@@ -12606,7 +12606,7 @@
   "lastfmDisconnect": "Putuskan Last.fm",
   "lastfmConnectionError": "Last.fm tidak dapat dihubungi. Scrobble yang tersimpan akan dikirim ulang secara otomatis.",
   "lastfmStorageError": "Pengaturan Last.fm tidak dapat disimpan. Periksa akses penyimpanan aman perangkat ini lalu coba lagi.",
-  "lastfmAuthorizationPending": "Akses belum disetujui. Selesaikan izin Mosix di browser.",
+  "lastfmAuthorizationPending": "Akses belum disetujui. Selesaikan izin Audenic di browser.",
   "lastfmAuthorizationExpired": "Permintaan koneksi ini kedaluwarsa. Hubungkan kembali untuk melanjutkan.",
   "lastfmReauthenticate": "Koneksi Last.fm Anda kedaluwarsa. Hubungkan kembali untuk melanjutkan scrobbling.",
   "lastfmUnavailable": "Last.fm tidak tersedia pada build ini.",
@@ -12621,7 +12621,7 @@
   "scrobbleServiceConnectionError": "{service} tidak dapat dihubungi. Scrobble yang tersimpan akan dikirim ulang secara otomatis.",
   "scrobbleServiceStorageError": "Pengaturan {service} tidak dapat disimpan. Periksa akses penyimpanan aman perangkat ini lalu coba lagi.",
   "scrobbleServiceReauthenticate": "Koneksi {service} Anda kedaluwarsa. Hubungkan kembali untuk melanjutkan scrobbling.",
-  "scrobbleServiceUnavailable": "{service} sedang tidak menerima scrobble dari Mosix.",
+  "scrobbleServiceUnavailable": "{service} sedang tidak menerima scrobble dari Audenic.",
   "scrobbleServiceRejected": "{service} menolak scrobble. Periksa tag judul dan artis lagu tersebut.",
   "listenBrainzConnectHelp": "Tempel token pengguna dari halaman pengaturan ListenBrainz Anda.",
   "listenBrainzToken": "Token pengguna",
@@ -12921,7 +12921,7 @@
   "networkUploadNoSongs": "Tidak ada lagu yang tersimpan di perangkat ini dalam pilihan ini.",
   "windowsDolbyEngine": "Dolby Atmos lewat Windows",
   "windowsDolbyEngineDescription": "Putar lagu Dolby (E-AC-3 dan AC-4) lewat dekoder Dolby milik Windows, yang mempertahankan Dolby Atmos untuk format suara spasial yang dipilih di setelan suara Windows. Windows menyertakan dekoder E-AC-3; dekoder AC-4 hanya ada di PC yang dipasangi oleh pembuatnya. Equalizer, kecepatan, dan nada tidak berlaku untuk lagu tersebut. Berlaku mulai lagu berikutnya.",
-  "windowsDolbyEngineExclusive": "Output eksklusif sedang hidup: lagu lain diputar dalam mode eksklusif, dan Mosix melepas perangkat selama lagu Dolby diputar lewat Windows dengan Atmos.",
+  "windowsDolbyEngineExclusive": "Output eksklusif sedang hidup: lagu lain diputar dalam mode eksklusif, dan Audenic melepas perangkat selama lagu Dolby diputar lewat Windows dengan Atmos.",
   "windowsDolbyEac3Supported": "E-AC-3: didukung di PC ini.",
   "windowsDolbyEac3Missing": "E-AC-3: tidak ada dekoder di PC ini. Windows edisi N membutuhkan Media Feature Pack.",
   "windowsDolbyAc4Supported": "AC-4: didukung di PC ini.",
@@ -12933,7 +12933,7 @@
   "windowsDolbyLoudnessHomeTheater": "Home theater",
   "windowsDolbyLoudnessMatchDescription": "Lagu Dolby diputar kira-kira sekeras kebanyakan musik. Dekoder menaikkan kenyaringannya, terutama AC-4, yang tanpa itu jauh lebih pelan.",
   "windowsDolbyLoudnessHomeTheaterDescription": "Lagu Dolby diputar di level home theater milik Dolby: jauh lebih pelan dari kebanyakan musik, dengan rentang dinamis penuh. Naikkan volume untuk menyamakan.",
-  "windowsDolbyLoudnessNormalized": "Dengan normalisasi kenyaringan hidup, Mosix mengukur tiap lagu Dolby sekali saat Windows memutarnya, lalu memelankannya ke target normalisasi, seperti lagu dengan tag ReplayGain.",
+  "windowsDolbyLoudnessNormalized": "Dengan normalisasi kenyaringan hidup, Audenic mengukur tiap lagu Dolby sekali saat Windows memutarnya, lalu memelankannya ke target normalisasi, seperti lagu dengan tag ReplayGain.",
   "windowsDolbyLoudnessNormalizedHomeTheater": "Normalisasi kenyaringan tidak bisa menaikkan lagu Dolby, jadi di level ini lagu tersebut tetap di bawah targetnya.",
   "downloadSaveFolderCover": "Simpan Cover Album",
   "downloadSaveFolderCoverSubtitle": "Menambahkan cover album ke foldernya sebagai folder.jpg, untuk album yang punya folder sendiri",
@@ -12945,7 +12945,7 @@
   "artistTopSongs": "Lagu Teratas",
   "lyricsLockScreen": "Lirik di layar kunci",
   "lyricsLockScreenSubtitle": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat ponsel terkunci. Mobil dan jam tangan juga menampilkannya.",
-  "lyricsLockScreenSubtitleIos": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat Mosix berjalan di latar belakang. Mobil dan jam tangan juga menampilkannya.",
+  "lyricsLockScreenSubtitleIos": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat Audenic berjalan di latar belakang. Mobil dan jam tangan juga menampilkannya.",
   "lyricsLockScreenPreference": "Lirik pilihan",
   "lyricsLockScreenPreferenceDescription": "Romanisasi diambil dari lagu atau diolah di perangkat ini, dan terjemahan diambil dari lagu atau terjemahan AI. Baris yang tidak punya versi itu tetap tampil aslinya.",
   "lyricsOriginal": "Asli",
@@ -13211,7 +13211,7 @@
   "lyricsShareAlignCenter": "Tengah",
   "lyricsShareSave": "Simpan",
   "lyricsShareSaved": "Kartu lirik disimpan",
-  "audioInfoLocationLink": "{device} lewat Mosix Link",
+  "audioInfoLocationLink": "{device} lewat Audenic Link",
   "audioInfoBitPerfectUnverified": "Tidak terverifikasi",
   "audioInfoBitPerfectProcessed": "Tidak, pemrosesan audio sedang aktif",
   "recognizeTitle": "Kenali Lagu",
@@ -13237,10 +13237,10 @@
   "recognizeMicrophoneTitle": "Mikrofon tidak tersedia",
   "recognizeMicrophoneMessage": "Tidak ada mikrofon yang tersedia, atau aplikasi lain sedang memakainya.",
   "recognizePermissionTitle": "Akses mikrofon mati",
-  "recognizePermissionMessage": "Mosix memakai mikrofon hanya saat kamu mengenali lagu.",
+  "recognizePermissionMessage": "Audenic memakai mikrofon hanya saat kamu mengenali lagu.",
   "recognizePermissionAllow": "Izinkan Mikrofon",
-  "recognizePlay": "Putar di Mosix",
-  "recognizeSearch": "Telusuri di Mosix",
+  "recognizePlay": "Putar di Audenic",
+  "recognizeSearch": "Telusuri di Audenic",
   "recognizeOpenInShazam": "Buka di Shazam",
   "recognizeListenAgain": "Dengarkan Lagi",
   "recognizeHistory": "Baru Dikenali",
@@ -13277,7 +13277,7 @@
   "reorganizeLibraryScanning": "Memeriksa file kamu…",
   "reorganizeLibraryBusy": "Tunggu download yang sedang berjalan selesai sebelum menata ulang file",
   "reorganizeLibraryNothingTitle": "Sudah Tertata",
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{Tidak ada lagu di folder download kamu untuk ditata ulang. File yang bukan hasil download Mosix ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.} =1{Lagu di folder download kamu sudah mengikuti aturan sekarang.} other{Semua {count} lagu di folder download kamu sudah mengikuti aturan sekarang.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{Tidak ada lagu di folder download kamu untuk ditata ulang. File yang bukan hasil download Audenic ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.} =1{Lagu di folder download kamu sudah mengikuti aturan sekarang.} other{Semua {count} lagu di folder download kamu sudah mengikuti aturan sekarang.}}",
   "reorganizeLibraryConfirmTitle": "Tata ulang {count} file?",
   "reorganizeLibraryConfirmMessage": "Lagu ini akan dipindahkan atau diubah namanya supaya cocok dengan setelan File kamu sekarang, berdasarkan tag-nya. File lirik (.lrc) di sampingnya ikut pindah, dan folder yang jadi kosong dihapus.",
   "reorganizeLibraryExamples": "Contoh:",
@@ -13286,9 +13286,9 @@
   "reorganizeLibraryOutsideFolder": "{count} lagu tersimpan di luar folder download sekarang dan tidak akan diubah.",
   "reorganizeLibraryMissing": "{count} file tidak ditemukan dan akan dilewati.",
   "reorganizeLibraryUntagged": "{count} file tidak punya tag artis dan tidak akan diubah.",
-  "reorganizeLibraryScanHint": "File yang bukan hasil download Mosix baru ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.",
-  "reorganizeLibraryKeepsPlaylistFolders": "Aturan foldermu memakai nama playlist, yang tidak disimpan Mosix untuk download lama, jadi file tetap di foldernya sekarang dan hanya diubah namanya.",
-  "reorganizeLibraryDropsPlaylistFolders": "Mosix tidak menyimpan asal playlist download lama, jadi lagu di dalam folder playlist akan dipindahkan keluar dari sana.",
+  "reorganizeLibraryScanHint": "File yang bukan hasil download Audenic baru ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.",
+  "reorganizeLibraryKeepsPlaylistFolders": "Aturan foldermu memakai nama playlist, yang tidak disimpan Audenic untuk download lama, jadi file tetap di foldernya sekarang dan hanya diubah namanya.",
+  "reorganizeLibraryDropsPlaylistFolders": "Audenic tidak menyimpan asal playlist download lama, jadi lagu di dalam folder playlist akan dipindahkan keluar dari sana.",
   "reorganizeLibrarySafNote": "Folder download kamu dipilih lewat pemilih folder Android, jadi setiap file disalin ke tempat barunya lalu dihapus. Untuk koleksi besar, ini bisa memakan waktu.",
   "reorganizeLibraryConfirmAction": "Pindahkan File",
   "reorganizeLibraryMoving": "Memindahkan file",
@@ -13305,7 +13305,7 @@
   "linkPublicUrlError": "Masukkan alamat yang diawali https://, tanpa apa pun setelah namanya.",
   "linkStateConnectedInternet": "Terhubung lewat internet",
   "linkPublicIdentityTitle": "Alamat publik mengarah ke tempat lain",
-  "linkPublicIdentityMessage": "Alamat publik {name} kini menjawab sebagai perangkat lain, jadi Mosix memakai jaringan rumah kamu. Ubah atau hapus alamatnya.",
+  "linkPublicIdentityMessage": "Alamat publik {name} kini menjawab sebagai perangkat lain, jadi Audenic memakai jaringan rumah kamu. Ubah atau hapus alamatnya.",
   "linkPublicUrlChange": "Ubah alamat",
   "linkPairUsePin": "Pakai PIN saja",
   "linkPairCompareAsking": "Meminta izin ke {name}...",
@@ -13353,13 +13353,13 @@
   "appIconBlack": "Hitam",
   "appIconWhite": "Putih",
   "appearanceHolidayIcon": "Ikon aplikasi Natal",
-  "appearanceHolidayIconSubtitle": "Topi Santa di ikon selama Mosix terbuka, 15 sampai 31 Desember",
+  "appearanceHolidayIconSubtitle": "Topi Santa di ikon selama Audenic terbuka, 15 sampai 31 Desember",
   "appIconHoliday": "Natal",
   "appIconHolidayNote": "Ikon Natal dipakai sampai 31 Desember.",
   "appActionLoved": "Putar Disukai",
   "appActionRecognize": "Kenali lagu",
-  "liveActivityWaiting": "Buka Mosix untuk melanjutkan",
-  "onboardingWelcomeTitle": "Selamat datang di Mosix",
+  "liveActivityWaiting": "Buka Audenic untuk melanjutkan",
+  "onboardingWelcomeTitle": "Selamat datang di Audenic",
   "onboardingWelcomeMessage": "Mari siapkan musikmu.",
   "onboardingLanguageTitle": "Pilih bahasamu",
   "onboardingLanguageMessage": "Bisa diganti nanti di Setelan.",
@@ -13391,7 +13391,7 @@
   "onboardingLookMessage": "Pilih warna. Seluruh aplikasi ikut.",
   "onboardingReadyTitle": "Siap kapan pun kamu siap",
   "onboardingReadyMessage": "Semuanya sudah disiapkan.",
-  "onboardingOpenApp": "Buka Mosix",
+  "onboardingOpenApp": "Buka Audenic",
   "onboardingSkip": "Lewati",
   "onboardingFolderChange": "Ubah",
   "onboardingFolderDropHint": "Atau seret folder ke jendela ini.",
@@ -13474,7 +13474,7 @@
   "listeningStatsRewindHint": "Putar tahunmu sebagai cerita",
   "listeningStatsRecordShort": "Hanya disimpan di perangkat ini. Lagu dihitung setelah 30 detik.",
   "linkPairFindTitle": "Temukan\nperangkat lainmu",
-  "linkPairFindMessage": "Buka Mosix di kedua perangkat pada jaringan lokal yang sama.",
+  "linkPairFindMessage": "Buka Audenic di kedua perangkat pada jaringan lokal yang sama.",
   "linkPairTapDevice": "Ketuk perangkat untuk menghubungkannya.",
   "linkPairFailedTitle": "Belum\nberhasil",
   "linkPairAskingTitle": "Tunggu\nsebentar",
@@ -13542,7 +13542,7 @@
   "songFewerNumbers": "Lebih sedikit angka",
   "songSavePicture": "Simpan gambar",
   "songCompare": "Bandingkan",
-  "songLyricsLookHint": "Mosix bisa mencarinya secara online.",
+  "songLyricsLookHint": "Audenic bisa mencarinya secara online.",
   "songLyricsLook": "Cari online",
   "songLooking": "Mencari…",
   "songNoWords": "Lagu ini tidak punya lirik.",
@@ -13655,7 +13655,7 @@
   "downloadFromNamed": "Unduh dari {name}",
   "downloadFromAdd": "Tambahkan ekstensi",
   "downloadFromAll": "Semua ekstensi",
-  "noticeVersionOut": "Mosix {version} sudah hadir",
+  "noticeVersionOut": "Audenic {version} sudah hadir",
   "noticeVersionText": "Buka untuk melihat apa yang berubah",
   "noticeVersionSkip": "Lewati versi ini",
   "noticeNewEpisode": "Episode baru",
@@ -13678,7 +13678,7 @@
   "outsideNotices": "Beri tahu saya tentang",
   "outsideNoticeDownloads": "Download yang selesai",
   "outsideNoticeLibrary": "Lagu baru di Koleksi",
-  "outsideNoticeVersions": "Versi baru Mosix",
+  "outsideNoticeVersions": "Versi baru Audenic",
   "outsideNoticeVersionsOff": "Nyalakan \"{setting}\" dulu",
   "outsideWidgets": "Widget",
   "outsideDownloadsWidget": "Sesuaikan widget download",
@@ -13699,33 +13699,33 @@
   "updateStoppedAnew": "Unduhannya tidak sampai selesai. Percobaan berikutnya mulai dari awal.",
   "updateReadyTitle": "Siap dipasang",
   "updateReadyAndroid": "Android akan bertanya sekali lagi. Lagu, playlist, dan pengaturanmu tetap seperti sekarang.",
-  "updateReadyComputer": "Mosix tertutup sebentar lalu terbuka lagi. Lagu, playlist, dan pengaturanmu tetap seperti sekarang.",
-  "updateReadyMac": "Mosix tertutup dan menampilkan versi baru di jendela tersendiri. Seret ke Aplikasi di sana, lalu buka Mosix lagi.",
+  "updateReadyComputer": "Audenic tertutup sebentar lalu terbuka lagi. Lagu, playlist, dan pengaturanmu tetap seperti sekarang.",
+  "updateReadyMac": "Audenic tertutup dan menampilkan versi baru di jendela tersendiri. Seret ke Aplikasi di sana, lalu buka Audenic lagi.",
   "updateCloseAndInstall": "Tutup dan Pasang",
   "updateNotInstalled": "Pemasangan tidak dimulai. Coba sekali lagi.",
   "updateCatchUpTitle": "Saatnya menyusul",
-  "updateCatchUpText": "{count, plural, other{Mosix {current} sudah tidak didukung. Satu pembaruan membawamu melewati {count} rilis, dan lagu serta playlistmu tetap seperti sekarang.}}",
+  "updateCatchUpText": "{count, plural, other{Audenic {current} sudah tidak didukung. Satu pembaruan membawamu melewati {count} rilis, dan lagu serta playlistmu tetap seperti sekarang.}}",
   "updateNewIn": "Yang baru di {version}",
   "updateMissed": "Yang kamu lewatkan",
   "updateMore": "Selengkapnya",
   "folderLostTitle": "Foldermu tidak terjangkau",
-  "folderLostText": "Mosix tidak bisa lagi menyimpan ke {folder}. Pilih foldernya lagi, atau biarkan Mosix memakai foldernya sendiri.",
+  "folderLostText": "Audenic tidak bisa lagi menyimpan ke {folder}. Pilih foldernya lagi, atau biarkan Audenic memakai foldernya sendiri.",
   "folderChoose": "Pilih Folder",
-  "folderLetChoose": "Biarkan Mosix memilih",
+  "folderLetChoose": "Biarkan Audenic memilih",
   "folderBackTitle": "Sudah kembali",
   "folderBackText": "Unduhan masuk ke {folder}.",
   "folderAgainTitle": "Pilih foldermu sekali lagi",
-  "folderAgainText": "Android ingin kamu sendiri yang menentukan folder untuk Mosix. Pilih folder musikmu sekali, dan unduhan tetap berjalan.",
+  "folderAgainText": "Android ingin kamu sendiri yang menentukan folder untuk Audenic. Pilih folder musikmu sekali, dan unduhan tetap berjalan.",
   "folderAgainDone": "Sudah, itu saja",
   "announcementGotIt": "Mengerti",
   "verificationTitle": "Selesaikan di browser",
-  "verificationText": "{extension} ingin memastikan kamu bukan robot. Halamannya sudah terbuka di browser, dan Mosix menunggu di sini.",
+  "verificationText": "{extension} ingin memastikan kamu bukan robot. Halamannya sudah terbuka di browser, dan Audenic menunggu di sini.",
   "verificationTextClosed": "{extension} ingin memastikan kamu bukan robot. Halamannya tidak terbuka sendiri, jadi buka di sini atau salin tautannya.",
   "verificationPaste": "Tempel jawaban dari browser",
   "verificationOpen": "Buka Halaman",
   "verificationAgain": "Buka Halaman Lagi",
   "verificationDoneTitle": "Terkonfirmasi",
-  "verificationDoneText": "Mosix lanjut sendiri.",
+  "verificationDoneText": "Audenic lanjut sendiri.",
   "batchAllDone": "Semua selesai",
   "outputPlayThrough": "Putar lewat",
   "outputAutomatic": "Otomatis",
@@ -13735,7 +13735,7 @@
   "outputUsbDacHint": "Mode mixer bit-perfect Android: tanpa resampling, tanpa mixing",
   "outputUsbDacNeedsAndroid": "Butuh Android 14 atau lebih baru",
   "outputUsbDirect": "DAC USB, langsung",
-  "outputUsbDirectHint": "Driver USB milik Mosix: PCM, DoP, dan DSD native",
+  "outputUsbDirectHint": "Driver USB milik Audenic: PCM, DoP, dan DSD native",
   "outputHiResPlayer": "Pemutar hi-res",
   "outputHiResPlayerHint": "AAudio, dibuka dengan sample rate asli tiap lagu",
   "outputConnected": "{name} terhubung",
@@ -13799,16 +13799,16 @@
   "lockPlayerWhilePaused": "Tampilkan saat dijeda",
   "lockPlayerSwipe": "Ganti lagu dengan geser",
   "lockPlayerUnlock": "Buka kunci",
-  "lockPlayerAllowTitle": "Tampilkan Mosix di layar kunci?",
-  "lockPlayerAllowMessage": "Android meminta satu izin: “Tampilkan di atas aplikasi lain”. Di halaman berikutnya, cari Mosix lalu nyalakan. Mosix memakainya hanya untuk pemutar ini.",
+  "lockPlayerAllowTitle": "Tampilkan Audenic di layar kunci?",
+  "lockPlayerAllowMessage": "Android meminta satu izin: “Tampilkan di atas aplikasi lain”. Di halaman berikutnya, cari Audenic lalu nyalakan. Audenic memakainya hanya untuk pemutar ini.",
   "lockPlayerNotAllowed": "Perlu izin",
-  "lockPlayerNotAllowedMessage": "Nyalakan “Tampilkan di atas aplikasi lain” untuk Mosix. Sebelum itu, pemutar tidak muncul di layar kunci.",
+  "lockPlayerNotAllowedMessage": "Nyalakan “Tampilkan di atas aplikasi lain” untuk Audenic. Sebelum itu, pemutar tidak muncul di layar kunci.",
   "lockPlayerMaker": "Tidak muncul?",
   "lockPlayerMakerAllow": "Izinkan “Tampilkan di layar kunci”",
   "lockPlayerMakerAllowSubtitle": "Ponsel ini punya satu izin lagi untuk itu, di bagian izin aplikasi",
   "lockPlayerIdleTitle": "Layar diam",
   "lockPlayerIdleSubtitle": "Lagu yang diputar saat komputer tidak dipakai",
   "lockPlayerIdleShow": "Tampilkan saat komputer tidak dipakai",
-  "lockPlayerIdleShowSubtitle": "Selama lagu diputar di jendela Mosix. Gerakan apa pun menutupnya.",
+  "lockPlayerIdleShowSubtitle": "Selama lagu diputar di jendela Audenic. Gerakan apa pun menutupnya.",
   "lockPlayerIdleAfter": "Tampilkan setelah"
 }
