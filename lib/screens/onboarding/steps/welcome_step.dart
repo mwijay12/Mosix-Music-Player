@@ -55,22 +55,32 @@ class WelcomeStep extends OnboardingStep {
   double _lastTurn = 0;
   bool _seen = false;
 
-  /// The app's M, in a square of 100.
+  /// A point of the brand mark's 1024-space artwork, placed in a square of 100.
+  static Offset _a(double x, double y) =>
+      Offset(50 + (x - 512) / 14, 48 + (y - 540) / 14);
+
+  /// The Audenic A: two legs and a crossbar, in a square of 100.
   static final Path mark = Path()
+    // left leg
     ..addPolygon([
-      for (final (x, y) in const [
-        (170, 190),
-        (512, 515),
-        (854, 190),
-        (854, 760),
-        (724, 890),
-        (724, 472),
-        (512, 665),
-        (300, 472),
-        (300, 890),
-        (170, 760),
-      ])
-        Offset(50 + (x - 512) / 14, 48 + (y - 540) / 14),
+      _a(512, 190),
+      _a(300, 890),
+      _a(400, 890),
+      _a(512, 470),
+    ], true)
+    // right leg
+    ..addPolygon([
+      _a(512, 190),
+      _a(724, 890),
+      _a(624, 890),
+      _a(512, 470),
+    ], true)
+    // crossbar
+    ..addPolygon([
+      _a(390, 640),
+      _a(674, 640),
+      _a(674, 690),
+      _a(390, 690),
     ], true);
   static final _strokes = mark.computeMetrics().toList();
 

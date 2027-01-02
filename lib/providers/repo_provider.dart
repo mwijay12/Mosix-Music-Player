@@ -16,7 +16,7 @@ const _legacyRegistryUrlPrefKey = 'store_registry_url';
 /// The official Mosix extension store, added on a fresh install. It lives in
 /// the `extension-store/` folder of the Mosix Music Player repository.
 const _defaultRegistryUrl =
-    'https://raw.githubusercontent.com/ZuanCrisp/Mosix-Music-Player/main/extension-store/registry.json';
+    'https://raw.githubusercontent.com/mwijay12/Mosix-Music-Player/main/extension-store/registry.json';
 
 /// The standalone Mosix-Extension repository the store used before it moved
 /// into the player repository. Saved copies are pointed at the new location.

@@ -66,6 +66,12 @@ class AboutPage extends StatelessWidget {
             connected: true,
             children: [
               _ContributorItem(
+                name: AppInfo.audenicAuthor,
+                description: AppInfo.companyName,
+                githubUsername: AppInfo.audenicGithub,
+                showDivider: true,
+              ),
+              _ContributorItem(
                 name: AppInfo.mobileAuthor,
                 description: context.l10n.aboutMobileDeveloper,
                 githubUsername: AppInfo.mobileAuthor,
@@ -170,6 +176,13 @@ class AboutPage extends StatelessWidget {
             title: context.l10n.aboutLinks,
             connected: true,
             children: [
+              _AboutSettingsItem(
+                icon: Icons.business_outlined,
+                title: AppInfo.companyName,
+                subtitle: 'altra.tanzaniareach.com',
+                onTap: () => _launchUrl(context, AppInfo.companyUrl),
+                showDivider: true,
+              ),
               _AboutSettingsItem(
                 icon: Icons.phone_android,
                 title: context.l10n.aboutMobileSource,
