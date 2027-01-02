@@ -178,44 +178,30 @@ class _Wordmark extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const word = 'AUDENIC';
-    // The sweep's bright band moves left → right across the word.
-    final sweep = _IntroLayer._seg(t, .22, .82);
+    // Each letter rises and fades in on a stagger. Plain Text, one Opacity per
+    // letter: no ShaderMask and no translate layer, which on some GPUs left a
+    // faint rule under the word.
     final letters = <Widget>[];
     for (var i = 0; i < word.length; i++) {
       final start = .12 + i * .05;
       final local = _IntroLayer._seg(t, start, start + .34);
-      final rise = (1 - Curves.easeOutCubic.transform(local)) * 16;
       letters.add(
         Opacity(
           opacity: local,
-          child: Transform.translate(
-            offset: Offset(0, rise),
-            child: Text(
-              word[i],
-              style: const TextStyle(
-                color: Colors.white,
-                fontSize: 34,
-                fontWeight: FontWeight.w800,
-                letterSpacing: 2,
-                height: 1,
-              ),
+          child: Text(
+            word[i],
+            style: const TextStyle(
+              color: Colors.white,
+              fontSize: 34,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 2,
+              height: 1,
             ),
           ),
         ),
       );
     }
-    // The bright band's position across the row, moving left → right.
-    final center = sweep.clamp(0.0, 1.0);
-    return ShaderMask(
-      blendMode: BlendMode.srcATop,
-      shaderCallback: (bounds) {
-        return LinearGradient(
-          colors: const [Color(0x8CFFFFFF), Colors.white, Color(0x8CFFFFFF)],
-          stops: [0.0, center, 1.0],
-        ).createShader(bounds);
-      },
-      child: Row(mainAxisSize: MainAxisSize.min, children: letters),
-    );
+    return Row(mainAxisSize: MainAxisSize.min, children: letters);
   }
 }
 
@@ -228,18 +214,17 @@ class _Tagline extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final appear = _IntroLayer._seg(t, .5, .82);
+    // Plain Text under one Opacity: no translate layer, so nothing is left
+    // under the tagline.
     return Opacity(
       opacity: appear,
-      child: Transform.translate(
-        offset: Offset(0, (1 - appear) * 8),
-        child: const Text(
-          'MUSIC, REIMAGINED',
-          style: TextStyle(
-            color: Colors.white70,
-            fontSize: 12,
-            fontWeight: FontWeight.w600,
-            letterSpacing: 4,
-          ),
+      child: const Text(
+        'MUSIC, REIMAGINED',
+        style: TextStyle(
+          color: Colors.white70,
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          letterSpacing: 4,
         ),
       ),
     );

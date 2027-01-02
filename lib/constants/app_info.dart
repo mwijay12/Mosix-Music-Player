@@ -19,9 +19,16 @@ class AppInfo {
   static const String license = 'LGPL-3.0-only';
   static const String copyright = '© 2026 ZuanCrisp';
 
+  /// The upstream author this app is built from (kept for LGPL attribution).
   static const String mobileAuthor = 'ZuanCrisp';
 
-  static const String githubRepo = 'ZuanCrisp/Mosix-Music-Player';
+  /// Audenic is built and published by Altraware Technology.
+  static const String companyName = 'Altraware Technology';
+  static const String companyUrl = 'https://altra.tanzaniareach.com';
+  static const String audenicAuthor = 'Mwijay Davie';
+  static const String audenicGithub = 'mwijay12';
+
+  static const String githubRepo = 'mwijay12/Mosix-Music-Player';
   static const String githubUrl = 'https://github.com/$githubRepo';
 
   /// Desktop packages are published in the same repository as the phone ones,
